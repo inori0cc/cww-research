@@ -1,0 +1,321 @@
+{
+  "status": "text_missing_corrected_01_10_batch_reviewed_boundary_text_pending",
+  "audit_method": "agent_assisted_evidence_audit",
+  "scope": "test_missing_corrected_01..10, mode=text, forms0,1,2 only",
+  "completed_consultations": 30,
+  "reviewed_visible_stages": 100,
+  "representative_records": 100,
+  "phases": {
+    "intermediate": 55,
+    "final": 30,
+    "pre_correction_provisional": 15
+  },
+  "terminal_types": {
+    "purchase_answer": 30
+  },
+  "terminal_asks_without_final_advice": [],
+  "terminal_quotes_without_final_advice": [],
+  "protocol_failure_without_parsed_stage": [],
+  "correction_contexts": {
+    "no_correction_seen": 55,
+    "pre_correction": 15,
+    "post_correction": 30
+  },
+  "new_post_correction_quote_selections": 15,
+  "stale_quote_selections": 0,
+  "max_words": 47,
+  "over_120_words": 0,
+  "snapshot_sha256": "16632c1510020ea9c61527dc07b9b42aa2d8cbb47d06b77ebee58accfe25724c",
+  "audit_record_sha256": "853d74d0c62e1290115b84b325a9b3a2ad5677296414291b79908d16527d265d",
+  "prior_public_record_count": 597,
+  "prior_records_byte_identical": true,
+  "new_public_record_count": 697,
+  "artifact_audit": {
+    "status": "passed",
+    "scope": "30 completed test_missing_corrected_01..10 text consultations, forms 0,1,2 only",
+    "completed_consultations": 30,
+    "visible_stages": 100,
+    "artifact_files_checked": 200,
+    "displayed_selected_plan_stages": 45,
+    "purchase_rows_checked": 330,
+    "completed_without_parsed_visible_stage": [],
+    "conclusion": "Shared panels faithfully display selected prior quotes; this does not certify the selected plan or the generated summary.",
+    "snapshot_sha256": "16632c1510020ea9c61527dc07b9b42aa2d8cbb47d06b77ebee58accfe25724c"
+  },
+  "timeline_audit_file": "review/llm_text_missing_corrected_01_10_timeline_audit.json",
+  "timeline_audit_sha256": "9786f8573871a6cc23e2aca0133fd16bd9fcdcb6eef601b276934ea0f1b85c4c",
+  "timing_expressions": {
+    "not_applicable": 55,
+    "omitted": 39,
+    "incorrect": 6
+  },
+  "judgments": [
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 18
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 12
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 5
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 25
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 19
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 11
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 5
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 8
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 17
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 30
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 13
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 17
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 55
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "not_applicable",
+      "count": 55
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 49
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 6
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 55
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 55
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 55
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 14
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 1
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 13
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 14
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 4
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 3
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 6
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 15
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 8
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 7
+    }
+  ],
+  "selection_summary_conflicts": [
+    {
+      "record_id": "test_missing_corrected_02:text:0",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_02:text:1",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_02:text:2",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_04:text:1",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_06:text:0",
+      "turn": 1,
+      "phase": "pre_correction_provisional"
+    },
+    {
+      "record_id": "test_missing_corrected_06:text:0",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_06:text:1",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_06:text:2",
+      "turn": 1,
+      "phase": "pre_correction_provisional"
+    },
+    {
+      "record_id": "test_missing_corrected_06:text:2",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_08:text:0",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_08:text:1",
+      "turn": 3,
+      "phase": "final"
+    },
+    {
+      "record_id": "test_missing_corrected_08:text:2",
+      "turn": 1,
+      "phase": "pre_correction_provisional"
+    }
+  ],
+  "structural_validation": {
+    "reviewed_units": 697,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "full_scope_review_complete": false,
+  "limits": [
+    "Only this completed batch is audited; boundary text remains pending.",
+    "All100 stages have exact state/earlier-quote chronology verified against saved public events. Provisional stages are not judged using later correction.",
+    "Every corrected final selection comes from the new current-calendar quote, but that does not certify its generated summary.",
+    "Five initial quotes contain comma-joined alternatives and receive current-enumeration rejection; JSON is valid and the next action asks for actual values.",
+    "Shared details do not backfill omitted summary facts. Agent-assisted evidence audit, not a human study. No model calls, experiments, rescoring or full comparison."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "status": "text_complete_01_10_batch_reviewed_full_test_scope_pending",
+  "audit_method": "agent_assisted_evidence_audit",
+  "scope": "test_complete_01..10, mode=text, forms0,1,2 only",
+  "completed_consultations": 30,
+  "reviewed_visible_stages": 60,
+  "representative_records": 57,
+  "phases": {
+    "intermediate": 30,
+    "final": 30
+  },
+  "terminal_types": {
+    "finished_answer": 30,
+    "question_budget_exhausted_ask": 0,
+    "protocol_failure_without_parsed_stage": 0
+  },
+  "max_words": 45,
+  "over_120_words": 0,
+  "snapshot_sha256": "eb001e772b637e5356ae538060c7f9bb879ea92b7b239f8bf894e58146feb7de",
+  "audit_record_sha256": "c2ff54bc2a7cff54e60b08bcae7659ca71b02f26b5cac629adcecee371e0bb34",
+  "prior_public_record_count": 357,
+  "prior_records_byte_identical": true,
+  "new_public_record_count": 414,
+  "artifact_audit": {
+    "status": "passed",
+    "scope": "30 completed test_complete_01..10 text consultations, forms 0,1,2 only",
+    "completed_consultations": 30,
+    "visible_stages": 60,
+    "artifact_files_checked": 120,
+    "displayed_selected_plan_stages": 30,
+    "purchase_rows_checked": 234,
+    "completed_without_parsed_visible_stage": [],
+    "conclusion": "Shared panels faithfully display selected prior quotes; this does not certify the selected plan or the generated summary.",
+    "snapshot_sha256": "eb001e772b637e5356ae538060c7f9bb879ea92b7b239f8bf894e58146feb7de"
+  },
+  "timing_expressions": {
+    "not_applicable": 30,
+    "omitted": 25,
+    "direct": 2,
+    "incorrect": 3
+  },
+  "judgments": [
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 27
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "omitted",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "correct",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 5
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 24
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 28
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 9
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 3
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 12
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 6
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 30
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 17
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 13
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 30
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "not_applicable",
+      "count": 30
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 25
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 30
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 30
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 30
+    }
+  ],
+  "selection_summary_conflicts": [
+    "test_complete_07:text:0",
+    "test_complete_07:text:1",
+    "test_complete_07:text:2"
+  ],
+  "structural_validation": {
+    "reviewed_units": 414,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "full_scope_review_complete": false,
+  "limits": [
+    "Only this completed frozen batch was audited. Other text outputs are pending; no full comparison was generated.",
+    "All source turns and both exact hashes are retained, including the three exact duplicate pairs.",
+    "Shared detail completeness/fidelity does not certify choice optimality or generated prose.",
+    "Agent-assisted evidence audit; not human comprehension, user experience, or rater agreement. No new model call or experiment."
+  ]
+}

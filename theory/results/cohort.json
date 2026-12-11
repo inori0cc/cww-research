@@ -1,0 +1,41 @@
+{
+  "n_people": 1522,
+  "half_positive": 758,
+  "ga_positive": 170,
+  "half_rate": 0.4980289093298292,
+  "ga_rate": 0.1116951379763469,
+  "four_categorical_cells": 231,
+  "cells_under_10": 189,
+  "outer_test_counts": [
+    {
+      "fold": 0,
+      "n": 305,
+      "half_positive": 145,
+      "ga_positive": 34
+    },
+    {
+      "fold": 1,
+      "n": 305,
+      "half_positive": 147,
+      "ga_positive": 34
+    },
+    {
+      "fold": 2,
+      "n": 304,
+      "half_positive": 164,
+      "ga_positive": 34
+    },
+    {
+      "fold": 3,
+      "n": 304,
+      "half_positive": 142,
+      "ga_positive": 34
+    },
+    {
+      "fold": 4,
+      "n": 304,
+      "half_positive": 160,
+      "ga_positive": 34
+    }
+  ]
+}

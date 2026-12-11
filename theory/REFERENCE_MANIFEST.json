@@ -1,0 +1,17 @@
+{
+  "source_root": "/Users/inori0cc/codex/2026-12-10/chatgpt-conversation-6b1aa013-c280-83ed-ada4-4/outputs/cww_research",
+  "sha256": {
+    "empirical/__init__.py": "8b848f8149f15aaebfae081bb2a001da0d5f1d859fae1e6419a1a721b1f549ee",
+    "empirical/data.py": "19804994b3442f2205f5680de359e2ee5ec8ad59a158b98fefbf3a89fa94a776",
+    "empirical/vocabulary.py": "dfb4c5868bef6d3b30346d9e03984b349fc626f21a28fba531086d42ca64ec7c",
+    "empirical/rule_learning.py": "9d42079c75e74e3dc30399a3aba903d66fc84fb5bd69c673904a8d757cc85e41",
+    "empirical/inference.py": "678772e9c90cc148ade1743d44cb6e1e5752685d5e26a2f41353b7713ead60e5",
+    "empirical/evaluation.py": "cf7543e02b09f736d698a4c898ed57152c170c2761b8c56e838626a96e9bceb9",
+    "empirical/rq1_exploratory.py": "5b668708f6678cbda76a00c0dc721cf0760cd4021c70d2182d7a25c0f746d4ae",
+    "empirical/decoding.py": "2fb84b972bde702ec84038449897402c1dba3c3b7343076226051a02563b03ff",
+    "data/raw/optima.dat": "78448c51d116020c33a13a85de690a6d2e8650418e26fc86a7ae32b2f631601c",
+    "data/splits.csv": "4c37074d9dc6e379e4435fd012e387039d007ee13238be37ef33022906d498ad",
+    "data/people.csv": "eaa8a3c58ee7b82d03576bbec8ebc5f096e6d67f376501c39203c8609bdef0a8",
+    "data/provenance.json": "c3b97bbb5869adad00aa5186c045e7d77167cadf00417e98761aac0389dfdb88"
+  }
+}

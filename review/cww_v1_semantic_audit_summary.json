@@ -1,0 +1,172 @@
+{
+  "status": "cww_v1_test_review_complete_llm_pending",
+  "audit_method": "agent_assisted_evidence_audit",
+  "source_queue_sha256": "184c4f011a1e16b9da0dd732c861c341b45f49ca5f39b36d499a3cead1a518e8",
+  "record_file_sha256": "0850bdc1f5d406e9d594c7b82920005b87a8b635017e82cf6f041da4fb552f24",
+  "source_consultations": {
+    "semantic": 48,
+    "text": 144
+  },
+  "base_cases": 48,
+  "source_visible_units": {
+    "semantic": 85,
+    "text": 255
+  },
+  "deduplicated_review_units": 170,
+  "text_representatives_exactly_equal_to_reviewed_semantic": 70,
+  "separately_reviewed_text_representatives": 15,
+  "reviewed_units": 170,
+  "expanded_reviewed_units": 340,
+  "pending_systems": [
+    "llm"
+  ],
+  "unique_full_texts": 37,
+  "over_120_word_source_units": 0,
+  "max_whitespace_delimited_words": 71,
+  "structured_validation": {
+    "reviewed_units": 170,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "judgments": [
+    {
+      "mode": "semantic",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 85
+    },
+    {
+      "mode": "semantic",
+      "criterion": "applicability_limits",
+      "judgment": "correct",
+      "count": 30
+    },
+    {
+      "mode": "semantic",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 55
+    },
+    {
+      "mode": "semantic",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 78
+    },
+    {
+      "mode": "semantic",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 7
+    },
+    {
+      "mode": "semantic",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 46
+    },
+    {
+      "mode": "semantic",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 39
+    },
+    {
+      "mode": "semantic",
+      "criterion": "source_version",
+      "judgment": "correct",
+      "count": 85
+    },
+    {
+      "mode": "semantic",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 76
+    },
+    {
+      "mode": "semantic",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "mode": "semantic",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 7
+    },
+    {
+      "mode": "text",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 85
+    },
+    {
+      "mode": "text",
+      "criterion": "applicability_limits",
+      "judgment": "correct",
+      "count": 30
+    },
+    {
+      "mode": "text",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 55
+    },
+    {
+      "mode": "text",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 78
+    },
+    {
+      "mode": "text",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 7
+    },
+    {
+      "mode": "text",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 46
+    },
+    {
+      "mode": "text",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 39
+    },
+    {
+      "mode": "text",
+      "criterion": "source_version",
+      "judgment": "correct",
+      "count": 85
+    },
+    {
+      "mode": "text",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 76
+    },
+    {
+      "mode": "text",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "mode": "text",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 7
+    }
+  ],
+  "limitations": [
+    "One agent-assisted evidence review; no human comprehension or rater-agreement study.",
+    "Judgment counts are descriptive; turns, criteria, and repeated text forms are not independent people.",
+    "Prior public quotes are evidence; this does not independently revalidate live tariffs.",
+    "No joint explanation accuracy is reported before both formal systems are fully audited.",
+    "V1 exposed a zero-versus-unknown rendering bug on a reused test boundary. Preserve V1 and audit formal V2 differences."
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "status": "text_coarse_stable_01_10_batch_reviewed_full_test_scope_pending",
+  "audit_method": "agent_assisted_evidence_audit",
+  "scope": "test_coarse_stable_01..10, mode=text, forms0,1,2 only",
+  "completed_consultations": 30,
+  "reviewed_visible_stages": 112,
+  "representative_records": 110,
+  "phases": {
+    "intermediate": 82,
+    "final": 30
+  },
+  "terminal_types": {
+    "purchase_answer": 28,
+    "question_budget_exhausted_no_final_advice": 2
+  },
+  "terminal_asks_without_final_advice": [
+    "test_coarse_stable_03:text:2",
+    "test_coarse_stable_09:text:2"
+  ],
+  "protocol_failure_without_parsed_stage": [],
+  "max_words": 50,
+  "over_120_words": 0,
+  "snapshot_sha256": "f5d5552c37376bb647903fde47d52b1f4f7109083b3d1d2640fb36faaeb024f4",
+  "audit_record_sha256": "a4e4fb1ff9f18159e8e62305cec02287034f4c72a39fc9db6c6664d4ce7e0766",
+  "prior_public_record_count": 414,
+  "prior_records_byte_identical": true,
+  "new_public_record_count": 524,
+  "artifact_audit": {
+    "status": "passed",
+    "scope": "30 completed test_coarse_stable_01..10 text consultations, forms 0,1,2 only",
+    "completed_consultations": 30,
+    "visible_stages": 112,
+    "artifact_files_checked": 224,
+    "displayed_selected_plan_stages": 28,
+    "purchase_rows_checked": 428,
+    "completed_without_parsed_visible_stage": [],
+    "conclusion": "Shared panels faithfully display selected prior quotes; this does not certify the selected plan or the generated summary.",
+    "snapshot_sha256": "f5d5552c37376bb647903fde47d52b1f4f7109083b3d1d2640fb36faaeb024f4"
+  },
+  "timing_expressions": {
+    "not_applicable": 84,
+    "direct": 4,
+    "omitted": 20,
+    "incorrect": 4
+  },
+  "judgments": [
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 24
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "omitted",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "correct",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 21
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 25
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 9
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 12
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 3
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 28
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 14
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 14
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 2
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 82
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "not_applicable",
+      "count": 79
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "unverified",
+      "count": 3
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 59
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 17
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 2
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 4
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 82
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 82
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 82
+    }
+  ],
+  "selection_summary_conflicts": [
+    "test_coarse_stable_05:text:1",
+    "test_coarse_stable_07:text:0",
+    "test_coarse_stable_07:text:1",
+    "test_coarse_stable_07:text:2",
+    "test_coarse_stable_09:text:0",
+    "test_coarse_stable_09:text:1"
+  ],
+  "structural_validation": {
+    "reviewed_units": 524,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "full_scope_review_complete": false,
+  "limits": [
+    "Only this completed frozen batch was audited; other text outputs remain pending.",
+    "The two final-stage asks remain questions with final_advice_available=false and a missing termination/deferral explanation.",
+    "All112 source turns retain exact text/public-context hashes; only two exact equal-context pairs are compressed.",
+    "Different states for identical text are reviewed separately; confirmed timing is not backfilled into earlier requests.",
+    "Shared-detail fidelity does not certify choice or generated summary. Agent-assisted evidence audit, not a human study. No new model call, experiment or rescoring."
+  ]
+}

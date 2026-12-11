@@ -1,0 +1,20 @@
+{
+  "files_sha256": {
+    "READOUT.md": "3263466bbe3d26c01f53f8453032f487ac8213193f93bc63cb2dff8df324c01b",
+    "execution.json": "69d761f78a396f9c57c2dd9174b246520309c4142a73de4e6abdebe52c60ce49",
+    "fixed_id_cases.jsonl.gz": "2be4a62fbe79068669e864fa2e75386eac9add3fc27d0765f1946f59a81cef8f",
+    "paired.csv": "ff2cd74cd9e8534f6d71822a7711251e6ff4407acd47ebc5d9020e5f3d7055a4",
+    "person_metrics.csv": "c5448a68835ca6d9d7784a74c29cd326f91bd449c46c361d164f614b39d5e1fd",
+    "post_run_audit.json": "a413ce234b14f7458f87d006b049d1ce9f03fd7a7a90edc85035e226c4ed6b69",
+    "pre_run_correction.json": "cf2c2b4546f0611946d459e1c1a2a989fad81a721c2f256d1e382ce6626ca2a8",
+    "protocol.json": "8a1043fbb7c714fdbc73574b8318f932cdf630ef1630613caf50a9c0e0ca8f07",
+    "protocol_before_review_v1.json": "4de6730b33a288121d0c71882c23ed863cf9061d8d3b2268e06139c34cde4ea6",
+    "protocol_before_zero_ask_review_v1.1.json": "67d96978e7d6f0423ab8f9c784124839cda4fde6bdd4b6d02cf11ade029e2fa8",
+    "public_codebook.json": "21bb1421009e9884b7a125498209d36ae912de548353fe236255906e58ac3b8b",
+    "public_codebook_before_review_v1.json": "e5c19ec79c86b0ed4840312e19e394d429fd9a93d66d9e83f3d9b4d1bfaa4fc9",
+    "summary.csv": "92c84ef561bda5b3a634ab9f9b3825f459847296f2393d8d0b13ae4ed127ca29",
+    "visible_outputs.jsonl.gz": "1f789005e6f4d6fde58fdd006f8bc3b364077f7ff9a7a62d42ca641f9faf6ad1",
+    "zero_ask_pre_run_correction.json": "e38d45fcd4a86dc9aaad5a844cd72b6c1ffca136abe13d7f33c9047b83790c26"
+  },
+  "llm_calls": 0
+}

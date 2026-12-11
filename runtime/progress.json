@@ -1,0 +1,33 @@
+{
+  "updated_at_utc": "2026-12-11T05:41:56.230064+00:00",
+  "phase": "completed_release_verified",
+  "active_exec_session": null,
+  "completed": 288,
+  "intended": 288,
+  "statuses": {
+    "finished": 234,
+    "protocol_failure": 8,
+    "question_budget_exhausted": 41,
+    "quote_budget_exhausted": 5
+  },
+  "current_record": null,
+  "frozen_source": true,
+  "primary_outputs_exported": true,
+  "pending": [],
+  "semantic_test_review": "All 384 test consultations and all 1225 visible stages reviewed; five protocol failures have no parsed displayed stage and remain in denominators.",
+  "review_records_representatives": 955,
+  "assistant_reasoning_preference": "xhigh",
+  "text_review_agent": "/root/text_review_xhigh",
+  "reviewed_test_text_groups": [
+    "complete_01_10",
+    "coarse_stable_01_10",
+    "coarse_variable_01_10",
+    "missing_corrected_01_10",
+    "boundary_regression_01_04",
+    "boundary_new_05",
+    "boundary_new_06_08"
+  ],
+  "active_review_group": null,
+  "next_collection_review_groups": [],
+  "release": "outputs/cww_final"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "cww_v2_complete_llm_all_test_semantic_complete_text_pending",
+  "date": "2026-12-11",
+  "source_sha256": {
+    "docs/AP2_OUTPUT_REQUIREMENTS.md": "9a9dc8647097cfeb28d0c4b3e72828f0af7b7afe6634f8cc5dc7b4ea4358662e",
+    "docs/APPLICATION_PROTOCOL.md": "4108d7a672490f2e88a5e870800bf1dc748c9580bd8f82d45577ddbdb864c856",
+    "application/presentation.py": "f16cc5837642e1d1b35b9e5fc45ebb99afdac8ba86a95ffddb05cc9dfb16d549",
+    "tests/test_application_independent.py": "df169fa2bbde492424b8ab162027b12ca4f94dc0ece2465bffa3a365711faf2c",
+    "application/llm_ap2.py": "677ef923e18d119be5610de4bb0f9db7fc130cc20b63e1672209843bd346c33c",
+    "application/ap2_cww.py": "5080df95c7aecc4850df55881cbce4bffa363d09e7869254c1ec562114701f90",
+    "application/ap2_score.py": "eb4d4cfed82fff5ca9e699b492006d292a3374cac5f21565a5208eb65ca0c718"
+  },
+  "independent_targeted_tests": {
+    "passed": 3,
+    "deselected": 16,
+    "selection": "incomplete_enumeration or shared_details",
+    "command": "PYTHONDONTWRITEBYTECODE=1 ../.venv/bin/python -m pytest -q -p no:cacheprovider tests/test_application_independent.py -k \"incomplete_enumeration or shared_details\""
+  },
+  "model_calls": 0,
+  "owned_source_modified": false,
+  "formal_cww_v2_audit": "completed_all_48_test_bases",
+  "formal_llm_paired_audit": "pending_test_text",
+  "limits": "Local counterexamples and source review; no new experimental cohort, no full experiment rerun.",
+  "additional_integration_test": {
+    "name": "test_ap2_visible_details_are_bound_before_and_after_the_actual_correction",
+    "passed": 1,
+    "model_calls": 0,
+    "fixture": "Existing test_missing_corrected_02, temporary directory only",
+    "evidence": "Provisional 2700 cents / final 12960 cents; prior quote counts 1/2; saved artifacts and current audit context match."
+  },
+  "new_independent_tests_passed": 4,
+  "formal_cww_audit_records": "review/cww_v2_semantic_audit_records.jsonl",
+  "formal_cww_summary": "review/cww_v2_semantic_audit_summary.json",
+  "artifact_audit": "review/cww_v2_artifact_audit.json",
+  "source_unit_validation": {
+    "expected_stages": 340,
+    "reviewed_stages": 340,
+    "excluded_development_stages": 164,
+    "representative_review_rows": 170
+  },
+  "formal_llm_ordinary_semantic_audit": {
+    "completed_consultations": 40,
+    "reviewed_visible_stages": 80,
+    "completed_without_parsed_stage": 5,
+    "records": "review/llm_ordinary_semantic_audit_records.jsonl",
+    "summary": "review/llm_ordinary_semantic_audit_summary.json",
+    "artifact_audit": "review/llm_ordinary_artifact_audit.json",
+    "identity_validation": "review/llm_ordinary_review_identity_validation.json"
+  },
+  "formal_llm_boundary_semantic_audit": {
+    "completed_consultations": 8,
+    "regression_stages": 66,
+    "new_boundary_stages": 41,
+    "terminal_asks_without_final_advice": 4,
+    "records": "review/llm_boundary_semantic_audit_records.jsonl",
+    "summary": "review/llm_boundary_semantic_audit_summary.json",
+    "artifact_audit": "review/llm_boundary_artifact_audit.json",
+    "identity_validation": "review/llm_boundary_review_identity_validation.json"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "status": "ordinary_semantic_review_complete_boundary_and_text_pending",
+  "scope": "40 completed ordinary test semantic consultations only",
+  "completed_consultations": 40,
+  "reviewed_visible_stages": 80,
+  "phases": {
+    "intermediate": 40,
+    "final": 35,
+    "pre_correction_provisional": 5
+  },
+  "unparsed_protocol_failures_without_visible_stages": [
+    "test_missing_corrected_01:semantic:None",
+    "test_missing_corrected_03:semantic:None",
+    "test_missing_corrected_05:semantic:None",
+    "test_missing_corrected_07:semantic:None",
+    "test_missing_corrected_09:semantic:None"
+  ],
+  "reviewed_record_sha256": "f93b533ae6f94a6343bae4afed0fb259ac0df5c1feb8751c38ba9f5c19b4f037",
+  "max_words": 30,
+  "over_120_words": 0,
+  "source_snapshot_sha256": "4c8ac89e5f8322883faead61bc31b925bd359c7d53f7c418a1f348fc4173173d",
+  "shared_details_rendered_and_verified": 40,
+  "judgments": [
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 13
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 15
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "omitted",
+      "count": 7
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "correct",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 7
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 26
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 20
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 14
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 10
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 5
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 16
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 35
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 13
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 19
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "omitted",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 5
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "unverified",
+      "count": 31
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "not_applicable",
+      "count": 23
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 17
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 23
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 3
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 14
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 26
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 14
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 24
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 16
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 12
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 28
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 3
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "action_certainty",
+      "judgment": "omitted",
+      "count": 2
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 5
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 5
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 4
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 5
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 2
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 2
+    },
+    {
+      "phase": "pre_correction_provisional",
+      "criterion": "total_cost",
+      "judgment": "omitted",
+      "count": 1
+    }
+  ],
+  "timing_expressions": {
+    "not_applicable": 40,
+    "omitted": 33,
+    "incorrect": 5,
+    "direct": 2
+  },
+  "structural_validation": {
+    "reviewed_units": 250,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "limits": [
+    "Five completed protocol failures have no parsed visible stage; no semantic rows were fabricated and they remain in the consultation denominator.",
+    "Boundary/text completion is not inferred from this snapshot. Unfinished/not-started outputs are not judged wrong or reviewed.",
+    "Unverified is retained for genuinely ambiguous fragments; no CWW-specific name or sentence regex determines semantic correctness.",
+    "Shared-panel fidelity is separate from generated-summary fidelity and task legality.",
+    "This is one agent-assisted evidence audit, not a human comprehension or rater-agreement study. No new model calls."
+  ]
+}

@@ -1,0 +1,1067 @@
+[
+  {
+    "representation": "B",
+    "outer_fold": 0,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ]
+    ],
+    "model_hash": "5d4c0b435d26b98a61a995934f285c94c8d31950bb84c6dbf21a23a0770cb3a7",
+    "K_by_task": {
+      "half": 17,
+      "ga": 16
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "C",
+    "outer_fold": 0,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "f66d34257c197b5eb8c9ddb10308d8a8d61f31ffb4d4714ade2ba176987f8913",
+    "K_by_task": {
+      "half": 19,
+      "ga": 19
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "E",
+    "outer_fold": 0,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "73aa94552887b577cb1c5d10538ecf38976749e32e238daa8c57ceca76ef1bef",
+    "K_by_task": {
+      "half": 17,
+      "ga": 16
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "B",
+    "outer_fold": 1,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.250374491927572,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ]
+    ],
+    "model_hash": "9f7e331401ede7fe21d157487a265c5d1a3a2b2787a67d9072208f4973b1a495",
+    "K_by_task": {
+      "half": 23,
+      "ga": 21
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "C",
+    "outer_fold": 1,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.250374491927572,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "7e5197ba5a98bb2519c33b48d4a3bc3bf3771336242516618673db6377df45bd",
+    "K_by_task": {
+      "half": 17,
+      "ga": 15
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "E",
+    "outer_fold": 1,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.250374491927572,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "677f398aa552bd65861b9dba041bc4d243e867b30e8ec4ee3c046411cefa9333",
+    "K_by_task": {
+      "half": 17,
+      "ga": 17
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "B",
+    "outer_fold": 2,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.258096538021482,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ]
+    ],
+    "model_hash": "dfa2cc09967c01928c08dd448b31c43c7e96070beb4883e067e515bba3e79b31",
+    "K_by_task": {
+      "half": 14,
+      "ga": 15
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "C",
+    "outer_fold": 2,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.258096538021482,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "72e6673411756511d83af4090dc0cdda671d5d50ba6d9e0c7229865df0d157d5",
+    "K_by_task": {
+      "half": 12,
+      "ga": 13
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "E",
+    "outer_fold": 2,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.258096538021482,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "43ca12ed2d3f2912e5b47057308f4795d8aac85cf67722414d162675da075a64",
+    "K_by_task": {
+      "half": 13,
+      "ga": 13
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "B",
+    "outer_fold": 3,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ]
+    ],
+    "model_hash": "84e537b9a318fb4ae06eb517639b1a79461a5325c55185aa85224445d4d4bfff",
+    "K_by_task": {
+      "half": 20,
+      "ga": 15
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "C",
+    "outer_fold": 3,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "c4d24a1064048d95aaae568c42ba45506d1afb62667223f3c5030df74428d866",
+    "K_by_task": {
+      "half": 13,
+      "ga": 20
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "E",
+    "outer_fold": 3,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.466144724237619
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "a4284846c7b4f2c8487557ce056ef920f48a869a21593d8509488e5d80a41b02",
+    "K_by_task": {
+      "half": 13,
+      "ga": 18
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "B",
+    "outer_fold": 4,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.363028103540465
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ],
+      [
+        "agreement_1",
+        "agreement_2",
+        "agreement_3",
+        "agreement_4",
+        "agreement_5"
+      ]
+    ],
+    "model_hash": "a66eba170276c780ee6b4987225d6de00ec6ab23aa8fef8ed14104c0c52efa8c",
+    "K_by_task": {
+      "half": 18,
+      "ga": 15
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "C",
+    "outer_fold": 4,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.363028103540465
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "afda6403aad557e68d92de901ecf193337e63e0eb0dc8309f3a9d7ebc2de8797",
+    "K_by_task": {
+      "half": 20,
+      "ga": 13
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "representation": "E",
+    "outer_fold": 4,
+    "centers": [
+      [
+        0.09531017980432487,
+        3.2188758248682006,
+        6.363028103540465
+      ],
+      [
+        1.0,
+        2.0,
+        3.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ],
+      [
+        1.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "term_names": [
+      [
+        "short",
+        "medium",
+        "long"
+      ],
+      [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ],
+      [
+        "low",
+        "middle",
+        "high"
+      ]
+    ],
+    "model_hash": "3d384b2e09f493da9f513b11ae719ddfbfb9e39d96846cd16e08d15007a9dcb8",
+    "K_by_task": {
+      "half": 14,
+      "ga": 13
+    },
+    "thresholds": [
+      0.0,
+      0.0
+    ]
+  }
+]

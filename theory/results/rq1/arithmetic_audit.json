@@ -1,0 +1,18 @@
+{
+  "audit_kind": "author_self_audit_independent_arithmetic_not_external_review",
+  "selection_rows_checked": 90,
+  "outer_curve_rows_checked": 750,
+  "models_checked": 15,
+  "person_scores_checked": 9132,
+  "bootstrap_draws_per_representation_task_checked": 3,
+  "maximum_absolute_errors": {
+    "curve": 4.440892098500626e-16,
+    "bootstrap": 1.1102230246251565e-16,
+    "neutral_score": 1.1102230246251565e-16,
+    "raw_score": 5.551115123125783e-17,
+    "point_estimate": 1.1102230246251565e-16
+  },
+  "all_execution_source_hashes_match": true,
+  "protocol_hash_matches": true,
+  "passed": true
+}

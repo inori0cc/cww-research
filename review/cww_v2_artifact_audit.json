@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "source_queue_sha256": "c5c6e7ced5a6a4268f08593a797a73b364a841c02f790e0465235df05541229f",
+  "run_id": "e98c9007ca4c19cb5bc6808fded293df7449856af273356b2a7b0295117ebb97",
+  "intended": 288,
+  "completed": 288,
+  "visible_stages": 504,
+  "visible_artifact_files_verified": 1008,
+  "displayed_selected_plan_stages": 272,
+  "purchase_rows_verified": 1260,
+  "detail_status_counts": [
+    {
+      "mode": "semantic",
+      "status": "no_selection",
+      "count": 58
+    },
+    {
+      "mode": "semantic",
+      "status": "rendered",
+      "count": 68
+    },
+    {
+      "mode": "text",
+      "status": "no_selection",
+      "count": 174
+    },
+    {
+      "mode": "text",
+      "status": "rendered",
+      "count": 204
+    }
+  ],
+  "legacy_public_context_unchanged_except_added_details": true,
+  "input_code_identity_checked": true,
+  "selected_quote_only": true,
+  "summary_judgments_inferred": false,
+  "limitations": "Artifact and arithmetic checks only. Semantic summaries require the separate agent-assisted review; no hidden answers or live tariff verification were used."
+}

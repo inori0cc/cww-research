@@ -1,0 +1,26 @@
+{
+  "n_people": 1522,
+  "fields": [
+    "price_attitude",
+    "schedule_attitude",
+    "transfer_attitude"
+  ],
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "tasks": [
+    "half",
+    "ga"
+  ],
+  "seed": 20261212,
+  "model_selection_affected": false,
+  "status": "descriptive_exploratory",
+  "note": "No outer-fold independence or causal interpretation. Wide-tail intervals use only 2000 bootstrap draws and are approximate."
+}

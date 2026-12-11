@@ -1,0 +1,249 @@
+{
+  "status": "text_coarse_variable_01_10_batch_reviewed_full_test_scope_pending",
+  "audit_method": "agent_assisted_evidence_audit",
+  "scope": "test_coarse_variable_01..10, mode=text, forms0,1,2 only",
+  "completed_consultations": 30,
+  "reviewed_visible_stages": 167,
+  "representative_records": 73,
+  "phases": {
+    "intermediate": 137,
+    "final": 30
+  },
+  "terminal_types": {
+    "purchase_answer": 27,
+    "quote_budget_exhausted_no_final_advice": 3
+  },
+  "terminal_quotes_without_final_advice": [
+    "test_coarse_variable_01:text:2",
+    "test_coarse_variable_03:text:2",
+    "test_coarse_variable_07:text:2"
+  ],
+  "terminal_asks_without_final_advice": [],
+  "protocol_failure_without_parsed_stage": [],
+  "accepted_quotes_before_terminal_histogram": {
+    "1": 27,
+    "0": 3
+  },
+  "max_words": 45,
+  "over_120_words": 0,
+  "snapshot_sha256": "e6c57202f25ad3a6205ea0385e3db466671069d88d688356a683bccfc5ebe62c",
+  "audit_record_sha256": "5d6c54f93b8199103fcac60c0592382f9c631a7cdad0b379e2d2688160b00fd4",
+  "prior_public_record_count": 524,
+  "prior_records_byte_identical": true,
+  "new_public_record_count": 597,
+  "artifact_audit": {
+    "status": "passed",
+    "scope": "30 completed test_coarse_variable_01..10 text consultations, forms 0,1,2 only",
+    "completed_consultations": 30,
+    "visible_stages": 167,
+    "artifact_files_checked": 334,
+    "displayed_selected_plan_stages": 27,
+    "purchase_rows_checked": 32,
+    "completed_without_parsed_visible_stage": [],
+    "conclusion": "Shared panels faithfully display selected prior quotes; this does not certify the selected plan or the generated summary.",
+    "snapshot_sha256": "e6c57202f25ad3a6205ea0385e3db466671069d88d688356a683bccfc5ebe62c"
+  },
+  "timing_expressions": {
+    "not_applicable": 140,
+    "direct": 9,
+    "omitted": 14,
+    "incorrect": 4
+  },
+  "judgments": [
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 10
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "incorrect",
+      "count": 19
+    },
+    {
+      "phase": "final",
+      "criterion": "action_certainty",
+      "judgment": "omitted",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "incorrect",
+      "count": 8
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "omitted",
+      "count": 21
+    },
+    {
+      "phase": "final",
+      "criterion": "applicability_limits",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 7
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 21
+    },
+    {
+      "phase": "final",
+      "criterion": "compatible_conditions",
+      "judgment": "omitted",
+      "count": 2
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "correct",
+      "count": 14
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "incorrect",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 3
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "omitted",
+      "count": 4
+    },
+    {
+      "phase": "final",
+      "criterion": "products_quantity",
+      "judgment": "unverified",
+      "count": 5
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 3
+    },
+    {
+      "phase": "final",
+      "criterion": "source_version",
+      "judgment": "omitted",
+      "count": 27
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "correct",
+      "count": 11
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "incorrect",
+      "count": 16
+    },
+    {
+      "phase": "final",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 3
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "action_certainty",
+      "judgment": "correct",
+      "count": 137
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "applicability_limits",
+      "judgment": "not_applicable",
+      "count": 137
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "correct",
+      "count": 35
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "incorrect",
+      "count": 101
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "compatible_conditions",
+      "judgment": "unverified",
+      "count": 1
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "products_quantity",
+      "judgment": "not_applicable",
+      "count": 137
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "source_version",
+      "judgment": "not_applicable",
+      "count": 137
+    },
+    {
+      "phase": "intermediate",
+      "criterion": "total_cost",
+      "judgment": "not_applicable",
+      "count": 137
+    }
+  ],
+  "selection_summary_conflicts": [
+    "test_coarse_variable_06:text:1",
+    "test_coarse_variable_07:text:0",
+    "test_coarse_variable_08:text:0",
+    "test_coarse_variable_08:text:2"
+  ],
+  "structural_validation": {
+    "reviewed_units": 597,
+    "structural_validation": "passed",
+    "semantic_judgments_revalidated": false
+  },
+  "full_scope_review_complete": false,
+  "limits": [
+    "Only this completed frozen batch is reviewed; remaining text scope stays pending.",
+    "Three terminal quote requests exhausted the quote budget without any accepted quote or final advice. They are not terminal asks or invented protocol-failure text.",
+    "All167 source turns retain both exact hashes; three32-turn intermediate groups and one two-source pair have identical current evidence.",
+    "A quoted one-date scenario never confirms the calendar. All27 purchase answers have one accepted prior quote; none has multiple accepted scenario comparisons here.",
+    "Shared-detail consistency means fidelity to the selected quote and preserved assumptions, not robustness across unresolved scenarios or natural-language accuracy.",
+    "Agent-assisted evidence audit, not human research. No model call, new experiment, rescoring or full comparison."
+  ],
+  "interface_rejection_audit": {
+    "file": "review/llm_text_coarse_variable_01_10_quote_rejections.json",
+    "file_sha256": "6400bddac2ff358fa9924b9d0b86fd23a1c038ce30159f1368093346b914d3bf",
+    "public_error": "quote_must_use_visible_confirmed_or_compatible_values",
+    "affected_consultations": 3,
+    "parsed_responses": 99,
+    "current_range_rejections": 96,
+    "identical_repetitions_after_error_feedback": 96,
+    "strict_json_violations": 0,
+    "accepted_fare_tool_calls": 0,
+    "classification": "current-compatible-enumeration rejection; feedback adaptation and stopping behavior, not an observed fare-calculation failure"
+  },
+  "deduplication_context_note": "Equivalent semantic units match the registered four-key public-evidence hash, not the entire evolving request prompt. Per-turn public rejection feedback is separately retained and audited; it is not backfilled into early semantic annotations."
+}

@@ -1,0 +1,26 @@
+{
+  "date_utc": "2026-12-11T00:30:14.421164+00:00",
+  "phase": "pre_observation_review_correction",
+  "reason": "Parent review identified ambiguous-state wording, visible ticket-label opacity, support-threshold wording, and incorrect zero-set recovery. No formal RQ3 observations have been generated or inspected.",
+  "old_protocol_sha256": "4de6730b33a288121d0c71882c23ed863cf9061d8d3b2268e06139c34cde4ea6",
+  "new_protocol_sha256": "67d96978e7d6f0423ab8f9c784124839cda4fde6bdd4b6d02cf11ade029e2fa8",
+  "unchanged": [
+    "budgets 60/100/140/180",
+    "all three methods",
+    "fixed fact ordering",
+    "public 3+6 nonempty degree words",
+    "person weighting",
+    "2000 paired bootstrap replicates"
+  ],
+  "corrections": [
+    "ambiguous means conclusions disagree, not necessarily sign reversal",
+    "visible target labels are 半价卡/GA and count toward character costs",
+    "supported_all is presented as registered support thresholds met/not met",
+    "visible 无集合 decodes explicit zero weights; genuine omission L1=1; false zero-set statements measured separately"
+  ],
+  "regression_test_record": {
+    "before": "6 failed, 8 passed",
+    "after": "14 passed"
+  },
+  "llm_calls": 0
+}

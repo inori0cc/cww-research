@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.venv*/
+.env
+.env.*
+runtime/model
+runtime/hf-cache/
+*.safetensors
+*.zip

@@ -1,0 +1,112 @@
+[
+  {
+    "claim": "two_flexi_1",
+    "holds": true,
+    "lhs": 65600,
+    "rhs": 63900
+  },
+  {
+    "claim": "ga_annual_1",
+    "holds": true
+  },
+  {
+    "claim": "ga_month_1",
+    "holds": true
+  },
+  {
+    "claim": "ga_contract_1",
+    "holds": true
+  },
+  {
+    "claim": "national_day_1",
+    "holds": true
+  },
+  {
+    "claim": "national_multiday_1",
+    "holds": true
+  },
+  {
+    "claim": "plus_before_bonus_1",
+    "holds": true,
+    "reason": "Before deposit is exhausted, PLUS has no bonus; after that, annual is cheaper even if unused deposit is refunded."
+  },
+  {
+    "claim": "publibike_1",
+    "holds": true
+  },
+  {
+    "claim": "two_flexi_2",
+    "holds": true,
+    "lhs": 74800,
+    "rhs": 72900
+  },
+  {
+    "claim": "ga_annual_2",
+    "holds": true
+  },
+  {
+    "claim": "ga_month_2",
+    "holds": true
+  },
+  {
+    "claim": "ga_contract_2",
+    "holds": true
+  },
+  {
+    "claim": "national_day_2",
+    "holds": true
+  },
+  {
+    "claim": "national_multiday_2",
+    "holds": true
+  },
+  {
+    "claim": "plus_before_bonus_2",
+    "holds": true,
+    "reason": "Before deposit is exhausted, PLUS has no bonus; after that, annual is cheaper even if unused deposit is refunded."
+  },
+  {
+    "claim": "publibike_2",
+    "holds": true
+  },
+  {
+    "claim": "split_zone_week_False",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_week_True",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_month_False",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_month_True",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_annual_False",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_annual_True",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_flexi100_False",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  },
+  {
+    "claim": "split_zone_flexi100_True",
+    "holds": true,
+    "reason": "Conservative extension cost uses only one single per used day; full-zone day cards dominate below the crossing."
+  }
+]

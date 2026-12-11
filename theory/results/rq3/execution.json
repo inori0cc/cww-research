@@ -1,0 +1,67 @@
+{
+  "status": "completed_non_llm",
+  "started_at_utc": "2026-12-11T00:34:42.886956+00:00",
+  "completed_at_utc": "2026-12-11T00:35:15.270567+00:00",
+  "elapsed_seconds": 32.383530833001714,
+  "max_seconds": 900,
+  "input_file": "results/rq2/primary_snapshots.jsonl.gz",
+  "input_sha256": "304b6771724e14d224b40b8958fd1c177869908af6e94b1bb748f8d641b4b465",
+  "input_lines": 27396,
+  "primary_snapshots": 27396,
+  "rendered_texts": 328752,
+  "people_per_rep": {
+    "B": 1522,
+    "C": 1522,
+    "E": 1522
+  },
+  "ask_state_count": {
+    "B": 1521,
+    "C": 1521,
+    "E": 1521
+  },
+  "stage_counts": {
+    "B:initial": 1522,
+    "B:terminal": 7610,
+    "C:initial": 1522,
+    "C:terminal": 7610,
+    "E:initial": 1522,
+    "E:terminal": 7610
+  },
+  "fixed_example_ids": {
+    "B": [
+      "10350017",
+      "10350020",
+      "10350075"
+    ],
+    "C": [
+      "10350017",
+      "10350020",
+      "10350075"
+    ],
+    "E": [
+      "10350017",
+      "10350020",
+      "10350075"
+    ]
+  },
+  "person_metric_rows": 54792,
+  "protocol_sha256": "9d7199310a3a8c38f0095fb513814c4a53b8a281700c0baae09f18c3b0dddadf",
+  "code_sha256": "4a9ebf87bc2fab97a4cfdac2b7401f375c8ecf5ab90f485ad528479610d0fb78",
+  "output_sha256": {
+    "summary.csv": "92c84ef561bda5b3a634ab9f9b3825f459847296f2393d8d0b13ae4ed127ca29",
+    "visible_outputs.jsonl.gz": "1f789005e6f4d6fde58fdd006f8bc3b364077f7ff9a7a62d42ca641f9faf6ad1",
+    "paired.csv": "ff2cd74cd9e8534f6d71822a7711251e6ff4407acd47ebc5d9020e5f3d7055a4",
+    "fixed_id_cases.jsonl.gz": "2be4a62fbe79068669e864fa2e75386eac9add3fc27d0765f1946f59a81cef8f",
+    "zero_ask_pre_run_correction.json": "e38d45fcd4a86dc9aaad5a844cd72b6c1ffca136abe13d7f33c9047b83790c26",
+    "protocol_before_review_v1.json": "4de6730b33a288121d0c71882c23ed863cf9061d8d3b2268e06139c34cde4ea6",
+    "public_codebook.json": "21bb1421009e9884b7a125498209d36ae912de548353fe236255906e58ac3b8b",
+    "public_codebook_before_review_v1.json": "e5c19ec79c86b0ed4840312e19e394d429fd9a93d66d9e83f3d9b4d1bfaa4fc9",
+    "person_metrics.csv": "c5448a68835ca6d9d7784a74c29cd326f91bd449c46c361d164f614b39d5e1fd",
+    "protocol_before_zero_ask_review_v1.1.json": "67d96978e7d6f0423ab8f9c784124839cda4fde6bdd4b6d02cf11ade029e2fa8",
+    "protocol.json": "8a1043fbb7c714fdbc73574b8318f932cdf630ef1630613caf50a9c0e0ca8f07",
+    "pre_run_correction.json": "cf2c2b4546f0611946d459e1c1a2a989fad81a721c2f256d1e382ce6626ca2a8"
+  },
+  "llm_calls": 0,
+  "model_downloads": 0,
+  "interpretation": "Person-paired reconstruction of frozen actualY and visible facts; no human comprehension or purchasing claim."
+}

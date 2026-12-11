@@ -1,0 +1,40 @@
+{
+  "version": "connected-replay-v1.0",
+  "source_kind": "observed_view",
+  "initial_distance": "exact_original_value",
+  "source_sha256": {
+    "connected/replay.py": "60a3979826f1b1585a4630f25938997842e89b1cd17c3a623e33348bb16751e9",
+    "connected/budget.py": "ab0b9ce1f99fc75dfbaa77e5cee5003d4f85704391f900de21cd740a05ae0d27",
+    "tests/test_replay.py": "f1dad1d2d317f0824fc855b47836078bfa36bda63f25375bf933ef6e06d5136e",
+    "PROTOCOL.md": "a11ca9c0d771f7e3bd26efe118fab011278f0746c939c713938f48f0d0f4acc8",
+    "data/raw/optima.dat": "78448c51d116020c33a13a85de690a6d2e8650418e26fc86a7ae32b2f631601c",
+    "data/splits.csv": "4c37074d9dc6e379e4435fd012e387039d007ee13238be37ef33022906d498ad",
+    "empirical/inference.py": "678772e9c90cc148ade1743d44cb6e1e5752685d5e26a2f41353b7713ead60e5",
+    "empirical/rule_learning.py": "9d42079c75e74e3dc30399a3aba903d66fc84fb5bd69c673904a8d757cc85e41",
+    "empirical/vocabulary.py": "dfb4c5868bef6d3b30346d9e03984b349fc626f21a28fba531086d42ca64ec7c",
+    "empirical/rq1_exploratory.py": "5b668708f6678cbda76a00c0dc721cf0760cd4021c70d2182d7a25c0f746d4ae"
+  },
+  "sign_tolerance": 1e-12,
+  "adaptive_tie": "expected_disclosure_bits_then_coarse_then_field",
+  "fixed_development_n": 64,
+  "fixed_selection": "mean_questions_then_disclosure_bits_then_exact_questions_then_order",
+  "all_completion_count": 375,
+  "question_cost": 1,
+  "model_sha256": {
+    "B/outer_0": "c5ecf1771d6603c312fc34f4a4bcf75171e12b69f1faa0e3ca81af8f6992547b",
+    "B/outer_1": "b1c56b00e4456de49c8ef9a72462bee521360f45a016da3af787cd0682d2bfd5",
+    "B/outer_2": "7e649749175a903be2747defb34410142b32d989c0d09782ee6be20198f5832c",
+    "B/outer_3": "e03396db0450d738d697c83f54c652b279af882f89e77199a0de920a3ace84a1",
+    "B/outer_4": "4439eba8b0418f6e1b86aa1c88dd33d88d9582eebae9701ab48e60a206baa035",
+    "C/outer_0": "04a5fdb0fdfcdcd7050fcb536814f0e89d67b9b58a8e6d1d5895f3a2e9017053",
+    "C/outer_1": "509414bff8da34e2da7097f52b74476c9b4eae56a744fb2cf8f5dbc18c29327c",
+    "C/outer_2": "025bc4f88c8a70c95ff6707093468c92ceca45f455e18b7fb4ab16be81e222ea",
+    "C/outer_3": "7b1d82f4aacf882edb4fd11582c1d43c078b86e7450d7d395120bb867a9a217a",
+    "C/outer_4": "cf6cd6d618ba0c903e704ad325bdd255b2737a3c27fe30ddbffaa35a0723977b",
+    "E/outer_0": "8569c9a74c1f3bc89150a3435e8e371bfcd2abaa2a83bf36f413f984a8b712d7",
+    "E/outer_1": "91edc89425039c77d1b71c4618cbc1ec16bb399cd04254d69bae4352dd0ec1b9",
+    "E/outer_2": "57779d1819c82cd9c2c1edbcb5fbf4fa9ab58d6b63132fd2aed607e60c29846a",
+    "E/outer_3": "555feaaff1e765d9ff46a74d4af432ad73e4f49c5bb60ee8e449410792ed4009",
+    "E/outer_4": "01c26af6a325b4ab8efb2aa3e21c98704e8ae11280b8076f2cc93d90c6a13ef0"
+  }
+}

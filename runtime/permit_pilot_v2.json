@@ -1,0 +1,55 @@
+{
+  "scope": "application_AP2",
+  "phase": "pilot",
+  "authorization": {
+    "authorized": true,
+    "source": "user_explicit_instruction",
+    "reference": "根据现在完善后的RQ123 更新方案然后继续进行llm的实验 然后推进；对比实验 不要脱离主线"
+  },
+  "identity_verified_by": "agent",
+  "model_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+  "model_revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "method_id": "qwen_ap2_pilot_v2",
+  "backend": "local_offline_mlx",
+  "model_file_sha256": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071",
+  "model_manifest_sha256": "60448c3a76b29a7088bf3d6700781ffd01c7b86333a27c170b3ef60b71373757",
+  "tokenizer_sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "runtime_files_sha256": {
+    "scripts/local_backend.py": "10594bb3bd2cc4f22f91f4250dd568d3d9d3d5bf6cf1f327fe848ad84ec254b4",
+    "scripts/run_local.py": "f3fbeee6adb355ebfc00f61621ec53345c3f406300a5057ecaf3bd2f5ad3f690",
+    "runtime/requirements-lock.txt": "c27bba56fc9b5783e7b3fab081ca2ad3c363cee80133964ebaf330e45f613404",
+    "runtime/model_expected_files.json": "60448c3a76b29a7088bf3d6700781ffd01c7b86333a27c170b3ef60b71373757",
+    "runtime/model_identity.json": "8c1df0b66f97af99e73bb63f44050227e9a0836199d680f24a2d589895653f71",
+    "docs/APPLICATION_PROTOCOL.md": "4108d7a672490f2e88a5e870800bf1dc748c9580bd8f82d45577ddbdb864c856",
+    "docs/AP2_OUTPUT_REQUIREMENTS.md": "9a9dc8647097cfeb28d0c4b3e72828f0af7b7afe6634f8cc5dc7b4ea4358662e"
+  },
+  "runtime_dependencies": {
+    "python": "3.13.7",
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.26.0",
+    "numpy": "2.5.5",
+    "huggingface-hub": "2.7.0",
+    "tokenizers": "0.23.3"
+  },
+  "inputs_sha256": "8068fad058e2db63fdb2f6af4860fd408ef35543aef7f6e0e51bb7fdd01bf70e",
+  "intended_ids": [
+    "dev_complete_05:semantic:None",
+    "dev_coarse_stable_01:semantic:None",
+    "dev_coarse_variable_01:semantic:None",
+    "dev_missing_corrected_02:semantic:None",
+    "dev_boundary_02:text:0",
+    "dev_missing_corrected_03:text:1"
+  ],
+  "prepared_directory": "data/application/ap2_v2",
+  "temperature": 0,
+  "seed": 20261211,
+  "max_new_tokens": 512,
+  "context_window_tokens": 32768,
+  "max_generations": 48,
+  "generation_timeout_seconds": 180,
+  "case_timeout_seconds": 900,
+  "no_history_truncation": true,
+  "no_automatic_failed_retry": true
+}

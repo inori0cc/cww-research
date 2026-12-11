@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "30 completed test_complete_01..10 text consultations, forms 0,1,2 only",
+  "completed_consultations": 30,
+  "visible_stages": 60,
+  "artifact_files_checked": 120,
+  "displayed_selected_plan_stages": 30,
+  "purchase_rows_checked": 234,
+  "completed_without_parsed_visible_stage": [],
+  "conclusion": "Shared panels faithfully display selected prior quotes; this does not certify the selected plan or the generated summary.",
+  "snapshot_sha256": "eb001e772b637e5356ae538060c7f9bb879ea92b7b239f8bf894e58146feb7de"
+}

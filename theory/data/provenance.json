@@ -1,0 +1,22 @@
+{
+  "source_url": "https://raw.githubusercontent.com/michelbierlaire/biogeme/master/src/biogeme/data/data/optima.dat",
+  "sha256": "78448c51d116020c33a13a85de690a6d2e8650418e26fc86a7ae32b2f631601c",
+  "bytes": 638103,
+  "rows": 2265,
+  "columns": 117,
+  "persons": 1763,
+  "conflicted_persons": [],
+  "features": [
+    "distance_day_median",
+    "car_availability",
+    "price_attitude",
+    "schedule_attitude",
+    "transfer_attitude"
+  ],
+  "seed": 20261210,
+  "notes": [
+    "Historical unweighted person cohort; no claim of current population representativeness.",
+    "Zero-distance records retained separately, not declared erroneous.",
+    "Raw file is downloaded for local reproduction; redistribution follows source licensing."
+  ]
+}

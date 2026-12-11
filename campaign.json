@@ -1,0 +1,69 @@
+{
+  "objective": "Integrate the completed CWW RQ1–3 study and compare the resulting scoped ticket advisor with the genuine local LLM under shared information and tools.",
+  "status": "formal_AP2_complete_release_verified",
+  "authorization": {
+    "source": "current user message",
+    "text": "根据现在完善后的RQ123 更新方案然后继续进行llm的实验 然后推进",
+    "local_llm_execution_authorized": true,
+    "agent_verifies_model_identity": true,
+    "prior_no_llm_hold_superseded": true
+  },
+  "protected": [
+    "all prior outputs",
+    "theory/ frozen study",
+    "AP1 original scenario content and tariffs"
+  ],
+  "model": {
+    "id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+    "reason": "Same pinned checkpoint specification as the earlier local project comparison; new observations will be collected for the new task.",
+    "channel": "offline MLX on Apple silicon",
+    "hardware": {
+      "cpu": "Apple M5 Pro",
+      "physical_cores": 15,
+      "memory_bytes": 51539607552
+    },
+    "checkpoint_verified": true,
+    "weight_bytes": 4284346255
+  },
+  "campaign_allowance": {
+    "main_consultations": 288,
+    "main_modes": {
+      "semantic": 72,
+      "registered_text": 216
+    },
+    "development_diagnostic_consultations_max": 12,
+    "local_compute_wall_seconds_max": 21600,
+    "checkpoint_preparation_seconds_max": 1800,
+    "generation_seconds_max": 180,
+    "chunk_seconds_max": 900,
+    "maximum_generations_per_consultation": 48,
+    "maximum_new_tokens_per_generation": 512,
+    "maximum_context_tokens": 32768,
+    "remote_paid_inference_calls": 0,
+    "interpretation": "Finite execution allocation chosen for the requested local campaign; not a user-specified token budget. All failures and development calls consume the allocation.",
+    "case_active_seconds_max": 900
+  },
+  "selection_and_reporting": {
+    "prompt_repairs": "Development cases only, before the final test prompt is frozen; preserve superseded runs and reasons.",
+    "no_test_outcome_tuning": true,
+    "primary_unit": "base scenario, with template-family paired sensitivity",
+    "same_base_variants_are_not_new_independent_scenarios": true,
+    "all_intended_records_retained_in_coverage_denominator": true,
+    "legacy_4_repeated_boundaries": "report separately as regression retests",
+    "natural_paraphrases": "deferred, not run or included in formal inputs; user requested keeping comparisons on the CWW precision/inference/decoding storyline",
+    "negative_results_retained": true,
+    "user_steering": "对比实验 不要脱离主线",
+    "main_storyline": "compatible language conditions retained -> necessary clarification and stopping -> visible conditions/evidence/uncertainty retained; price and eligibility are common task-correctness checks"
+  },
+  "formal_comparison": {
+    "prepared_inputs": "data/application/ap2_v2",
+    "cww": "results/application/AP2/cww_main",
+    "llm": "results/application/AP2/qwen_ap2_main",
+    "visible_output": "120-word summary plus shared visible purchase details; scored separately",
+    "analysis": "results/application/AP2/paired/analysis.json",
+    "completed_consultations_each": 288,
+    "all_test_visible_stages_reviewed": 1225
+  },
+  "development_diagnostic_consultations_completed": 12
+}

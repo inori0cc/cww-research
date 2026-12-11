@@ -1,0 +1,188 @@
+[
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "half",
+      "rank": 1,
+      "antecedent": [
+        [
+          "price_attitude",
+          "high"
+        ]
+      ],
+      "q": 0.4146341463414634,
+      "q_smooth": 0.4157072002059181,
+      "delta": -0.08906347074974447,
+      "train_prior": 0.5036976170912079,
+      "N": 410,
+      "M": 410.0,
+      "n_eff": 410.0,
+      "positive_count": 170,
+      "weighted_positive": 170.0,
+      "training_rank_score": 0.05107189995237621,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  },
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "half",
+      "rank": 2,
+      "antecedent": [
+        [
+          "price_attitude",
+          "low"
+        ]
+      ],
+      "q": 0.5744234800838575,
+      "q_smooth": 0.5736898093059254,
+      "delta": 0.0707258629926496,
+      "train_prior": 0.5036976170912079,
+      "N": 477,
+      "M": 477.0,
+      "n_eff": 477.0,
+      "positive_count": 274,
+      "weighted_positive": 274.0,
+      "training_rank_score": 0.04381910436435868,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  },
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "half",
+      "rank": 3,
+      "antecedent": [
+        [
+          "transfer_attitude",
+          "high"
+        ]
+      ],
+      "q": 0.44594594594594594,
+      "q_smooth": 0.44642962828384597,
+      "delta": -0.05775167114526192,
+      "train_prior": 0.5036976170912079,
+      "N": 592,
+      "M": 592.0,
+      "n_eff": 592.0,
+      "positive_count": 264,
+      "weighted_positive": 264.0,
+      "training_rank_score": 0.039941787395552084,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  },
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "ga",
+      "rank": 1,
+      "antecedent": [
+        [
+          "distance_day_median",
+          "long"
+        ]
+      ],
+      "q": 0.25276371988152285,
+      "q_smooth": 0.24902412044292974,
+      "delta": 0.1410135144583511,
+      "train_prior": 0.11175020542317174,
+      "N": 599,
+      "M": 183.5409343619462,
+      "n_eff": 394.7601718632423,
+      "positive_count": 105,
+      "weighted_positive": 46.39248931985594,
+      "training_rank_score": 0.05331006350216379,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  },
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "ga",
+      "rank": 2,
+      "antecedent": [
+        [
+          "car_availability",
+          "never"
+        ]
+      ],
+      "q": 0.2597402597402597,
+      "q_smooth": 0.2507164759404373,
+      "delta": 0.14799005431708798,
+      "train_prior": 0.11175020542317174,
+      "N": 77,
+      "M": 77.0,
+      "n_eff": 77.0,
+      "positive_count": 20,
+      "weighted_positive": 20.0,
+      "training_rank_score": 0.034955013632606474,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  },
+  {
+    "source_kind": "empirical_rule",
+    "scope": "historical Optima holder association; training-only background from C outer0",
+    "rule": {
+      "representation": "C",
+      "outer_fold": 0,
+      "target": "ga",
+      "rank": 3,
+      "antecedent": [
+        [
+          "distance_day_median",
+          "short"
+        ]
+      ],
+      "q": 0.038847510005798246,
+      "q_smooth": 0.04095917973255652,
+      "delta": -0.07290269541737349,
+      "train_prior": 0.11175020542317174,
+      "N": 604,
+      "M": 167.6186024584684,
+      "n_eff": 378.93618934106684,
+      "positive_count": 30,
+      "weighted_positive": 6.511565336163269,
+      "training_rank_score": 0.026272053717316512,
+      "train_ids_hash": "d40f90246a35d99369bbc9799339108674776df4d1f2b5a8b6003dad625228f3",
+      "candidate_pool_model_hash": "ffd462b563418371a6523176d911785a6c4ff080bb168ad7bfde082baaeddc31",
+      "evaluation_status": "training_fit_only"
+    },
+    "personalized": false,
+    "affects_fares": false
+  }
+]

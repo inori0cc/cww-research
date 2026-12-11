@@ -1,0 +1,122 @@
+{
+  "validation": "passed",
+  "purpose": "Source text/public-evidence hashes, actual spans, identities and coverage only; no automatic semantic rejudgment.",
+  "batch": {
+    "status": "all_visible_stages_reviewed",
+    "review_scope": "provided_stages",
+    "review_complete": true,
+    "representative_review_rows": 50,
+    "excluded_development_stages": 0,
+    "expected_stages": 50,
+    "reviewed_stages": 50,
+    "progress": [
+      {
+        "system": "cww",
+        "phase": "intermediate",
+        "expected_stages": 0,
+        "reviewed_stages": 0
+      },
+      {
+        "system": "cww",
+        "phase": "pre_correction_provisional",
+        "expected_stages": 0,
+        "reviewed_stages": 0
+      },
+      {
+        "system": "cww",
+        "phase": "final",
+        "expected_stages": 0,
+        "reviewed_stages": 0
+      },
+      {
+        "system": "llm",
+        "phase": "intermediate",
+        "expected_stages": 41,
+        "reviewed_stages": 41
+      },
+      {
+        "system": "llm",
+        "phase": "pre_correction_provisional",
+        "expected_stages": 0,
+        "reviewed_stages": 0
+      },
+      {
+        "system": "llm",
+        "phase": "final",
+        "expected_stages": 9,
+        "reviewed_stages": 9
+      }
+    ],
+    "interpretation": "Test-only source-unit counts; equivalent units each pass text and context hashes. Development is not in the review denominator. Stages are not independent people."
+  },
+  "public_records": {
+    "status": "all_test_visible_stages_reviewed",
+    "review_scope": "test",
+    "review_complete": true,
+    "representative_review_rows": 955,
+    "excluded_development_stages": 626,
+    "expected_stages": 1225,
+    "reviewed_stages": 1225,
+    "progress": [
+      {
+        "system": "cww",
+        "phase": "intermediate",
+        "expected_stages": 128,
+        "reviewed_stages": 128
+      },
+      {
+        "system": "cww",
+        "phase": "pre_correction_provisional",
+        "expected_stages": 20,
+        "reviewed_stages": 20
+      },
+      {
+        "system": "cww",
+        "phase": "final",
+        "expected_stages": 192,
+        "reviewed_stages": 192
+      },
+      {
+        "system": "llm",
+        "phase": "intermediate",
+        "expected_stages": 678,
+        "reviewed_stages": 678
+      },
+      {
+        "system": "llm",
+        "phase": "pre_correction_provisional",
+        "expected_stages": 20,
+        "reviewed_stages": 20
+      },
+      {
+        "system": "llm",
+        "phase": "final",
+        "expected_stages": 187,
+        "reviewed_stages": 187
+      }
+    ],
+    "interpretation": "Test-only source-unit counts; equivalent units each pass text and context hashes. Development is not in the review denominator. Stages are not independent people."
+  },
+  "prior_905_records_byte_identical": true,
+  "analyzer_source_sha256": "ef196502c19887910ae7fd9c1633e45dcbadd4470740f9f264d14d0121f6a226",
+  "source_hashes": [
+    {
+      "file": "results/application/AP2/cww_main/scored.json",
+      "sha256": "ca2f4dda9a201b644c1fb65338202e0ec0320d749940f1da5440df2bd745a11a"
+    },
+    {
+      "file": "results/application/AP2/cww_main/semantic_audit_queue.jsonl",
+      "sha256": "c5c6e7ced5a6a4268f08593a797a73b364a841c02f790e0465235df05541229f"
+    },
+    {
+      "file": "results/application/AP2/qwen_ap2_main/scored.json",
+      "sha256": "d9e0e532f90abe37a7d745fda16caf30ff831ccc0bd8a8a84171537b9282043b"
+    },
+    {
+      "file": "results/application/AP2/qwen_ap2_main/semantic_audit_queue.jsonl",
+      "sha256": "518f65b6de989a70f86eae1f98c121ac13125e9f1a73c9f48d2896d237f2a6de"
+    }
+  ],
+  "audit_file_sha256": "081f8f24521103c238ed26b5e639ea4585734e1d271fa97c12d61d086c06d457",
+  "full_comparison_generated": false
+}

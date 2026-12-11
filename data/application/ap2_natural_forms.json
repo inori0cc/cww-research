@@ -1,0 +1,1082 @@
+[
+  {
+    "case_id": "test_complete_01",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_1_o2`. On each travel day, my journeys follow the registered `single` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "f20c6ba54b2a7456e3e661a2d18731615ea345da59a98c9464625a4053394176",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_02",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_5_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `quick_return` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "ed9008c492c8167c90f30a3c2367ff9604bad531a85275fd80067ab26b250c97",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_03",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. On each travel day, my journeys follow the registered `edge_return` timing pattern. My travel dates follow the registered calendar `dense_14_o14`. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "ef415aca5a0844b6c173ee9dd661ac82a2c762c96f4f5ca8c40fbc8f2c7efb83",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_04",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `separate_return` timing pattern. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_30_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "8e81bf07f7e550cc3274c6fa1961cb21c3bb81d1f9a43ed0641ccd61bdb17cab",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_05",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_60_o2`. On each travel day, my journeys follow the registered `four_separate` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "19bab2827a0cf6ba1b65a70f549ca6f1ef71611bce774d74ed10296417d8e628",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_06",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_75_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `single` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "18540a3dfef5f5bfff96c3ac9d0a33ca2acdfef36b8a93c0963bd2630ee2688b",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_07",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. On each travel day, my journeys follow the registered `quick_return` timing pattern. My travel dates follow the registered calendar `dense_90_o14`. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "9c85883d9302aebc79426fbe12d8246658be95111708b48479e0c08a248aaacb",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_08",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `edge_return` timing pattern. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_100_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "25c714f0c55b92a2bf655958141925dfffa67d7c01b49ec9aceb7e1bb8f4d4f3",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_09",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_120_o2`. On each travel day, my journeys follow the registered `separate_return` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "af0239f07369c9b784387f0692499430bedb3f0b1fee04e94247882d5dfd301d",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_complete_10",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_170_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `four_separate` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "3c3308137c5805b4f80d279036cda4ec0ab4c258b8ea6b7789e9087a3e3e79f5",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_01",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_1_o2`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "cc90d6a94583eeddf9634dedc4b8069434415ae733de6fa6626390290e041d42",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_02",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_5_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "0c7d217020d1ba3203388f6e393437db364e51b451cae41a86b62288c283b94e",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_03",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. My travel dates follow the registered calendar `dense_14_o14`. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "f064d3aa4552c114ee0d9fc3da71eac085af5bb2cd322d0d86715c675fd880de",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_04",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_30_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "b7e4bd55def3f7c3920948d98debb2fffe0d2b5e1a800eb6684b82dae8d87d83",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_05",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_60_o2`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "31eccd78dd9319748bfdd8cd07f1045a0a558c170e59ff3c07ee4606e8ab807d",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_06",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_75_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "6618e6f543aed9316f75000b6c7ca2f12f8d23c5387d52bc8780f3171d0043d7",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_07",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. My travel dates follow the registered calendar `dense_90_o14`. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "f35c855c21c607487ba4a7a3527dd7b029dc8929599d859dbbbea0d75a697ffe",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_08",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_100_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "479c6c0957c16757a1922149c0f734d486c6a6f22675bb3d753721221ddd1ec1",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_09",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. My travel dates follow the registered calendar `dense_120_o2`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "059e98b8715afaa18173d2118dd0a82857a231c62b6a30c1e65c8bff0fa60022",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_stable_10",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_170_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `quick_return` or `single`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "46115a242c512241aefc47e4a1ca2f020ca80da31f7fb82d183a671ec752ade8",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_01",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o2` or `dense_20_o2` are still possible. The daily journey pattern is still uncertain; it could be `four_separate` or `separate_return`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "61f5e6fb53be523bc260a0553915e3775bafcbd1a1855830e172035fca5edfed",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_02",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I have not yet narrowed down the travel dates: the registered calendars `dense_1_o7` or `dense_20_o7` are still possible. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `quick_return` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "6e68065b84d5a877d1fb7646e1d6c30a5c39c5bf36651910f55190744ec423d8",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_03",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. On each travel day, my journeys follow the registered `edge_return` timing pattern. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o14` or `dense_20_o14` are still possible. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "9eee77febf91c835ea24bca5f50a628dc06bbe4b9de6c24254ec913c496d9737",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_04",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `four_separate` or `separate_return`, using the registered meanings of those patterns. I need to travel in both Frimobil zones 10 and 11. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o0` or `dense_20_o0` are still possible. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "542cda26f8e7e6bcf6edfb90e801830b1839de36ce69a8d4d20ffbbf23e84b97",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_05",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o2` or `dense_20_o2` are still possible. On each travel day, my journeys follow the registered `four_separate` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "a8d0692b7900aad03c8b88225c0a0e70fc3a2d4514f27604b587c2d119f1863c",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_06",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I have not yet narrowed down the travel dates: the registered calendars `dense_1_o7` or `dense_20_o7` are still possible. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `single` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "4c5b253afcbc28530c7e31d591994776ba33cdbb958f4fd9c51a1fe2778f5145",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_07",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel is confined to Frimobil zone 10. The daily journey pattern is still uncertain; it could be `four_separate` or `separate_return`, using the registered meanings of those patterns. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o14` or `dense_20_o14` are still possible. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "db4b4b62c351fbd82245250389c23da70625ba52f005882baea2f5127d41c00a",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_08",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `edge_return` timing pattern. I need to travel in both Frimobil zones 10 and 11. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o0` or `dense_20_o0` are still possible. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "d267554ffe3d5b736e7d451f447184e7c0ae86aef7084c45598f5a1c5404ee02",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_09",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. My travel is confined to Frimobil zone 10. I have not yet narrowed down the travel dates: the registered calendars `dense_1_o2` or `dense_20_o2` are still possible. On each travel day, my journeys follow the registered `separate_return` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "0a722aa0528a090483785c01e3cd88d4b5f1141d381a61ec3f201db59b539d85",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_coarse_variable_10",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I have not yet narrowed down the travel dates: the registered calendars `dense_1_o7` or `dense_20_o7` are still possible. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. The daily journey pattern is still uncertain; it could be `four_separate` or `separate_return`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "ee198bfbe76c2068f2cb557cce5c76855362b6c6217dd57944ef4b2ee4d9d881",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_01",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. I have not yet confirmed whether I will need only Frimobil zone 10 or both Frimobil zones 10 and 11. I have not yet narrowed down the travel dates: the registered calendars `dense_7_o2` or `spaced_24_o2` are still possible. The daily journey pattern is still uncertain; it could be `quick_return` or `separate_return`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "b7f64eb6d47e42b1dae880312f902d4dc78e64c9fdff55630129e55265bf7812",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_02",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_5_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `quick_return` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "ed9008c492c8167c90f30a3c2367ff9604bad531a85275fd80067ab26b250c97",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_03",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I have not yet confirmed whether I will need only Frimobil zone 10 or both Frimobil zones 10 and 11. The daily journey pattern is still uncertain; it could be `quick_return` or `separate_return`, using the registered meanings of those patterns. I have not yet narrowed down the travel dates: the registered calendars `dense_7_o14` or `spaced_24_o14` are still possible. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "edc73033adf44321d95e4cdfe4e32b0c2f91cfa69b91580080dd12dbfad8a2f9",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_04",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `separate_return` timing pattern. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_30_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "8e81bf07f7e550cc3274c6fa1961cb21c3bb81d1f9a43ed0641ccd61bdb17cab",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_05",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. I have not yet confirmed whether I will need only Frimobil zone 10 or both Frimobil zones 10 and 11. I have not yet narrowed down the travel dates: the registered calendars `dense_7_o2` or `spaced_24_o2` are still possible. The daily journey pattern is still uncertain; it could be `quick_return` or `separate_return`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "b7f64eb6d47e42b1dae880312f902d4dc78e64c9fdff55630129e55265bf7812",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_06",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_75_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `single` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "18540a3dfef5f5bfff96c3ac9d0a33ca2acdfef36b8a93c0963bd2630ee2688b",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_07",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I have not yet confirmed whether I will need only Frimobil zone 10 or both Frimobil zones 10 and 11. The daily journey pattern is still uncertain; it could be `quick_return` or `separate_return`, using the registered meanings of those patterns. I have not yet narrowed down the travel dates: the registered calendars `dense_7_o14` or `spaced_24_o14` are still possible. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "edc73033adf44321d95e4cdfe4e32b0c2f91cfa69b91580080dd12dbfad8a2f9",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_08",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `edge_return` timing pattern. I need to travel in both Frimobil zones 10 and 11. My travel dates follow the registered calendar `dense_100_o0`. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "25c714f0c55b92a2bf655958141925dfffa67d7c01b49ec9aceb7e1bb8f4d4f3",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_09",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. I have not yet confirmed whether I will need only Frimobil zone 10 or both Frimobil zones 10 and 11. I have not yet narrowed down the travel dates: the registered calendars `dense_7_o2` or `spaced_24_o2` are still possible. The daily journey pattern is still uncertain; it could be `quick_return` or `separate_return`, using the registered meanings of those patterns. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "b7f64eb6d47e42b1dae880312f902d4dc78e64c9fdff55630129e55265bf7812",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  },
+  {
+    "case_id": "test_missing_corrected_10",
+    "form_id": "natural_0",
+    "source_kind": "public_paraphrase",
+    "text": "My travel dates follow the registered calendar `dense_170_o7`. I need to travel in both Frimobil zones 10 and 11. I am 30, a resident, and making a first purchase, so my declared traveller category is `adult30_resident_first`. On each travel day, my journeys follow the registered `four_separate` timing pattern. Please compare ordinary fares under the common task conditions.",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_public_file": "data/application/public_cases.json",
+    "source_public_file_sha256": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "source_visible_state_sha256": "3c3308137c5805b4f80d279036cda4ec0ab4c258b8ea6b7789e9087a3e3e79f5",
+    "authorship": {
+      "kind": "agent_authored",
+      "role": "independent_review",
+      "human_authored": false,
+      "method": "Four fixed sentence orders; exact public option names retained; order chosen by existing numeric case suffix"
+    },
+    "selection": {
+      "versions_per_base": 1,
+      "system_runs_used_to_choose_text": 0,
+      "hidden_answers_or_future_events_used": false,
+      "new_independent_scenario": false
+    },
+    "scope": "Natural sentence framing of the same registered symbols; not authentic user utterances or an unrestricted language benchmark",
+    "execution_status": "deferred_not_run",
+    "included_in_current_formal_comparison": false
+  }
+]

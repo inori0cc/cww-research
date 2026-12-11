@@ -1,0 +1,95 @@
+{
+  "status": "preflight_passed_real_observations_pending",
+  "independent_tests_passed": 16,
+  "model_calls": 0,
+  "natural_forms": {
+    "records": 40,
+    "fields_verified": 160,
+    "new_independent_scenarios": 0,
+    "sha256": "4da730f88e5328b8ccacf5c2f993e312e69067071364613a3ff6e6dc2194506e",
+    "status": "deferred_not_run",
+    "included_in_formal_denominators": false
+  },
+  "ordinary_test_reference": {
+    "cases": 40,
+    "regimes": {
+      "ordinary_mixed_z1": 20,
+      "ordinary_mixed_z2": 20
+    },
+    "distinct_minimum_costs": 16,
+    "minimum_cents_range": [
+      300,
+      48600
+    ]
+  },
+  "source_sha256": {
+    "application/protocol.md": "56779ac57946b190e60d2ed2032297fb3bb9fd48a3e5d7fc8620b9fe0661174e",
+    "application/cww.py": "f348067f4602816583c7a31c0c2d403dcb157f3cbc5e3f0bd0640b9eeb4d3bb0",
+    "application/llm.py": "cd3dd837389469ee84a419b85196a6d62c979b24665079976fd7ad92a5a180e3",
+    "application/evaluation.py": "cbf0259e2f77f920edb5c2883f31cce618ffe824c6f23e531a8d3c7b89e5fb6f",
+    "application/score_llm.py": "84d8d42a1eec465d340f332c137bbc3d87a71631b03eae47ff988cfcd0455632",
+    "application/fare.py": "86fbc32801a8e84dc466845216df8c80efe60cd1e5f266291faca690f9a727b0",
+    "application/reference.py": "90ca235db964250948918ae3a328847e05b8b9a4d722fbc87a8778a72c8f03cd",
+    "docs/reference/APPLICATION.md": "27d8f74c748799d84f40d3ab50fedbbd56d9a76a80b77bbc0fcb13f0f64f9e78",
+    "data/application/public_cases.json": "52b6f16a4f061bd675a55bcc7bf09cdca00ee8bbd77e85ce4ed2ae31d4cb0fb5",
+    "tests/test_application_independent.py": "b74911c155bc77838c93c445d87fba0e2ceb4c1b86f5804dd45b47f98dc554bb",
+    "application/ap2.py": "f4b37cbd25413f4ee8a832dcc717b9005f56508c997d3be9a1c034b242c01c6c",
+    "docs/APPLICATION_PROTOCOL.md": "e06a467e8ff998e8a97bf1ef600320ec11683506965e29db3d211a2612bac70c",
+    "application/llm_ap2.py": "2de2988c69fc1e57a7d6f169435e667f7a12b76b2d5b54c27d994364088f8174",
+    "application/ap2_score.py": "f48a03a11419db831059b027f154434df9da887629f93bd874a202d7aec950db",
+    "application/ap2_cww.py": "61fd961af4327b947f23aae82a8d3e9854c83e4c621acbd40731e49fe2f0cacc",
+    "review/prepare_semantic_review.py": "eabadf58379821bcd5179f3762326d37cf08809f72d22914c8d16f39f2de082f"
+  },
+  "limits": [
+    "No real LLM output has yet been evaluated by this reviewer; no model/server was started by this reviewer",
+    "16 local tests use either deterministic functions or isolated fake transport and are not genuine LLM evidence",
+    "Natural sentence material is deferred and excluded from the formal comparison",
+    "Overlength text may be reviewed diagnostically but cannot count as recovery achieved within the common120-word budget"
+  ],
+  "current_formal_scope": {
+    "semantic_records": 72,
+    "registered_text_records": 216,
+    "natural_records": 0
+  },
+  "mechanism_checks": {
+    "sealed_input_counterfactual_invariance": true,
+    "heldout_statistic_counterfactual_invariance": true,
+    "text_reply_does_not_reveal_unrequested_state": true,
+    "same_regime_does_not_imply_plan_stability": true,
+    "same_cost_different_dates_does_not_imply_plan_stability": true
+  },
+  "pending_before_formal_run": [
+    "Verify actual model/runtime/prompt/code identity in real run manifests"
+  ],
+  "new_collector_findings": [
+    {
+      "id": "AP2-request-budget-correction",
+      "severity": "blocking_before_formal_collection",
+      "status": "fixed_independently_verified",
+      "source": "application/llm_ap2.py Consultation.apply",
+      "regression": "tests/test_application_independent.py::test_ap2_asks_interrupted_by_correction_still_consume_the_field_budget",
+      "observed": 0,
+      "expected": 6,
+      "counterexample": "An ask of six fields triggers a correction; zero attempts are counted, permitting more than the registered six displayed field requests."
+    },
+    {
+      "id": "AP2-final-resume-counters",
+      "severity": "audit_consistency",
+      "status": "fixed_independently_verified",
+      "source": "application/llm_ap2.py _run_one finals branch",
+      "issue": "Final advice persisted without completed is resumed without restoring final request/quote/decision counters; completion telemetry can regress."
+    },
+    {
+      "id": "AP2-intended-inventory-binding",
+      "severity": "blocking_before_formal_collection",
+      "status": "fixed_independently_verified",
+      "regression": "test_ap2_scorer_rejects_inventory_that_drops_a_frozen_intended_id",
+      "issue": "Scorer now binds inventory IDs and metadata to identity and prepared input records."
+    }
+  ],
+  "pending_after_real_run": [
+    "All intended actual IDs/counts/status and no duplicate generation audit",
+    "Agent-assisted visible-text evidence review of every test semantic trajectory and differing registered-text outputs",
+    "Person/base-case paired result and family sensitivity audit"
+  ]
+}

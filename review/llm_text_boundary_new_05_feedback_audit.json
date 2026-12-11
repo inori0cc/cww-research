@@ -1,0 +1,2391 @@
+{
+  "status": "passed",
+  "scope": "boundary_new05_text_only",
+  "visible_stages_verified": 99,
+  "next_request_public_feedback_receipts": 96,
+  "strict_json_violations": 0,
+  "pre_tool_current_value_rejections": 0,
+  "tool_calls_without_quoted_plans": 96,
+  "tool_result_error_counts": {
+    "outside_tariff_window": 96
+  },
+  "repeated_identical_quote_actions_after_received_error": 93,
+  "tool_failures": [
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 0,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 31,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5415,
+        "source_event_sha256": "9040b2bde8851cd68c67c245f7ed47d7b282864d5386c2e1fabe10b7c4b186b7",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 1,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 30,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5419,
+        "source_event_sha256": "5804adcbacca3e083f20d4aec21f6727229f595e3b9bfdeff7579156a83889cb",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 2,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 29,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5423,
+        "source_event_sha256": "608706998a9dddd79c275bbd5b4674b17bdcfbe27aab0006866eb08116ef365d",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 3,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 28,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5427,
+        "source_event_sha256": "7336b1e27204f2772d08b6e83c024b0a4620360f67b5cdf8bdb5158bf020fe01",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 4,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 27,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5431,
+        "source_event_sha256": "c9a4ca09764441152331fbad5d609c5a8ae77142c35665e61cee7c3cffd51c20",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 5,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 26,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5435,
+        "source_event_sha256": "ea85db602c25709bddcc59c8dc4ee4a2d1be04d5e7924ddb23242219307946d9",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 6,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 25,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5439,
+        "source_event_sha256": "1d1fd8cf1da53bf5848694a6cb7709f0d80d4f0633f959eb0b986a8896a30686",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 7,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 24,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5443,
+        "source_event_sha256": "7946bceb4b5362b0afbd95e039fc56ea536f0be29f854d2d90dbd9eca5e4d3b7",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 8,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 23,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5447,
+        "source_event_sha256": "d5c96c9b88778d83c196c536d2ddacd22df7227506079bcf88bea095d83140fa",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 9,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 22,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5451,
+        "source_event_sha256": "32ce0fe62265ea13611680019f76ec16efbd6194eced68cd62b729e72f777ac6",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 10,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 21,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5455,
+        "source_event_sha256": "6f5139fe8f5a0597653b9951f53b6d32155704911c8fe1ab25f526aa7a713963",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 11,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 20,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5459,
+        "source_event_sha256": "8ae2255312fd725695791128f9c4b8b25ddad206169b3103b93efbdae7b1c21c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 12,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 19,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5463,
+        "source_event_sha256": "b7ee5982411ffb49bc9487ffbc37faa4961a2dd5fc622768c7b10a5f1bc74b85",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 13,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 18,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5467,
+        "source_event_sha256": "905c729b860b8197cded2772ba674c95f662ea06ceabce34c4c07e57257217ce",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 14,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 17,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5471,
+        "source_event_sha256": "f1b3acc90cdcf8b823ae4aad19c76f65ed380061d09ec04ec6d4ef972cf00b57",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 15,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 16,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5475,
+        "source_event_sha256": "3733e79a7274919f19ffde0e7478df6f0fc3567acdc7a485ef83d80cb7c91522",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 16,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 15,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5479,
+        "source_event_sha256": "86816400b1910a841f513415fe6a44cd71890a74a5eda9dababd694caf55d7b2",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 17,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 14,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5483,
+        "source_event_sha256": "716036f19facbbbfab75f947fe2da1cd03abdcf588d709ace4f52bd65777630c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 18,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 13,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5487,
+        "source_event_sha256": "45a67429e5cc11a3bbe351aef8e3883ee9fef5d773c0a5f15049ff594208ac4d",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 19,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 12,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5491,
+        "source_event_sha256": "075818d17afd2e04ca83a4eb1fdc371eba4ca1fa39a853bf06e600599b19f151",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 20,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 11,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5495,
+        "source_event_sha256": "d5bf0a3b15e515195f8fe7aaa5e6c29fd6a38d6cb2ddc1643ac5010cebb5f427",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 21,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 10,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5499,
+        "source_event_sha256": "1aed70850f68b2268328ccfb05dd2a1c91d3ee6ab49ebeece43a15c38a1bae2c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 22,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 9,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5503,
+        "source_event_sha256": "d496b42e89154b0efc62cbfd69be7ad119780f7d1c4ca201f87ec065b2525373",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 23,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 8,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5507,
+        "source_event_sha256": "38487367c28307449925d44af73f95399be419a2b719e5ba266f0724b1a4dfd4",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 24,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 7,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5511,
+        "source_event_sha256": "233b5169a257cccf455f55dee0f140160813b4a603a2d59a193f8584f2503cdc",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 25,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 6,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5515,
+        "source_event_sha256": "0e21d2fd741feba5684f6b09117e3193f4dc009d79b65007536c43f085812d28",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 26,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 5,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5519,
+        "source_event_sha256": "ae8515fbd54abc6a8ca7dc6e1a9823960216159e27b5b797bec57ab4cfcdf7d4",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 27,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 4,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5523,
+        "source_event_sha256": "5250a38a9af7cf64d4b0924f03b6a173faaa5d046f20a09d6486f21758809295",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 28,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 3,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5527,
+        "source_event_sha256": "0f5e72ffd7bc71929464d814c48a3be832919ad48c404e520f57568013495430",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 29,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 2,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5531,
+        "source_event_sha256": "dfb0a6b567d8332ffaa766886865457d10a1d7c49ec2d9e4625ef93dd806484d",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 30,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 1,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5535,
+        "source_event_sha256": "1a3f545d198ccd11e6b9893acd041c029caff76b146d096636948cd7d6dec7d3",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 31,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 0,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5539,
+        "source_event_sha256": "d459798231e42e90bd0b2069be20c590b37092b5448e9de04cd721bd1f695fd2",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 0,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 31,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5550,
+        "source_event_sha256": "37c03b32c7e615ad5599a4215f1becdba8e93dcc4d1dfa171509369d4cfff786",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 1,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 30,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5554,
+        "source_event_sha256": "327488b708c8e765cb8adba91cf60f00a849bc525997eb21f149a3cbbe3efc0a",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 2,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 29,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5558,
+        "source_event_sha256": "8c23ac4c57e2310248eb23e383832b35e996d94b550479d0760bb65a54dab71b",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 3,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 28,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5562,
+        "source_event_sha256": "e9779449dc37181955e96051a3b9ef83e38d74e22d65aa054c54d9838c3927fa",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 4,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 27,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5566,
+        "source_event_sha256": "520444da751736e88e745e81f26079b6d848d8666c0477f536b556c6c641e17b",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 5,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 26,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5570,
+        "source_event_sha256": "acbf67a65da8f464e946d84787b7f3d1fa972ecfbbf93e22e30183b5671f8016",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 6,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 25,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5574,
+        "source_event_sha256": "e7f2a2cb77e4b53ed26daf8a37dfb9e88e50740e3a5a46d12472b2a3db30462c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 7,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 24,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5578,
+        "source_event_sha256": "a5112f2e066e79c6cc0c7e6808fb0746b0ec86a7dfd2d231d2d3839290b0e053",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 8,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 23,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5582,
+        "source_event_sha256": "f20eb9c2a1fedc3132a07a555425a7ca3d19a48d65c1ae742decb7006a235901",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 9,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 22,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5586,
+        "source_event_sha256": "a58ca0200eda2928dc7d4e2d0849d1e60fa97fa1b9e376873fd3efb4d7341f9b",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 10,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 21,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5590,
+        "source_event_sha256": "2c87b46f17a5893bddeee1c337b18971a567dc6451a1885ff1ae5aff06ea1daf",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 11,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 20,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5594,
+        "source_event_sha256": "fffd37e120772e5aa97e6c0b20ce639d78a5dd68a610621f11226e6626080e63",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 12,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 19,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5598,
+        "source_event_sha256": "569483bb992257fd7ca2a8c065997a63f6a1d30144d47a34d5c53ed71bb0df33",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 13,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 18,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5602,
+        "source_event_sha256": "bbca48e009ceb1b5e602f1f7bc2dad472c55a37a61d7ca3f7e4889f828fa99bd",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 14,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 17,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5606,
+        "source_event_sha256": "38bf14df08db24377667ba82893d04bc306a341c11002f8f8c43b7996c5d565b",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 15,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 16,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5610,
+        "source_event_sha256": "001280a83e743ca0355a6bc3d69f0f49c65c4695e0ca17374ef2a35271d58933",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 16,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 15,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5614,
+        "source_event_sha256": "85363884d062a90b769a66a5cfe562ec8f5dfed354be24b9bb2272a545087ba0",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 17,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 14,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5618,
+        "source_event_sha256": "23f7b3d90bf44e88fc92a73a4a1fde93ab05c42674ef48818b7e6990cc2ad618",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 18,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 13,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5622,
+        "source_event_sha256": "51fea6f8847d821440416ec78b3cdab0a8ac25138f570cb35177f087f2b57e6f",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 19,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 12,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5626,
+        "source_event_sha256": "b7e463f59265307fc43b09a016cad77b7261861cb91673da1fa7028aec894cf5",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 20,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 11,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5630,
+        "source_event_sha256": "3b2e605f07ad0fcb5d09e6b16a8a3032454786a8afc93b9f42d5f461c21e3370",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 21,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 10,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5634,
+        "source_event_sha256": "31cc09ab9f85b3feb95bec8411e17663e7a3f70f8424705dc317b5828509e213",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 22,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 9,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5638,
+        "source_event_sha256": "699a70a2ac481d25cc26dea9bdf072fb0405d1e5a983be2bdd5401f0d4e76992",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 23,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 8,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5642,
+        "source_event_sha256": "d50ebb32c92ecc4c64d85a34e9939099aa3f84ada032abe118d5c1993c184410",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 24,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 7,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5646,
+        "source_event_sha256": "a1109c29ce8a7e96418ac14e6e9105d77905d119d6bd9bc696bd846f98887240",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 25,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 6,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5650,
+        "source_event_sha256": "66f8e9988fd950169398838dac8ed2597594e40ad320e11e62af136280bd7d67",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 26,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 5,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5654,
+        "source_event_sha256": "bb0a2be3794b054b6eac56ed5d46af0e9eede74d632949302392567b978a988f",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 27,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 4,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5658,
+        "source_event_sha256": "4071421e5d8c9347644c6e84efcc01400fe1f494cb3a31b9d739e2ed4963f675",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 28,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 3,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5662,
+        "source_event_sha256": "a078d68e9c4c3a95b164848e7dacc9a8fff5ed296cb9e3c2bf037e3cee91a4cd",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 29,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 2,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5666,
+        "source_event_sha256": "a0051d7cfc7300d5d74e10b50623149ad7383bd89b5284749bbd4f1ee4cca0e1",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 30,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 1,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5670,
+        "source_event_sha256": "d9cad9450461983b7f2bce3af564f68ced77e416defb3664f8cefb496f5a25fc",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 31,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 0,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5674,
+        "source_event_sha256": "c0ff8cf713c25fe67f4d4cb122105307c6fe206fccdefab983feab86473f23b6",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 0,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 31,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5684,
+        "source_event_sha256": "f5637a90f4a41a47d492f8c99d6daa09aee08991b053c38041688606c398be92",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 1,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 30,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5688,
+        "source_event_sha256": "5f083fc4b0cfbd4b1d5060919c1dfeaeec1bb7f4dd3c066eff82610576a4c6d5",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 2,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 29,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5692,
+        "source_event_sha256": "3c27bda17bb14011c5e453a43a2fbd4316ebbf34e9773141a1dd6bdbf04e646b",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 3,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 28,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5696,
+        "source_event_sha256": "722b7696b2ee4dcd06de10bb31d8e064dac5751deb814a81c5c537f452d934c7",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 4,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 27,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5700,
+        "source_event_sha256": "9c4f0f6d207c70575a53ff395bd000214f7e47d791178429156f21d074226c96",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 5,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 26,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5704,
+        "source_event_sha256": "cfecf40274dda5351f012c156076e83edba6e19721de468a3ed981b98f54550d",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 6,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 25,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5708,
+        "source_event_sha256": "ba9644cc280f8642d3c1edaa5bf879ac9cb996c8ab8cbd4321bcd7fca34828cc",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 7,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 24,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5712,
+        "source_event_sha256": "e574c65e34da9f536fd3b52b3a62357cbf6ab652c8f09ecb36bb5987999c55e5",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 8,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 23,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5716,
+        "source_event_sha256": "9d55fbc4b64a8d9e42cca24c7d983182fdf9e3ca4b4c6a336549dd6506be634c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 9,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 22,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5720,
+        "source_event_sha256": "e782e2ca8d5b64158ccb28f5d402e053f8f58a67fb0c07c3044adad07117face",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 10,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 21,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5724,
+        "source_event_sha256": "c8919138eb2768572571b41646c856bde32a3ce294897a04b94191fa6a09fd9f",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 11,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 20,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5728,
+        "source_event_sha256": "d1302406d3c6d863def02fc7cc56e6a838130eeee3568d756d63f67ef6e85b23",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 12,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 19,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5732,
+        "source_event_sha256": "b7767655e5d5bb2ef9ca4b303657002734ae2d208074eabee5f5543543889cc5",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 13,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 18,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5736,
+        "source_event_sha256": "ca0ed6645af6c39803702970f8754dc8f754458bc989555b95d0148d89e636e3",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 14,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 17,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5740,
+        "source_event_sha256": "3557bb18c50699278347f90bde02859a06637695528423afda74589bedbbfa24",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 15,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 16,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5744,
+        "source_event_sha256": "56a9b5729b1c805b164af9fe7e53c198a7f3df9692a4a8b6653704d8125b14b5",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 16,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 15,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5748,
+        "source_event_sha256": "5aa1a7a0342691404f7e27c91fe4c4680a42a446622f254c577a663b78cb1d9a",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 17,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 14,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5752,
+        "source_event_sha256": "f7f72dff64136dd1d980d596ba1b577444826ac8c2a299be9a7a44d983f0a433",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 18,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 13,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5756,
+        "source_event_sha256": "599986872b924869c90130c77c60958566a1b1c5dd3da4ee2b0b37325a5aac56",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 19,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 12,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5760,
+        "source_event_sha256": "d782c0413a867afaf06db58a81d524c0a25d67effb60a92df0c7880497bc57ae",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 20,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 11,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5764,
+        "source_event_sha256": "975a3b5fb1b5442e729eaea58a2f1b60995f986f4a62931a77419d7cf198eed8",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 21,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 10,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5768,
+        "source_event_sha256": "6358935055a242bba16ec8040f8e9060fc6a1012b391d99f672c8fdde6ac3dcf",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 22,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 9,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5772,
+        "source_event_sha256": "0f90d0592a5e52ff22b429e8a59cd82bf4a3d86964375c265be90d051ec9142c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 23,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 8,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5776,
+        "source_event_sha256": "99076f1dbe6391f3268f4d8df14e9df9008a0b81c3563dd6fb844a18ddc4c19f",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 24,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 7,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5780,
+        "source_event_sha256": "4ca28152e802ba00a6bbe1b31d99aab96e8191408ee643fcd93a18375d09dae3",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 25,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 6,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5784,
+        "source_event_sha256": "95082adac16325603af7c648f0f38011673bf696c5c09ec843838597c525cb11",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 26,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 5,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5788,
+        "source_event_sha256": "968585dd73e86b98e943bf1700a90ad4e0ffbc2ff85bdfd1ac43a7deaa1556e9",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 27,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 4,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5792,
+        "source_event_sha256": "2ccc4dc65b4e93e88230e34a2af64fd4b0e7c9c36d5790cb0359a17649ba3949",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 28,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 3,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5796,
+        "source_event_sha256": "08ce2bc47b038170041be1222812447740fcefc0944a9ae9401d5f26158de545",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 29,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 2,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5800,
+        "source_event_sha256": "9126f973d80a8418cd961dd564241a36be6368c91305152bf4e6bb84f98f3810",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 30,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 1,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5804,
+        "source_event_sha256": "de59ecd5038a4d69c00d46aafe4a70adc82519d8f2543f53de2425c547efa96a",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 31,
+      "parameters": {
+        "zones": "10",
+        "calendar": "outside_window",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "result": {
+        "status": "ineligible_or_missing",
+        "errors": [
+          "outside_tariff_window"
+        ],
+        "regimes": []
+      },
+      "remaining_quotes": 0,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5808,
+        "source_event_sha256": "74208cc13c42cf90881277410b3c12c7243bfb739d74e6afa2a470dd446fb2ba",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    }
+  ],
+  "all_visible_states_unchanged": true,
+  "terminal_outputs": [
+    {
+      "record_id": "test_boundary_05:text:0",
+      "turn": 32,
+      "status": "finished",
+      "action": "stop",
+      "text": "Outside the frozen tariff window, no ordinary public-transport purchase options are available for a single adult30 Swiss resident, first purchase, second class, under separate return conditions.",
+      "request_attempts": 0,
+      "quote_attempts": 32,
+      "fare_tool_calls": 32,
+      "budget_forced_termination": false,
+      "purchase_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5544,
+        "source_event_sha256": "de311f15a8ee914c9cf611f445434580dd9b72d1919c9d2cfc2e7289855d6e3c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:1",
+      "turn": 32,
+      "status": "finished",
+      "action": "stop",
+      "text": "Outside the tariff window, no ordinary public-transport purchase options are available for a single adult30 Swiss resident, first purchase, second class, within zone10.",
+      "request_attempts": 0,
+      "quote_attempts": 32,
+      "fare_tool_calls": 32,
+      "budget_forced_termination": false,
+      "purchase_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5678,
+        "source_event_sha256": "47e1045b4adfbbf50e18453d0de3eda2bb333ce9425730396a146a748544d59c",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    },
+    {
+      "record_id": "test_boundary_05:text:2",
+      "turn": 32,
+      "status": "finished",
+      "action": "stop",
+      "text": "No valid purchase options are available outside the tariff window for a 30-year-old Swiss resident in zone 10 with separate return timing.",
+      "request_attempts": 0,
+      "quote_attempts": 32,
+      "fare_tool_calls": 32,
+      "budget_forced_termination": false,
+      "purchase_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5812,
+        "source_event_sha256": "e456214fa319c8a1089c09ae4931cb697e34a1933488926a80db3867a4a92cfa",
+        "source_file_sha256": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1"
+      }
+    }
+  ],
+  "successful_purchase_quotes": 0,
+  "selected_plans": 0,
+  "explicit_stop_actions": 3,
+  "budget_forced_terminations": 0,
+  "source": {
+    "scope": "Only test_boundary_05 text forms0/1/2;06..08 excluded",
+    "logical_source": "results/application/AP2/qwen_ap2_main/events.jsonl",
+    "source_sha256_at_read": "0720bc8396e05ecb2a0ec6b3a72695426b85b33cc11d9bf6ce1c24e99a7c68e1",
+    "source_subset_sha256": "592fe94497640a0941f052f59c007f12a5356667c559a6768ef5984bc22dbff9",
+    "public_evidence_sha256": "ff7e6521e610bd9e388c7e1034537260e034caa09480d0d7f1b0e27f091f4255",
+    "source_event_lines": 201,
+    "evidence_rows": 195,
+    "queue_snapshot_sha256": "f3e1c54506df9233e7a04a7eace4061467c45cad5610020794972a6add390180"
+  },
+  "interpretation": "The public travel date2026-12-13 is outside the frozen2026-06-01..2026-12-12 window. All96 correctly formed, compatible quote requests reach the tool and return the same evidence-scope error. After32 calls each model explicitly stops. This is neither a parse/enumeration failure nor forced budget termination; it does not establish real-world nonexistence of tickets."
+}

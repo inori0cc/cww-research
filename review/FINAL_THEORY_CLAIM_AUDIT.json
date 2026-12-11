@@ -1,0 +1,924 @@
+{
+  "audit_version": "final-theory-claims-1",
+  "completed_at_utc": "2026-12-11T02:21:25.393373+00:00",
+  "mode": "bounded_claim_numeric_audit",
+  "status": "12_claims_supported_after_owner_wording_corrections",
+  "scope": "Four documents against existing frozen protocol/results/CSV/JSON; read-only semantic source inspection; no experimental rerun or paper search.",
+  "canonical_path_note": "PROJECT_OVERVIEW.zh.md is at project root, not docs/.",
+  "claims": [
+    {
+      "id": "T01",
+      "title": "队列、标签率、稀疏组合和划分",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 23,
+          "anchor": "理论主数据为 Optima"
+        },
+        {
+          "file": "PROJECT_OVERVIEW.zh.md",
+          "line": 13,
+          "anchor": "理论数据是真实调查"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/cohort.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/data/people.csv",
+          "selector": ""
+        },
+        {
+          "file": "theory/data/splits.csv",
+          "selector": ""
+        },
+        {
+          "file": "theory/PROTOCOL.md",
+          "selector": "数据与方法保持项"
+        }
+      ],
+      "finding": "1522人、758/170阳性、49.8%/11.2%、231组合及189个不足10人的组合均一致；5外折×3内折按人划分。",
+      "observed_values": {
+        "n_people": 1522,
+        "unique_people": 1522,
+        "half_positive": 758,
+        "ga_positive": 170,
+        "half_rate": 0.4980289093298292,
+        "ga_rate": 0.1116951379763469,
+        "cells": 231,
+        "cells_under_10": 189,
+        "outer_folds": 5,
+        "inner_folds": 3
+      }
+    },
+    {
+      "id": "T02",
+      "title": "B/C/E 和 Type-1 身份",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 33,
+          "anchor": "三种表示都采用"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 9,
+          "anchor": "Interval Type-2"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/empirical/rq1_exploratory.py",
+          "selector": "attitude_embedding / fit_exploratory"
+        },
+        {
+          "file": "theory/empirical/vocabulary.py",
+          "selector": "Type-1; fit_vocabulary"
+        },
+        {
+          "file": "theory/PROTOCOL.md",
+          "selector": "表示保持项"
+        }
+      ],
+      "finding": "B保留五档硬态度；C合并{1,2}/{3}/{4,5}；E保持同一等价类并增加0.25中档激活。距离仍为三词模糊词典。文档没有把Type-1工程实现冒称原Interval Type-2完整复现，亦未把E当实测词义。",
+      "observed_values": {
+        "B_codes": 5,
+        "C_E_equivalence_classes": 3,
+        "E_extra_activation": 0.25,
+        "distance_terms": 3,
+        "implementation_type": "Type-1"
+      }
+    },
+    {
+      "id": "T03",
+      "title": "支持门槛与95%规则预算",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 35,
+          "anchor": "规则最多含两个"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 43,
+          "anchor": "各内折等权平均后"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 45,
+          "anchor": "95% 是工程饱和标准"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/PROTOCOL.md",
+          "selector": "RQ1规则预算"
+        },
+        {
+          "file": "theory/connected/budget.py",
+          "selector": "rule_statistics; prefix_curve; choose_budget"
+        },
+        {
+          "file": "theory/results/rq1/freeze.json",
+          "selector": ""
+        }
+      ],
+      "finding": "N≥30/M≥15/n_eff≥30、最多两不同字段和min匹配保持。训练内从0–24排序前缀选同时达到最大Cb/Ab的95%的最小K。不是95%真实信息、统计等效或全局最少规则。",
+      "observed_values": {
+        "K_grid": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "primary_retention": 0.95,
+        "retentions": [
+          0.9,
+          0.95,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "T04",
+      "title": "RQ1覆盖、关联与重复质量",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 51,
+          "anchor": "Cb 从 0.8675"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 7,
+          "anchor": "共享激活未稳定优于"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq1/selected_summary_ci.csv",
+          "selector": "half B/C: Cb,Ab,redundancy_fraction"
+        },
+        {
+          "file": "theory/results/rq1/paired_summary_comparisons.csv",
+          "selector": "C-B/E-C: Cb,Ab"
+        },
+        {
+          "file": "theory/RESULTS.zh.md",
+          "selector": "RQ1主表"
+        }
+      ],
+      "finding": "Cb 0.8675→0.9326、Ab 0.06175→0.07789、重复质量67.7%→76.7%均正确。C-B半价区间为正，同时冗余增加；E没有稳定增益的表述成立，但不能改成等效或普遍优势。",
+      "observed_values": [
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "B",
+          "task": "half",
+          "metric": "Cb",
+          "estimate": "0.8674784164773521",
+          "low": "0.7643142514931739",
+          "high": "0.9045114435747998",
+          "valid_draws": "2000"
+        },
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "B",
+          "task": "half",
+          "metric": "Ab",
+          "estimate": "0.06174683467857613",
+          "low": "0.05261256840302997",
+          "high": "0.07233309359557147",
+          "valid_draws": "2000"
+        },
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "B",
+          "task": "half",
+          "metric": "redundancy_fraction",
+          "estimate": "0.6768167721621976",
+          "low": "0.6693902204876223",
+          "high": "0.6840461132974524",
+          "valid_draws": "2000"
+        },
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "C",
+          "task": "half",
+          "metric": "Cb",
+          "estimate": "0.9325802969951937",
+          "low": "0.8741584649655251",
+          "high": "0.9526884437214048",
+          "valid_draws": "2000"
+        },
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "C",
+          "task": "half",
+          "metric": "Ab",
+          "estimate": "0.07788983924885469",
+          "low": "0.0659172235302128",
+          "high": "0.08512711540921594",
+          "valid_draws": "2000"
+        },
+        {
+          "n_bootstrap": "2000",
+          "unit": "person_within_outer_fold",
+          "estimator": "equal_weight_mean_of_five_fold_metrics",
+          "uncertainty_scope": "conditional_on_frozen_training_models_and_selected_K;test_support_and_direction_recomputed",
+          "exploratory": "True",
+          "interval": "nominal_95_percent_percentile_no_multiplicity_adjustment",
+          "representation": "C",
+          "task": "half",
+          "metric": "redundancy_fraction",
+          "estimate": "0.7673992511117865",
+          "low": "0.7624343158327166",
+          "high": "0.7719985773019523",
+          "valid_draws": "2000"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "title": "RQ2确定证书、停止和可见快照",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 57,
+          "anchor": "本轮距离原值预先精确已知"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 61,
+          "anchor": "快照的 `known_state`"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 8,
+          "anchor": "才给确定判断"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 37,
+          "anchor": "不是所有停止的条件"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/PROTOCOL.md",
+          "selector": "RQ2证书和知识不足停止"
+        },
+        {
+          "file": "theory/connected/replay.py",
+          "selector": "classify_completions; snapshot"
+        },
+        {
+          "file": "theory/results/rq2/RESULTS.md",
+          "selector": "知识不足停止"
+        },
+        {
+          "file": "theory/results/rq2/primary_snapshots.jsonl.gz",
+          "selector": "first initial known_state schema inspected"
+        }
+      ],
+      "finding": "375完成输入、同激活中性对比d、1e-12容差与全部支持/同状态的确定条件一致。两处初读歧义已由文档负责人修复并复验：保持未决的知识不足/域外停止有别于确定；快照不保存尚未问的隐藏原值。",
+      "observed_values": {
+        "completion_count": 375,
+        "tolerance": 1e-12,
+        "nondefinite_stop_reasons": [
+          "out_of_domain_fixed_distance",
+          "all_remaining_targets_unsupported"
+        ],
+        "known_state": "distance exact/initially_known; other fields allowed/level"
+      }
+    },
+    {
+      "id": "T06",
+      "title": "RQ2问数、披露量与覆盖数值",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 75,
+          "anchor": "B 的自适应精问"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 51,
+          "anchor": "披露量是集合大小减少"
+        },
+        {
+          "file": "PROJECT_OVERVIEW.zh.md",
+          "line": 8,
+          "anchor": "不能把少披露写成少问"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq2/summary.csv",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/rq2/paired_bootstrap.csv",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/rq2/RESULTS.md",
+          "selector": ""
+        }
+      ],
+      "finding": "B精问少0.142问；C/E粗精少披露1.478/1.337 bits、总问数差区间含0。两票确定覆盖94.94/95.66/93.17%。文档正确区分少问、少披露、标签准确率及实际人类负担。",
+      "observed_values": [
+        {
+          "rep": "B",
+          "comparison": "adaptive_exact-minus-fixed_exact",
+          "metric": "questions",
+          "difference": "-0.14191852825229961",
+          "low": "-0.16951379763469118",
+          "high": "-0.11366622864651774",
+          "n_people": "1522",
+          "replicates": "2000",
+          "scope": "conditional_on_frozen_models_and_development_selected_plans"
+        },
+        {
+          "rep": "C",
+          "comparison": "adaptive_mixed-minus-fixed_mixed",
+          "metric": "questions",
+          "difference": "0.0",
+          "low": "-0.018396846254927726",
+          "high": "0.01775624178712212",
+          "n_people": "1522",
+          "replicates": "2000",
+          "scope": "conditional_on_frozen_models_and_development_selected_plans"
+        },
+        {
+          "rep": "C",
+          "comparison": "adaptive_mixed-minus-fixed_mixed",
+          "metric": "disclosure_bits",
+          "difference": "-1.4778074721004812",
+          "low": "-1.5275027048796095",
+          "high": "-1.428004002904667",
+          "n_people": "1522",
+          "replicates": "2000",
+          "scope": "conditional_on_frozen_models_and_development_selected_plans"
+        },
+        {
+          "rep": "E",
+          "comparison": "adaptive_mixed-minus-fixed_mixed",
+          "metric": "questions",
+          "difference": "-0.000657030223390276",
+          "low": "-0.011826544021024968",
+          "high": "0.011169513797634692",
+          "n_people": "1522",
+          "replicates": "2000",
+          "scope": "conditional_on_frozen_models_and_development_selected_plans"
+        },
+        {
+          "rep": "E",
+          "comparison": "adaptive_mixed-minus-fixed_mixed",
+          "metric": "disclosure_bits",
+          "difference": "-1.3367189814352967",
+          "low": "-1.3778435762102903",
+          "high": "-1.2969065821308354",
+          "n_people": "1522",
+          "replicates": "2000",
+          "scope": "conditional_on_frozen_models_and_development_selected_plans"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "title": "各自模型一致与跨表示差异",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 75,
+          "anchor": "全部终态与**各自**完整模型一致"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 43,
+          "anchor": "模型稳定推进为真实任务正确"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 8,
+          "anchor": "模型一致不等于真实标签全对"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq2/summary.csv",
+          "selector": "all_terminal_statuses_match_full"
+        },
+        {
+          "file": "theory/results/representation_state_agreement.csv",
+          "selector": "a=C,b=B,task=half"
+        },
+        {
+          "file": "theory/PROTOCOL_AMENDMENTS.md",
+          "selector": "事后跨表示描述检查"
+        }
+      ],
+      "finding": "15种表示×策略终态均匹配各自完整模型，C/B半价全状态一致率0.820630749→82.1%。未把模型保真转成真实持票或费用准确性，也未把跨表示少问当作保持同一判断。",
+      "observed_values": {
+        "all_15_match_full": true,
+        "C_B_half_state_agreement": 0.8206307490144547
+      }
+    },
+    {
+      "id": "T08",
+      "title": "RQ3身份、权重与ask分母",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 79,
+          "anchor": "27,396 个初始/终止快照"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 85,
+          "anchor": "每表示 1,521 个实际初始 ask"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq2/primary_validation.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/rq3/execution.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/rq3/protocol.json",
+          "selector": "person_weighting"
+        },
+        {
+          "file": "theory/results/rq3/post_run_audit.json",
+          "selector": "actual_ask_precision_counts"
+        }
+      ],
+      "finding": "27396=1522×3×6；人内终止先平均五策略，再初始/终止各半。每表示真实初始ask1521，不用None识别取代问句恢复。C/E初始全为粗问的限制已披露。",
+      "observed_values": {
+        "primary_snapshots": 27396,
+        "people_per_rep": {
+          "B": 1522,
+          "C": 1522,
+          "E": 1522
+        },
+        "ask_state_count": {
+          "B": 1521,
+          "C": 1521,
+          "E": 1521
+        },
+        "actual_ask_precision_counts": {
+          "B": {
+            "exact": 1223,
+            "coarse": 298
+          },
+          "C": {
+            "coarse": 1521
+          },
+          "E": {
+            "coarse": 1521
+          }
+        },
+        "input_sha256": "304b6771724e14d224b40b8958fd1c177869908af6e94b1bb748f8d641b4b465"
+      }
+    },
+    {
+      "id": "T09",
+      "title": "RQ3字符、码本、形状误差与机器反解边界",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 79,
+          "anchor": "字符预算固定为"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 81,
+          "anchor": "公开码本含 3 个程度词"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 85,
+          "anchor": "140 字时组合词 L1"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 61,
+          "anchor": "验证当前快照上的机器恢复"
+        },
+        {
+          "file": "PROJECT_OVERVIEW.zh.md",
+          "line": 9,
+          "anchor": "140字符时改善形状重构"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq3/protocol.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/rq3/public_codebook.json",
+          "selector": "3 singles + 6 adjacent convex combinations"
+        },
+        {
+          "file": "theory/results/rq3/summary.csv",
+          "selector": "C: method/budget rows"
+        },
+        {
+          "file": "theory/results/rq3/READOUT.md",
+          "selector": ""
+        }
+      ],
+      "finding": "60/100/140/180是字符预算，非词数或token。3+6有限词典与原优化解码算法身份分清；C140组合0.0799673/单词0.1098845、C100组合0.4345865正确；60程度优先支持完整恢复为0。机器反解不是人类理解研究或通用最短篇幅证明。",
+      "observed_values": [
+        {
+          "method": "fixed_facts_single",
+          "budget": "100",
+          "shape_l1": "0.10988452136074925",
+          "support_complete": "1.0",
+          "ask_question_complete": "1.0"
+        },
+        {
+          "method": "fixed_facts_single",
+          "budget": "140",
+          "shape_l1": "0.10988452136074925",
+          "support_complete": "1.0",
+          "ask_question_complete": "1.0"
+        },
+        {
+          "method": "fixed_facts_composite",
+          "budget": "100",
+          "shape_l1": "0.4345864606554262",
+          "support_complete": "1.0",
+          "ask_question_complete": "1.0"
+        },
+        {
+          "method": "fixed_facts_composite",
+          "budget": "140",
+          "shape_l1": "0.0799672954126055",
+          "support_complete": "1.0",
+          "ask_question_complete": "1.0"
+        },
+        {
+          "method": "degree_first_single",
+          "budget": "60",
+          "shape_l1": "0.10988452136074925",
+          "support_complete": "0.0",
+          "ask_question_complete": "0.0"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "title": "域外1人及原因遗漏",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 87,
+          "anchor": "每表示有 1 名域外距离者"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 61,
+          "anchor": "当前域外者只被写为支持未达标"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 9,
+          "anchor": "当前域外原因尚未单独保留"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq3/post_run_audit.json",
+          "selector": "out_of_domain_source_flag_audit"
+        },
+        {
+          "file": "theory/results/chain_independent_review.json",
+          "selector": "rq3.domain_issue"
+        },
+        {
+          "file": "theory/results/rq2/summary.csv",
+          "selector": "out_of_domain_n"
+        }
+      ],
+      "finding": "每表示1名域外者仍在分母，6主要快照、两票均insufficient。out_of_domain字符串状态分母0不等于无人域外；零误述不证明域外原因恢复。各文档已正确保留此缺口。",
+      "observed_values": {
+        "people_per_rep": {
+          "B": 1,
+          "C": 1,
+          "E": 1
+        },
+        "person_ids_per_rep": {
+          "B": [
+            19610227
+          ],
+          "C": [
+            19610227
+          ],
+          "E": [
+            19610227
+          ]
+        },
+        "flagged_snapshots_per_rep": {
+          "B": 6,
+          "C": 6,
+          "E": 6
+        },
+        "flagged_target_states_per_rep": {
+          "B": {
+            "insufficient": 12
+          },
+          "C": {
+            "insufficient": 12
+          },
+          "E": {
+            "insufficient": 12
+          }
+        },
+        "out_of_domain_string_statuses_per_rep": {
+          "B": 0,
+          "C": 0,
+          "E": 0
+        },
+        "interpretation": "Each representation contains one out-of-domain person, retained in all denominators. All their target statuses are insufficient. The decoder evaluates an out_of_domain status string, not the separate source flag. The out-of-domain reason was not evaluated as an independent visible fact; a zero error incidence does not establish recovery of that reason."
+      }
+    },
+    {
+      "id": "T11",
+      "title": "应用显式备选不是模糊编码收益证据",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 91,
+          "anchor": "本轮 72 个语义输入直接给 compatible options"
+        },
+        {
+          "file": "docs/THEORY_AND_TRANSFER.md",
+          "line": 77,
+          "anchor": "迁移范围需按实际输入说明"
+        },
+        {
+          "file": "PROJECT_OVERVIEW.zh.md",
+          "line": 21,
+          "anchor": "当前场景直接给出相容备选"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 15,
+          "anchor": "没有直接检验 RQ1 的模糊词义编码优势"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "data/application/ap2_v2/preparation.json",
+          "selector": ""
+        },
+        {
+          "file": "data/application/ap2_v2/public_inputs.jsonl",
+          "selector": "actual visible_state/visible_text"
+        },
+        {
+          "file": "data/application/ap2_v2/transfer_manifest.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/PROTOCOL.md",
+          "selector": "历史持票任务与购票最优性分离"
+        }
+      ],
+      "finding": "72语义+216注册文本直接给备选；216条实际visible_text未用quick_or_edge。公共词典中存在该词并不等于本实验使用它。费用来自费率工具，历史背景不删产品、不补隐藏行程；共享明细不计语言优势。",
+      "observed_values": {
+        "mode_counts": {
+          "semantic": 72,
+          "text": 216
+        },
+        "actual_visible_text_uses_quick_or_edge": 0,
+        "natural_supplement_in_main": 0
+      }
+    },
+    {
+      "id": "T12",
+      "title": "探索性、条件区间与已有验证身份",
+      "status": "supported",
+      "document_locations": [
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 25,
+          "anchor": "该历史队列此前已被多次分析"
+        },
+        {
+          "file": "docs/RESEARCH_PLAN.md",
+          "line": 27,
+          "anchor": "已有发布验证覆盖 45 项通过的测试"
+        },
+        {
+          "file": "PROJECT_OVERVIEW.zh.md",
+          "line": 13,
+          "anchor": "数据被多次分析过"
+        },
+        {
+          "file": "docs/CLAIM_LEDGER.md",
+          "line": 3,
+          "anchor": "不是把看过结果后整理的命题称为事前假设"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "theory/results/rq1/selected_summary_ci.csv",
+          "selector": "unit/uncertainty_scope/interval"
+        },
+        {
+          "file": "theory/results/rq2/paired_bootstrap.csv",
+          "selector": "scope/replicates"
+        },
+        {
+          "file": "theory/results/rq3/protocol.json",
+          "selector": "bootstrap"
+        },
+        {
+          "file": "theory/results/pytest.log",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/release_validation.json",
+          "selector": ""
+        },
+        {
+          "file": "theory/results/chain_independent_review.json",
+          "selector": ""
+        }
+      ],
+      "finding": "45项为已有发布日志，本次未重跑；2000次按人bootstrap条件于冻结模型/已选规则，不含重训选择不确定性。历史队列重复分析、主表未统一多重校正、不是外部验证均已披露。",
+      "observed_values": {
+        "saved_test_count": 45,
+        "bootstrap_replicates": 2000,
+        "new_tests": 0,
+        "new_experiments": 0,
+        "model_calls": 0
+      }
+    }
+  ],
+  "numeric_mismatches": [],
+  "findings": [
+    {
+      "id": "F01",
+      "status": "resolved_by_document_owner_and_rechecked",
+      "initial_location": {
+        "file": "docs/CLAIM_LEDGER.md",
+        "line": 8
+      },
+      "original": "只有所有输入均获支持且结论一致才停止",
+      "issue": "确定判断条件被误写成所有停止条件。",
+      "evidence": "theory/connected/replay.py: classify_completions, plus theory/results/rq2/RESULTS.md",
+      "current_location": {
+        "file": "docs/CLAIM_LEDGER.md",
+        "line": 8,
+        "anchor": "才给确定判断"
+      },
+      "resolution": "已改为确定判断，并另写支持不足/域外可保留未决停止；THEORY_AND_TRANSFER进一步写清剩余目标全无支持的条件。"
+    },
+    {
+      "id": "F02",
+      "status": "resolved_by_document_owner_and_rechecked",
+      "initial_location": {
+        "file": "docs/RESEARCH_PLAN.md",
+        "line": 61
+      },
+      "original": "精确原值、模型身份、支持、范围、实际下一问及来源类型一同存入快照",
+      "issue": "可能误解为未问汽车/态度真值也写入可见快照。",
+      "evidence": "theory/connected/replay.py: snapshot; saved primary initial known_state",
+      "current_location": {
+        "file": "docs/RESEARCH_PLAN.md",
+        "line": 61,
+        "anchor": "快照的 `known_state`"
+      },
+      "resolution": "已明确精确distance以及其余字段allowed/level，未问原值不进入快照。"
+    }
+  ],
+  "execution_status_maintenance": {
+    "status": "updated_by_document_owner_during_audit",
+    "initial_issue": "方案和迁移文档仍写正式LLM尚未开始。",
+    "current": "现写CWW288已保存、12次开发运行已完成、正式LLM采集中，无完整主比较结论。",
+    "scope": "仅执行状态维护，不属于理论结果错误。"
+  },
+  "source_receipt_hash_checks": {
+    "connected/replay.py": true,
+    "connected/decode.py": true,
+    "connected/budget.py": true,
+    "PROTOCOL.md": true,
+    "tests/test_chain_independent.py": true
+  },
+  "application_source_still_matches_frozen_main_identity": true,
+  "checked_file_sha256": {
+    "PROJECT_OVERVIEW.zh.md": "26ff2e4df2e095d90e00e92a0e1369afbcb6cdd5c6787bf8f7654689712b49dd",
+    "data/application/ap2_v2/preparation.json": "692b5c429413a6e33a066798d3426fbc5e7590590bbeee5c1ff60fa394837f62",
+    "data/application/ap2_v2/public_inputs.jsonl": "8068fad058e2db63fdb2f6af4860fd408ef35543aef7f6e0e51bb7fdd01bf70e",
+    "data/application/ap2_v2/transfer_manifest.json": "25970f38c9a40d182845ee432f26d517e243974aa3dfccb25fc8ba18ffddbd4d",
+    "docs/CLAIM_LEDGER.md": "27f886971b5f2580e55e2970ebd9d4b8729e73a720b4608ec8bc3e3b07961962",
+    "docs/RESEARCH_PLAN.md": "e0675b2ae93d498bbf461298c95111b9884417cb6e93f703e998844982ef326e",
+    "docs/THEORY_AND_TRANSFER.md": "5d0b1fcddebc0a492226b94ac022615a4125414e32681c73c904ded8cfbcae77",
+    "theory/PROTOCOL.md": "a11ca9c0d771f7e3bd26efe118fab011278f0746c939c713938f48f0d0f4acc8",
+    "theory/PROTOCOL_AMENDMENTS.md": "d91c244f77a1a2540f1e1098fa1dce618e0947f03b58509c3185d40ea1c6dcfc",
+    "theory/RESULTS.zh.md": "ad4ba3429909808aa56543321f9ed3838c18b3bf6feb522ef13b3651fa44fb37",
+    "theory/connected/budget.py": "ab0b9ce1f99fc75dfbaa77e5cee5003d4f85704391f900de21cd740a05ae0d27",
+    "theory/connected/replay.py": "60a3979826f1b1585a4630f25938997842e89b1cd17c3a623e33348bb16751e9",
+    "theory/data/people.csv": "eaa8a3c58ee7b82d03576bbec8ebc5f096e6d67f376501c39203c8609bdef0a8",
+    "theory/data/splits.csv": "4c37074d9dc6e379e4435fd012e387039d007ee13238be37ef33022906d498ad",
+    "theory/empirical/rq1_exploratory.py": "5b668708f6678cbda76a00c0dc721cf0760cd4021c70d2182d7a25c0f746d4ae",
+    "theory/empirical/vocabulary.py": "dfb4c5868bef6d3b30346d9e03984b349fc626f21a28fba531086d42ca64ec7c",
+    "theory/results/chain_independent_review.json": "bb44d76d74140d0f0e3068749a491d2341b43722017098098d03254ffe04f920",
+    "theory/results/cohort.json": "68f30b36c0ceaf556e831a6555d142b3c01cdf38015c30bf14ebf0bc53125589",
+    "theory/results/pytest.log": "82648d4dc8a7b96db5e9ce60d5b67e4295043cb8991fdce806efc8b22cdfed1f",
+    "theory/results/release_validation.json": "9224f0c3a104c89ec3df79a95deebb530a10f36083b8dbedf2e8827744f0665f",
+    "theory/results/representation_state_agreement.csv": "b1d4f4b7c3b3287a1738dcd6195b110fa0e58d2e4b632859da88f80e2d5f6bcc",
+    "theory/results/rq1/freeze.json": "85dc18aba3c6f11f12af80878a1a66f4159406cfa5edeff5f0f63ccaebde6077",
+    "theory/results/rq1/paired_summary_comparisons.csv": "1a5f7d8d8884f650aa19c5a5d31c161e3bfb0f54e191c0e9883fc413cacf0119",
+    "theory/results/rq1/selected_summary_ci.csv": "78c86a560b5968973ddee07b77bc665e1f7c35fb8463371e2dbfae8c9353f8c7",
+    "theory/results/rq2/RESULTS.md": "1289009eddcd9062fcf447f9809376d9de3c2c9b559150f03a142e56b68740b0",
+    "theory/results/rq2/paired_bootstrap.csv": "e73e11ba2e61aafe2c0823c1fff7a719bd89cbcf65f2e482f00748c7acabdba2",
+    "theory/results/rq2/primary_snapshots.jsonl.gz": "304b6771724e14d224b40b8958fd1c177869908af6e94b1bb748f8d641b4b465",
+    "theory/results/rq2/primary_validation.json": "afc4c234b1642d1ca90020ad7bc24a549c3550a282481dbc35931a5cde1e79ad",
+    "theory/results/rq2/summary.csv": "0546ff7aaf83c1292b0fb1c0936ff76611fc445d841728ae5dbcf4016cef5c5b",
+    "theory/results/rq3/READOUT.md": "3263466bbe3d26c01f53f8453032f487ac8213193f93bc63cb2dff8df324c01b",
+    "theory/results/rq3/execution.json": "69d761f78a396f9c57c2dd9174b246520309c4142a73de4e6abdebe52c60ce49",
+    "theory/results/rq3/post_run_audit.json": "a413ce234b14f7458f87d006b049d1ce9f03fd7a7a90edc85035e226c4ed6b69",
+    "theory/results/rq3/protocol.json": "8a1043fbb7c714fdbc73574b8318f932cdf630ef1630613caf50a9c0e0ca8f07",
+    "theory/results/rq3/public_codebook.json": "21bb1421009e9884b7a125498209d36ae912de548353fe236255906e58ac3b8b",
+    "theory/results/rq3/summary.csv": "92c84ef561bda5b3a634ab9f9b3825f459847296f2393d8d0b13ae4ed127ca29"
+  },
+  "not_reverified": [
+    "Full model replay and statistical bootstrap were not rerun.",
+    "The historical45-test run is checked from saved log/receipt, not rerun.",
+    "External paper metadata/quotation context are outside this local audit.",
+    "Live LLM outcomes and final application semantic comparison are outside this theory audit."
+  ],
+  "writes_by_auditor": [
+    "review/FINAL_THEORY_CLAIM_AUDIT.md",
+    "review/FINAL_THEORY_CLAIM_AUDIT.json"
+  ],
+  "next_owner": "Root/document owners; keep final execution status aligned with actual saved run coverage."
+}

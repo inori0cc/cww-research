@@ -1,0 +1,200 @@
+{
+  "scope": "Independent direct summation of final ordinary-test raw score rows against frozen paired analysis; no generation or new experiment. Text has exactly three forms per base.",
+  "checks_passed": 24,
+  "semantic_review_stages_verified": 1225,
+  "analysis_sha256": "a71f77920bd43751690ae2f2144717248031faa5050664ae81d90abc0aa5b011",
+  "checks": [
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "answered",
+      "raw_total": 40,
+      "consultations": 40,
+      "base_mean": 1.0
+    },
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "robust_correct",
+      "raw_total": 40,
+      "consultations": 40,
+      "base_mean": 1.0
+    },
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "premature_certainty",
+      "raw_total": 0,
+      "consultations": 40,
+      "base_mean": 0.0
+    },
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "request_count",
+      "raw_total": 27,
+      "consultations": 40,
+      "base_mean": 0.675
+    },
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "quote_attempts",
+      "raw_total": 108,
+      "consultations": 40,
+      "base_mean": 2.7
+    },
+    {
+      "system": "cww",
+      "mode": "semantic",
+      "metric": "tool_calls",
+      "raw_total": 108,
+      "consultations": 40,
+      "base_mean": 2.7
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "answered",
+      "raw_total": 120,
+      "consultations": 120,
+      "base_mean": 1.0
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "robust_correct",
+      "raw_total": 120,
+      "consultations": 120,
+      "base_mean": 1.0
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "premature_certainty",
+      "raw_total": 0,
+      "consultations": 120,
+      "base_mean": 0.0
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "request_count",
+      "raw_total": 81,
+      "consultations": 120,
+      "base_mean": 0.675
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "quote_attempts",
+      "raw_total": 324,
+      "consultations": 120,
+      "base_mean": 2.7
+    },
+    {
+      "system": "cww",
+      "mode": "text",
+      "metric": "tool_calls",
+      "raw_total": 324,
+      "consultations": 120,
+      "base_mean": 2.7
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "answered",
+      "raw_total": 35,
+      "consultations": 40,
+      "base_mean": 0.875
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "robust_correct",
+      "raw_total": 19,
+      "consultations": 40,
+      "base_mean": 0.475
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "premature_certainty",
+      "raw_total": 16,
+      "consultations": 40,
+      "base_mean": 0.4
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "request_count",
+      "raw_total": 0,
+      "consultations": 40,
+      "base_mean": 0.0
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "quote_attempts",
+      "raw_total": 40,
+      "consultations": 40,
+      "base_mean": 1.0
+    },
+    {
+      "system": "llm",
+      "mode": "semantic",
+      "metric": "tool_calls",
+      "raw_total": 40,
+      "consultations": 40,
+      "base_mean": 1.0
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "answered",
+      "raw_total": 115,
+      "consultations": 120,
+      "base_mean": 0.9583333333333334
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "robust_correct",
+      "raw_total": 73,
+      "consultations": 120,
+      "base_mean": 0.6083333333333333
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "premature_certainty",
+      "raw_total": 42,
+      "consultations": 120,
+      "base_mean": 0.35
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "request_count",
+      "raw_total": 71,
+      "consultations": 120,
+      "base_mean": 0.5916666666666667
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "quote_attempts",
+      "raw_total": 269,
+      "consultations": 120,
+      "base_mean": 2.2416666666666667
+    },
+    {
+      "system": "llm",
+      "mode": "text",
+      "metric": "tool_calls",
+      "raw_total": 130,
+      "consultations": 120,
+      "base_mean": 1.0833333333333333
+    }
+  ]
+}

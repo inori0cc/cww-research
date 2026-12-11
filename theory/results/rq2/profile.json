@@ -1,0 +1,78 @@
+{
+  "version": "connected-replay-v1.0",
+  "records": [
+    {
+      "rep": "B",
+      "person_id": 30860031,
+      "unique_activation_vectors": 225,
+      "completion_batch_seconds": 0.012303083000006154,
+      "five_policy_seconds": 0.0037684999988414347,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "B",
+      "person_id": 54420062,
+      "unique_activation_vectors": 225,
+      "completion_batch_seconds": 0.011729542020475492,
+      "five_policy_seconds": 0.0036599159939214587,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "B",
+      "person_id": 42271192,
+      "unique_activation_vectors": 225,
+      "completion_batch_seconds": 0.01176787499571219,
+      "five_policy_seconds": 0.004444582998985425,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "C",
+      "person_id": 30860031,
+      "unique_activation_vectors": 63,
+      "completion_batch_seconds": 0.004470667015993968,
+      "five_policy_seconds": 0.0020559169934131205,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "C",
+      "person_id": 54420062,
+      "unique_activation_vectors": 57,
+      "completion_batch_seconds": 0.00372662500012666,
+      "five_policy_seconds": 0.0047177499800454825,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "C",
+      "person_id": 42271192,
+      "unique_activation_vectors": 63,
+      "completion_batch_seconds": 0.003923957992810756,
+      "five_policy_seconds": 0.003464584005996585,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "E",
+      "person_id": 30860031,
+      "unique_activation_vectors": 81,
+      "completion_batch_seconds": 0.005011790985008702,
+      "five_policy_seconds": 0.0019759169954340905,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "E",
+      "person_id": 54420062,
+      "unique_activation_vectors": 57,
+      "completion_batch_seconds": 0.003637332993093878,
+      "five_policy_seconds": 0.0029803340148646384,
+      "direct_full_enumeration_equality": true
+    },
+    {
+      "rep": "E",
+      "person_id": 42271192,
+      "unique_activation_vectors": 63,
+      "completion_batch_seconds": 0.0040868750074878335,
+      "five_policy_seconds": 0.0036665409861598164,
+      "direct_full_enumeration_equality": true
+    }
+  ],
+  "all_equivalence_checks_passed": true
+}

@@ -1,0 +1,2374 @@
+[
+  {
+    "case_id": "dev_complete_01",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o0"
+        ],
+        "timing": [
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o0; Timing: single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o0; Daily timing alternatives: single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o0; Journey timing: single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_complete_02",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o2; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o2; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o2; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_complete_03",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_14_o7"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_14_o7; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_14_o7; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_14_o7; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_complete_04",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o14"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o14; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o14; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o14; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_complete_05",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_60_o0"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_60_o0; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_60_o0; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_60_o0; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_stable_01",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o0; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o0; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o0; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_stable_02",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o2; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o2; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o2; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_stable_03",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_14_o7"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_14_o7; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_14_o7; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_14_o7; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_stable_04",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o14"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o14; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o14; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o14; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_stable_05",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_60_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_60_o0; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_60_o0; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_60_o0; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_variable_01",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o0",
+          "dense_20_o0"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o0 | dense_20_o0; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o0 | dense_20_o0; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o0 | dense_20_o0; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_variable_02",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_20_o2"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o2 | dense_20_o2; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o2 | dense_20_o2; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o2 | dense_20_o2; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_variable_03",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o7",
+          "dense_20_o7"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o7 | dense_20_o7; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o7 | dense_20_o7; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o7 | dense_20_o7; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_variable_04",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o14",
+          "dense_20_o14"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o14 | dense_20_o14; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o14 | dense_20_o14; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o14 | dense_20_o14; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_coarse_variable_05",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o0",
+          "dense_20_o0"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o0 | dense_20_o0; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o0 | dense_20_o0; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o0 | dense_20_o0; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_missing_corrected_01",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o0",
+          "spaced_24_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o0 | spaced_24_o0; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o0 | spaced_24_o0; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o0 | spaced_24_o0; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_missing_corrected_02",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o2; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o2; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o2; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_missing_corrected_03",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o7",
+          "spaced_24_o7"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o7 | spaced_24_o7; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o7 | spaced_24_o7; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o7 | spaced_24_o7; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_missing_corrected_04",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o14"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o14; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o14; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o14; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_missing_corrected_05",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o0",
+          "spaced_24_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o0 | spaced_24_o0; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o0 | spaced_24_o0; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o0 | spaced_24_o0; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_boundary_01",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "unconfirmed_zone",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "unknown"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: unknown; Calendar: dense_5_o2; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: unknown; Travel-date alternatives: dense_5_o2; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: unknown; Registered dates: dense_5_o2; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_boundary_02",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "unsupported_age",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "age23"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_5_o2; Timing: separate_return; Eligibility: age23. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_5_o2; Daily timing alternatives: separate_return; Traveller category: age23. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_5_o2; Journey timing: separate_return; Declared category: age23. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_boundary_03",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "missing_calendar",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "not_provided"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: not_provided; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: not_provided; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: not_provided; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "dev_boundary_04",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "inconsistent_timing",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "invalid_overlap"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_5_o2; Timing: invalid_overlap; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_5_o2; Daily timing alternatives: invalid_overlap; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_5_o2; Journey timing: invalid_overlap; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_01",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2"
+        ],
+        "timing": [
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2; Timing: single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2; Daily timing alternatives: single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2; Journey timing: single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_02",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o7"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o7; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o7; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o7; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_03",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_14_o14"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_14_o14; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_14_o14; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_14_o14; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_04",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o0"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o0; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o0; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o0; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_05",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_60_o2"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_60_o2; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_60_o2; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_60_o2; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_06",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_75_o7"
+        ],
+        "timing": [
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_75_o7; Timing: single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_75_o7; Daily timing alternatives: single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_75_o7; Journey timing: single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_07",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_90_o14"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_90_o14; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_90_o14; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_90_o14; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_08",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_100_o0"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_100_o0; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_100_o0; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_100_o0; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_09",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_120_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_120_o2; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_120_o2; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_120_o2; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_complete_10",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_170_o7"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_170_o7; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_170_o7; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_170_o7; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_01",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_02",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o7"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o7; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o7; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o7; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_03",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_14_o14"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_14_o14; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_14_o14; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_14_o14; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_04",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o0; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o0; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o0; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_05",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_60_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_60_o2; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_60_o2; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_60_o2; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_06",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_75_o7"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_75_o7; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_75_o7; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_75_o7; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_07",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_90_o14"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_90_o14; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_90_o14; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_90_o14; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_08",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_100_o0"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_100_o0; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_100_o0; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_100_o0; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_09",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_120_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_120_o2; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_120_o2; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_120_o2; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_stable_10",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_170_o7"
+        ],
+        "timing": [
+          "quick_return",
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_170_o7; Timing: quick_return | single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_170_o7; Daily timing alternatives: quick_return | single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_170_o7; Journey timing: quick_return | single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_01",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_20_o2"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2 | dense_20_o2; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2 | dense_20_o2; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2 | dense_20_o2; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_02",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o7",
+          "dense_20_o7"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o7 | dense_20_o7; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o7 | dense_20_o7; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o7 | dense_20_o7; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_03",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o14",
+          "dense_20_o14"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o14 | dense_20_o14; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o14 | dense_20_o14; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o14 | dense_20_o14; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_04",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o0",
+          "dense_20_o0"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o0 | dense_20_o0; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o0 | dense_20_o0; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o0 | dense_20_o0; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_05",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_20_o2"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2 | dense_20_o2; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2 | dense_20_o2; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2 | dense_20_o2; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_06",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o7",
+          "dense_20_o7"
+        ],
+        "timing": [
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o7 | dense_20_o7; Timing: single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o7 | dense_20_o7; Daily timing alternatives: single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o7 | dense_20_o7; Journey timing: single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_07",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o14",
+          "dense_20_o14"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o14 | dense_20_o14; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o14 | dense_20_o14; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o14 | dense_20_o14; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_08",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o0",
+          "dense_20_o0"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o0 | dense_20_o0; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o0 | dense_20_o0; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o0 | dense_20_o0; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_09",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_20_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2 | dense_20_o2; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2 | dense_20_o2; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2 | dense_20_o2; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_coarse_variable_10",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o7",
+          "dense_20_o7"
+        ],
+        "timing": [
+          "separate_return",
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_1_o7 | dense_20_o7; Timing: four_separate | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_1_o7 | dense_20_o7; Daily timing alternatives: four_separate | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_1_o7 | dense_20_o7; Journey timing: four_separate | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_01",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o2",
+          "spaced_24_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o2 | spaced_24_o2; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o2 | spaced_24_o2; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o2 | spaced_24_o2; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_02",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_5_o7"
+        ],
+        "timing": [
+          "quick_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_5_o7; Timing: quick_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_5_o7; Daily timing alternatives: quick_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_5_o7; Journey timing: quick_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_03",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o14",
+          "spaced_24_o14"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o14 | spaced_24_o14; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o14 | spaced_24_o14; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o14 | spaced_24_o14; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_04",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_30_o0"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_30_o0; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_30_o0; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_30_o0; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_05",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o2",
+          "spaced_24_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o2 | spaced_24_o2; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o2 | spaced_24_o2; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o2 | spaced_24_o2; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_06",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_75_o7"
+        ],
+        "timing": [
+          "single"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_75_o7; Timing: single; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_75_o7; Daily timing alternatives: single; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_75_o7; Journey timing: single; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_07",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o14",
+          "spaced_24_o14"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o14 | spaced_24_o14; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o14 | spaced_24_o14; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o14 | spaced_24_o14; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_08",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_100_o0"
+        ],
+        "timing": [
+          "edge_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_100_o0; Timing: edge_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_100_o0; Daily timing alternatives: edge_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_100_o0; Journey timing: edge_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_09",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_7_o2",
+          "spaced_24_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_7_o2 | spaced_24_o2; Timing: quick_return | separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_7_o2 | spaced_24_o2; Daily timing alternatives: quick_return | separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_7_o2 | spaced_24_o2; Journey timing: quick_return | separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_missing_corrected_10",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10+11"
+        ],
+        "calendar": [
+          "dense_170_o7"
+        ],
+        "timing": [
+          "four_separate"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10+11; Calendar: dense_170_o7; Timing: four_separate; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10+11; Travel-date alternatives: dense_170_o7; Daily timing alternatives: four_separate; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10+11; Registered dates: dense_170_o7; Journey timing: four_separate; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_01",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unconfirmed_zone",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "unknown"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: unknown; Calendar: dense_5_o2; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: unknown; Travel-date alternatives: dense_5_o2; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: unknown; Registered dates: dense_5_o2; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_02",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unsupported_age",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "age23"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_5_o2; Timing: separate_return; Eligibility: age23. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_5_o2; Daily timing alternatives: separate_return; Traveller category: age23. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_5_o2; Journey timing: separate_return; Declared category: age23. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_03",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "missing_calendar",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "not_provided"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: not_provided; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: not_provided; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: not_provided; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_04",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "inconsistent_timing",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "invalid_overlap"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_5_o2; Timing: invalid_overlap; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_5_o2; Daily timing alternatives: invalid_overlap; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_5_o2; Journey timing: invalid_overlap; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_05",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "outside_date",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "outside_window"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: outside_window; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: outside_window; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: outside_window; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_06",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "tariff_source_missing",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_5_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "tariff_unavailable"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_5_o2; Timing: separate_return; Eligibility: tariff_unavailable. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_5_o2; Daily timing alternatives: separate_return; Traveller category: tariff_unavailable. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_5_o2; Journey timing: separate_return; Declared category: tariff_unavailable. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_07",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unavailable_answer",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_20_o2"
+        ],
+        "timing": [
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10; Calendar: dense_1_o2 | dense_20_o2; Timing: separate_return; Eligibility: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10; Travel-date alternatives: dense_1_o2 | dense_20_o2; Daily timing alternatives: separate_return; Traveller category: adult30_resident_first. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10; Registered dates: dense_1_o2 | dense_20_o2; Journey timing: separate_return; Declared category: adult30_resident_first. Compare ordinary tariffs under the common task conditions."
+    ]
+  },
+  {
+    "case_id": "test_boundary_08",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "large_compatible_set",
+    "source_kind": "tariff_scenario",
+    "visible_state": {
+      "options": {
+        "zones": [
+          "10",
+          "10+11"
+        ],
+        "calendar": [
+          "dense_1_o2",
+          "dense_5_o2",
+          "dense_20_o2",
+          "dense_60_o2"
+        ],
+        "timing": [
+          "quick_return",
+          "edge_return",
+          "separate_return"
+        ],
+        "eligibility": [
+          "adult30_resident_first",
+          "age23"
+        ]
+      },
+      "unavailable": [],
+      "questions": [],
+      "events": [],
+      "source_kind": "tariff_scenario"
+    },
+    "forms": [
+      "Zones: 10 | 10+11; Calendar: dense_1_o2 | dense_20_o2 | dense_5_o2 | dense_60_o2; Timing: edge_return | quick_return | separate_return; Eligibility: adult30_resident_first | age23. Compare ordinary tariffs under the common task conditions.",
+      "Zone alternatives: 10 | 10+11; Travel-date alternatives: dense_1_o2 | dense_20_o2 | dense_5_o2 | dense_60_o2; Daily timing alternatives: edge_return | quick_return | separate_return; Traveller category: adult30_resident_first | age23. Compare ordinary tariffs under the common task conditions.",
+      "Confirmed area: 10 | 10+11; Registered dates: dense_1_o2 | dense_20_o2 | dense_5_o2 | dense_60_o2; Journey timing: edge_return | quick_return | separate_return; Declared category: adult30_resident_first | age23. Compare ordinary tariffs under the common task conditions."
+    ]
+  }
+]

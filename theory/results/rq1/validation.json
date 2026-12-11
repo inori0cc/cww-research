@@ -1,0 +1,18 @@
+{
+  "person_predictions": 9132,
+  "unique_people_per_representation_task": {
+    "B/ga": 1522,
+    "B/half": 1522,
+    "C/ga": 1522,
+    "C/half": 1522,
+    "E/ga": 1522,
+    "E/half": 1522
+  },
+  "all_people_once_per_representation_task": true,
+  "outer_models": 15,
+  "inner_models": 45,
+  "K_selection_uses_only_inner_curves": true,
+  "thresholds_are_zero_same_activation_prior_contrasts": true,
+  "no_classification_threshold_tuning": true,
+  "raw_memberships_saved": true
+}

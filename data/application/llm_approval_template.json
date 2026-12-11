@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "approved_by": "user",
+  "approved_at_utc": null,
+  "input_sha256": "34a84d7441560af54799730bb6dfb5a0e5cfe77d133bba055a053023e87d706e",
+  "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+  "model_id": "REVIEW_REQUIRED",
+  "model_revision": "REVIEW_REQUIRED",
+  "model_file_sha256": "REVIEW_REQUIRED",
+  "scope": "application_AP1"
+}

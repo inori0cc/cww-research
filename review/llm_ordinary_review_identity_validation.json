@@ -1,0 +1,54 @@
+{
+  "status": "pending",
+  "review_scope": "test",
+  "review_complete": false,
+  "representative_review_rows": 250,
+  "excluded_development_stages": 268,
+  "expected_stages": 428,
+  "reviewed_stages": 420,
+  "progress": [
+    {
+      "system": "cww",
+      "phase": "intermediate",
+      "expected_stages": 128,
+      "reviewed_stages": 128
+    },
+    {
+      "system": "cww",
+      "phase": "pre_correction_provisional",
+      "expected_stages": 20,
+      "reviewed_stages": 20
+    },
+    {
+      "system": "cww",
+      "phase": "final",
+      "expected_stages": 192,
+      "reviewed_stages": 192
+    },
+    {
+      "system": "llm",
+      "phase": "intermediate",
+      "expected_stages": 48,
+      "reviewed_stages": 40
+    },
+    {
+      "system": "llm",
+      "phase": "pre_correction_provisional",
+      "expected_stages": 5,
+      "reviewed_stages": 5
+    },
+    {
+      "system": "llm",
+      "phase": "final",
+      "expected_stages": 35,
+      "reviewed_stages": 35
+    }
+  ],
+  "ordinary_completed_consultations": 40,
+  "ordinary_parsed_stages": 80,
+  "ordinary_reviewed_stages": 80,
+  "ordinary_completed_without_final": 5,
+  "cww_existing_records_preserved": 170,
+  "scope_note": "Boundary and text outputs are not audited in this checkpoint; the current full-study status stays pending.",
+  "current_llm_queue_sha256": "4c8ac89e5f8322883faead61bc31b925bd359c7d53f7c418a1f348fc4173173d"
+}

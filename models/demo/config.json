@@ -1,0 +1,16 @@
+{
+  "selection": {
+    "n_features": 5,
+    "hard": false,
+    "distance_terms": 5,
+    "K": 12,
+    "inner_AP": 0.36427185152208175,
+    "thresholds": [
+      0.46323913757076024,
+      0.3960096077006239
+    ]
+  },
+  "model_hash": "52486099a4c68a73e293be95a0a58f4d4f961f818aea7551e3311be239c16452",
+  "training_people": 1522,
+  "evaluation_status": "training_fit_only_not_an_external_evaluation"
+}

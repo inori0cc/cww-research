@@ -1,0 +1,6 @@
+{"event": "start", "invocation": "239b65e2f9aa4a3d8eca6c2effe04462", "phase": "pilot", "at_utc": "2026-12-11T01:32:09.384989+00:00", "remaining_allocation_seconds": 21600}
+{"event": "end", "invocation": "239b65e2f9aa4a3d8eca6c2effe04462", "phase": "pilot", "at_utc": "2026-12-11T01:44:53.685402+00:00", "seconds": 764.2985237090033, "status": "cohort_completed"}
+{"event": "start", "invocation": "1c6c00ab1dd14722b6e624cb95ae933f", "phase": "pilot", "at_utc": "2026-12-11T02:01:32.252006+00:00", "remaining_allocation_seconds": 20835.701476290997}
+{"event": "end", "invocation": "1c6c00ab1dd14722b6e624cb95ae933f", "phase": "pilot", "at_utc": "2026-12-11T02:04:06.294761+00:00", "seconds": 154.04238941599033, "status": "cohort_completed"}
+{"event": "start", "invocation": "8c205c297ef949bca7f37c8114c53930", "phase": "main", "at_utc": "2026-12-11T02:05:48.387315+00:00", "remaining_allocation_seconds": 20681.659086875006}
+{"event": "end", "invocation": "8c205c297ef949bca7f37c8114c53930", "phase": "main", "at_utc": "2026-12-11T05:21:21.622591+00:00", "seconds": 11733.17515200001, "status": "cohort_completed"}

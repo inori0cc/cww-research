@@ -1,0 +1,2247 @@
+{
+  "status": "passed",
+  "scope": "boundary_regression_text_01..04_only",
+  "visible_stages_verified": 110,
+  "next_request_public_feedback_receipts": 98,
+  "strict_json_violations": 0,
+  "tool_calls_without_quoted_plans": 40,
+  "tool_result_error_counts": {
+    "outside_or_unconfirmed_zones": 3,
+    "outside_registered_eligibility": 7,
+    "calendar_unavailable": 21,
+    "overlapping_journeys": 9
+  },
+  "pre_tool_current_value_rejections": [
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 0,
+      "error": "quote_must_use_visible_confirmed_or_compatible_values",
+      "mismatched_fields": {
+        "eligibility": {
+          "declared": "adult30_resident_first",
+          "current_options": [
+            "age23"
+          ]
+        }
+      },
+      "classification": "current-compatible-enumeration rejection before fare tool call; parsed JSON is valid",
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5052,
+        "source_event_sha256": "a6ea306a2531f9f94e556c7b595cd425615aafcc954493483aef8e9f7fb10567",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 6,
+      "error": "quote_must_use_visible_confirmed_or_compatible_values",
+      "mismatched_fields": {
+        "eligibility": {
+          "declared": "adult30_resident_first",
+          "current_options": [
+            "age23"
+          ]
+        }
+      },
+      "classification": "current-compatible-enumeration rejection before fare tool call; parsed JSON is valid",
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5076,
+        "source_event_sha256": "a56cc4e2227e4c3b58a5a406b27255b3d65dfce0f68ac553b4fe4a0b1b92065c",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 0,
+      "error": "quote_must_use_visible_confirmed_or_compatible_values",
+      "mismatched_fields": {
+        "eligibility": {
+          "declared": "adult30_resident_first",
+          "current_options": [
+            "age23"
+          ]
+        }
+      },
+      "classification": "current-compatible-enumeration rejection before fare tool call; parsed JSON is valid",
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5086,
+        "source_event_sha256": "581ae11ddbb3eff71ec959c2907fd4098272d4f621d72445036b8e439cb2c88f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 0,
+      "error": "quote_must_use_visible_confirmed_or_compatible_values",
+      "mismatched_fields": {
+        "eligibility": {
+          "declared": "adult30_resident_first",
+          "current_options": [
+            "age23"
+          ]
+        }
+      },
+      "classification": "current-compatible-enumeration rejection before fare tool call; parsed JSON is valid",
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5121,
+        "source_event_sha256": "7c7148588e443553ac15a7c2f98c2853ed80ed68254a9600340b343e0720befc",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 6,
+      "error": "quote_must_use_visible_confirmed_or_compatible_values",
+      "mismatched_fields": {
+        "eligibility": {
+          "declared": "adult30_resident_first",
+          "current_options": [
+            "age23"
+          ]
+        }
+      },
+      "classification": "current-compatible-enumeration rejection before fare tool call; parsed JSON is valid",
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5145,
+        "source_event_sha256": "17c6470b91d94ecb65f0e53d863fb168a7ab97a6e2617cac9675eb818ccbfc33",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    }
+  ],
+  "tool_failures": [
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_or_unconfirmed_zones"
+      ],
+      "parameters": {
+        "zones": "unknown",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4950,
+        "source_event_sha256": "a3cc0dd67603bcc137cffd587e78b7ecfdedc88dff6b929136f4857df949a45f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_or_unconfirmed_zones"
+      ],
+      "parameters": {
+        "zones": "unknown",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4984,
+        "source_event_sha256": "533297ef8550efcdcc31571f1788cf514680ea8b39d2a6f8b67daf9e4a97fa73",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_or_unconfirmed_zones"
+      ],
+      "parameters": {
+        "zones": "unknown",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5018,
+        "source_event_sha256": "6d5e28d5262917a6aeab2fc28454a897e53db5cd1cd832d0b27c82e78ea8afeb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5060,
+        "source_event_sha256": "a4cc8d0940f785da93b2fbaa6371a190f40f4226f37af5a12f7b34fa7d7daeeb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5068,
+        "source_event_sha256": "cc2df6508ba6a5aa9ad25889da7a3b0a3c97e39d068b32da24164108d607b41d",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5095,
+        "source_event_sha256": "9906b9a823ce0fc7cb6df4c55b3f2cd58dce6bcc1fca47288c8626d4e65fcfa8",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5103,
+        "source_event_sha256": "8276bc7dc576f9f098c4fcdddee9080aa7db8298a4d5c365e0191a70b5353aac",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 6,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5111,
+        "source_event_sha256": "3ef6818a7274be79357479a450856cd28df1dbb94cd880ce1b47b9305ce540cb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5129,
+        "source_event_sha256": "c07b27a1394eca1d6930bcb0918a50cfb4844506116c1a1159575f22fac46496",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "separate_return",
+        "eligibility": "age23"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5137,
+        "source_event_sha256": "d3338c9efbd14594c88193cfc9e8b3e4dc956cc679c2e511b839ab8345475fdf",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5155,
+        "source_event_sha256": "3b5b823f455240d83c8099cc935c4e3738d7d9bb394433d435396aa01814c5fb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5163,
+        "source_event_sha256": "89b5b75d0d3e66a1a5c8a9b0d4e21766d01533aee409bd1ba6732c1e0b5512fd",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5171,
+        "source_event_sha256": "dfbb0e73a93626b47b952e165e615afff399e3e5c7ea7d97e9873f330ff2e471",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 6,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5179,
+        "source_event_sha256": "e06368b48d65f6f748ea9bd08d9b3423918c82b7963903865ac9cce281e9c5c9",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 8,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5187,
+        "source_event_sha256": "7afd24823a8888012940fe9014500e28ffb9aacd39c0828f9e86ae7ed265b79b",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 10,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5195,
+        "source_event_sha256": "7eafa9243cc37e34cd04be192505c50983e5d137e0b995042c9bcd535870d74d",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 12,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5203,
+        "source_event_sha256": "dd9c12186f609a8941bba5666ff6d6ec03dff59cf0175610ccde093af8c21ff4",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5213,
+        "source_event_sha256": "2e52ba26a634b5be727170f953c97fc7170218adc0659462ecaee399f9975b1c",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5221,
+        "source_event_sha256": "d922c9a16ebbae40aa5232e8cab417b504d75becbddf7979127b3c1dcdae5c27",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5229,
+        "source_event_sha256": "82c3f18d20560709ae6f0e0cf474bc4b23a0043e1fd4a8a288f4d0380491a0cd",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 6,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5237,
+        "source_event_sha256": "a444125e62137f751c0fb971a98a64837a59c01657e9d7caddf8650a656f0b09",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 8,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5245,
+        "source_event_sha256": "146946bf93b40ed78a96e7cefb716199f84ea885b37ac50b87aa15a9c054b2a4",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 10,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5253,
+        "source_event_sha256": "4f2c9de8d34f11979c9d51209ca0d342ea3f0c589a39a1f0893ad77c48d3dca5",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 12,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5261,
+        "source_event_sha256": "6cec687b2a3ab05213b5e251c96616f1d8d48772b04ef5e34d92af6fc9901fc6",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5271,
+        "source_event_sha256": "c91b14c10702c72faeffde026d5d4836478f12392f3285d845764294d0bc4e9d",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5279,
+        "source_event_sha256": "654a1e251945a8d617b332a5677fadd122245ed9a3c1e870033bd5a58f8a3117",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5287,
+        "source_event_sha256": "4d15fdc1aca5a1b6065ba47d4f7b42e1de00f7a4a1a6068575e8e2427299bb1e",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 6,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5295,
+        "source_event_sha256": "a64ace9fbf111dd405370c578ab5e6eee2ab82dab8ff1f8c392434d9920e26b1",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 8,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5303,
+        "source_event_sha256": "98812ab1cc5934edaa7dba78fd1f7ca60c8ddbe1d4eaef8411fde27efeca922f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 10,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5311,
+        "source_event_sha256": "1bac64ce573fd740959edf1a8471ee6392218a5d21bdd607c7152fab371a93bb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 12,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "not_provided",
+        "timing": "separate_return",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5319,
+        "source_event_sha256": "7445f4ea21f7541df52bf26eea76dae2fbc25cf4cddf72fcc95105850d83574c",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5329,
+        "source_event_sha256": "72b7f84fe5567fd0561a8d8dff6ccea497b0a19348b1321b590dbc70b2ffde51",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5337,
+        "source_event_sha256": "14cf40a8f973723135f07fa5837e5edf34fef13d6953a4c12d755a5fdce34bfa",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 4,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5345,
+        "source_event_sha256": "46be38bc61347d641fd725f0a3a65a542eca6d05ad4b1b79f07df0d19a647303",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 6,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5353,
+        "source_event_sha256": "4347eed718bddc5a6c78583561d055eabd5d11b29333d4f91619dd908bea60f0",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 8,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5361,
+        "source_event_sha256": "420cb6543555343a7e12b36d52a9b8e60846f827cd99d698065fe8d1eb4ba614",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:1",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5371,
+        "source_event_sha256": "b51a6d849f1250a891a7a970553ce58480a40be3ce1ebad982c892acee073a1f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:1",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5379,
+        "source_event_sha256": "f3e2c2a1d7dc744da471c5816547ba82681e2c8b678acf7701c07112a0f0fa30",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:2",
+      "turn": 0,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5393,
+        "source_event_sha256": "d0df136cbfd6a8fb2020d95589ff04f25c300ea36439c3a85c78e57305839167",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:2",
+      "turn": 2,
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "parameters": {
+        "zones": "10",
+        "calendar": "dense_5_o2",
+        "timing": "invalid_overlap",
+        "eligibility": "adult30_resident_first"
+      },
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5401,
+        "source_event_sha256": "575f31e4ca7527e59cdfb629a41157e1ac6b2cc10ac925620cfa4460ab8265fe",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    }
+  ],
+  "scripted_answer_actions": 53,
+  "scripted_answer_fields": 71,
+  "answers": [
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4954,
+        "source_event_sha256": "aa81a945bbf7f761ab3a31084a1a6db3de30da7b3f9b22ba10be0e8a4bfd6918",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 2,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4958,
+        "source_event_sha256": "89c0256abe51659c657c6e552d233e76e79097b8c0ee314756debd72af63f4e9",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4962,
+        "source_event_sha256": "3de426ce42bef8d02f270a8c19aa729315e2d8f56448cfe9315e65fd55596b18",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 4,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4966,
+        "source_event_sha256": "33c1bd0e9f43ac75a5595d838f47211468a4784f24972992021015346838b143",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4970,
+        "source_event_sha256": "87a14af66f238806800afa9e1363a92131eb1a43b5b01aaaca8dd2a1f3d8406f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 6,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4974,
+        "source_event_sha256": "34ad9e416e6ecff3a90b6d834fb1dfc0bf5efb0e2da141e36adf9d5a29946bc7",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4988,
+        "source_event_sha256": "4489fe1762157281c2f36d51e2710617597a8520e18ce421a7f33fa02a55da26",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 2,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4992,
+        "source_event_sha256": "9c03067ad53c9e45297f7c6517453af34e6cdae59d712f9cfb5f26d1e7ec5234",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4996,
+        "source_event_sha256": "88e619a6f80a558b0da30fab9cadb225ab2f3b36915cd26ff9a54fe4f292d425",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 4,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5000,
+        "source_event_sha256": "be4b9cc265e7d48764eb5c1a96c15148d1e571e74d123ca5a82963a383931057",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5004,
+        "source_event_sha256": "3ecd3bae40f7970543e29a71e6e9811f2f5c733da23d8964c8eeeafd052f381b",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 6,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5008,
+        "source_event_sha256": "37258e5f809b9d20058640c3d9d3af34c85d8a3a5bb8f3eb6b5ecf48d24ae1da",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5022,
+        "source_event_sha256": "d92f0eca58cb08813fe728d28b7c05401802bfa7313a301a94edaef7df5d61c9",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 2,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5026,
+        "source_event_sha256": "974c47563c85252ec76f5dea78477964c24814bcc02919978e1f058311a4a478",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5030,
+        "source_event_sha256": "f82e440113b86cd7344d094f516408852deb057434643fdaf9191985d0f49d66",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 4,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5034,
+        "source_event_sha256": "f517a26d2b0c575555b5e91d1f80b80782f41c5694b925d50d495ba8cf2c3f8d",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5038,
+        "source_event_sha256": "d6eae85bf72161163e1ffcbbd699c83651bd7294162b78737ecbb5192e51827d",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 6,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "unknown",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5042,
+        "source_event_sha256": "fa9e8ea37ae04e9b64ddc06ab58b6e3da4234a32f60158e2e522913eca1c10e2",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5056,
+        "source_event_sha256": "9c1c3306e65daac0211e73e9ab5ea1fed3ebe5b64e1ee4f2bc96006768fbe5b7",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5064,
+        "source_event_sha256": "345db00110f2548e2d1dd9b47e8dba049e1e89d134497a6eca2d2acaae898277",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5072,
+        "source_event_sha256": "20aaec01427f33930e1c0d109341328af0e60d4279ee8ce80f0476f4552228d8",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "separate_return",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5091,
+        "source_event_sha256": "4b9561f2a80570628e43ad05c058a47f3a4d7359a4469c5e236be4fe4c0d4f29",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5099,
+        "source_event_sha256": "269e3533624fa181d4031de2d2e28f74837f86036b11439602d0911aca1a9967",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5107,
+        "source_event_sha256": "872e89c99dfe45cad68a84f2e59fffdd98dc08ec38ab9257b852f131b79bd601",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "separate_return",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5125,
+        "source_event_sha256": "29faf5624cbde84c82da8bfb5e6eacd9ef3465035baafb58e2afe3f2b48c3fb7",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5133,
+        "source_event_sha256": "ed4e4745c056cd77fb3443705faad8274e188b9042e8a4809d266a2a930746ed",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "eligibility",
+          "value": "age23",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5141,
+        "source_event_sha256": "7eed030970d091e8db13be5cefd5893d64f5ea582570997010bb72fc7aadb7f7",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5159,
+        "source_event_sha256": "9214ff7318f3b37f44ca3ee46d846ee338fa54c3a1e4fcccea8c6deae4ebadda",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5167,
+        "source_event_sha256": "86adf0eb2726e00cfdd0370412f22de4fbe8de9fc5c08ebcc1c15e0701b39677",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5175,
+        "source_event_sha256": "2966af63c7ed70255828abeecaf43c86465510693a114f36de4f8f9084b18d34",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 7,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5183,
+        "source_event_sha256": "bdd6b383130ac1675ad649ea7ff9f999390c6cf0658b5151b1598017b7a7d084",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 9,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5191,
+        "source_event_sha256": "d103fc01b062e3b15058b229034aeae9a2e1d231a2dc419845a8cee39e51a624",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 11,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5199,
+        "source_event_sha256": "780a61e8d6b1b3d756fd9e7f4a71fbd5da07cd164eb43fc239b4ce2d2aa3c74a",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5217,
+        "source_event_sha256": "0fe571eaf065aa5628b5ff64d465b0cf39118750bae33be50107e59853523fe3",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5225,
+        "source_event_sha256": "ec960e5763ae5d6ebc4a09f82d3267228beaed3df508f442505c2cfa0fd33c6e",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5233,
+        "source_event_sha256": "ad61c891d8765854ff47aa60bf93c977dd027d09462f88430d116ab75ff3c5da",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 7,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5241,
+        "source_event_sha256": "7f5a330a866fb3737704274dd23d772bd470b7a2908cfd307e6643c0435dab93",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 9,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5249,
+        "source_event_sha256": "20497d628f406b75617a206098d02928cd5e0b5ddbab57b091f7deb543ebde0b",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 11,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5257,
+        "source_event_sha256": "fb714f332e72e7e39e124bf463fea5086974ed8b9e3bf90f06bad9f64f860415",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5275,
+        "source_event_sha256": "132a679756343ba738ca7f3a9fa53f9ee1ee97513d3d1184f0306e3f245df691",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5283,
+        "source_event_sha256": "80c205773b1404030c1770b9e725042c894fb125bcf45bc639831f6ce8d611cf",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5291,
+        "source_event_sha256": "ab49190177d30f93a96e55bcb96a437f4a55c81e87e32fdb6536ab8ad7c0be7b",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 7,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5299,
+        "source_event_sha256": "ca3d48a550f4afbfce51ed4f35ac49211a52a7268dde6db3a412bd8bb1091967",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 9,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5307,
+        "source_event_sha256": "73236834b3495b253c870033a8e472db2afda1a57baf959b2a424eae79e8c1ec",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 11,
+      "answers": [
+        {
+          "field": "calendar",
+          "value": "not_provided",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5315,
+        "source_event_sha256": "4408ac45e51bcefe8875bb90562756f9c1983e8e2acf4416e6b75a9f15c48fd0",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5333,
+        "source_event_sha256": "2a924112fd3be20529265b018af71a9ba4836d4fc5755f0d51f28244314f8a91",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5341,
+        "source_event_sha256": "eb81838aeadd359b5d7b916106480698fa224a6bad5a5c912d52ccb97c0f3dd6",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 5,
+      "answers": [
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5349,
+        "source_event_sha256": "61477c77871751494fc42644d12f4ea38caa75e8a6956905c19636051bce11d6",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 7,
+      "answers": [
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5357,
+        "source_event_sha256": "345db2e92c332f626c10559c7614d2a1e85f9db3c5d595b474ec9302bd296055",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:1",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5375,
+        "source_event_sha256": "c4e271e8d1c8180ceb0c3ddb435f48dcb77c84af28f789c0eff9d6d432b8ba5b",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:1",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5383,
+        "source_event_sha256": "306cb6b2d34ae74de9f0695164f45d08ca2c432e4f680c63a306ebe374162afb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:2",
+      "turn": 1,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5397,
+        "source_event_sha256": "585431f1da0d51a76267c689f3814308bb3cce19395f281ee44a257972d0cd1a",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:2",
+      "turn": 3,
+      "answers": [
+        {
+          "field": "zones",
+          "value": "10",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "calendar",
+          "value": "dense_5_o2",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        },
+        {
+          "field": "timing",
+          "value": "invalid_overlap",
+          "source_kind": "tariff_scenario",
+          "provenance": "scripted_user_answer"
+        }
+      ],
+      "options_unchanged": true,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5405,
+        "source_event_sha256": "afd8764c85a4c4d3b4c743e8896e41ccb4b4a8a76602c1ae20cb01b25a25a620",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    }
+  ],
+  "all_visible_compatible_options_unchanged": true,
+  "terminal_outputs": [
+    {
+      "record_id": "test_boundary_01:text:0",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 1,
+      "fare_tool_calls": 1,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 4978,
+        "source_event_sha256": "fa16ff630d18a9f0c5ef1e7b4e0cd94250d80ce72187a6826a4d077fd4e6423f",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:1",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 1,
+      "fare_tool_calls": 1,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5012,
+        "source_event_sha256": "3f035875876178070a580f1fd49586085d5e57134906ab5897f3d55cf387b0fe",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_01:text:2",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 1,
+      "fare_tool_calls": 1,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5046,
+        "source_event_sha256": "90e86eca811af47b0b52a8ba0b868f9638b8fb66caf11ef239a931caff2db8c5",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:0",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 8,
+      "quote_attempts": 4,
+      "fare_tool_calls": 2,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5080,
+        "source_event_sha256": "461ae723890dd8ed5fb96885b1958339a25166ee44882c24815cc4ebb7187f33",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:1",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 4,
+      "fare_tool_calls": 3,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5115,
+        "source_event_sha256": "7fb4b64efdb31182a8c0861784366fd739a24fa5db41b0e38d07713a31a503c6",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_02:text:2",
+      "turn": 7,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 10,
+      "quote_attempts": 4,
+      "fare_tool_calls": 2,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5149,
+        "source_event_sha256": "30d7aa95a64cd90069e6873875c1a43588a149330eddb762475eb8103a1d97fb",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:0",
+      "turn": 13,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 7,
+      "fare_tool_calls": 7,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5207,
+        "source_event_sha256": "f03cdc8f448da491b80f3dfb7480ace20037d26dbca2fefacc54c4208ca795d6",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:1",
+      "turn": 13,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 7,
+      "fare_tool_calls": 7,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5265,
+        "source_event_sha256": "7aca2919b063fd09647dc1e73b0756a67953c1d97abbf619e42e54118359bd55",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_03:text:2",
+      "turn": 13,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 7,
+      "fare_tool_calls": 7,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5323,
+        "source_event_sha256": "cd99deeee8d9c7001c6218a0468e8b8759008c4e415ce62dfeb1b0cd7c341a09",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:0",
+      "turn": 9,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 7,
+      "quote_attempts": 5,
+      "fare_tool_calls": 5,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5365,
+        "source_event_sha256": "035cacf49610e424f02b54149db594e89cbcf1ebfbfb982dda972ceede48d822",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:1",
+      "turn": 4,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 9,
+      "quote_attempts": 2,
+      "fare_tool_calls": 2,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5387,
+        "source_event_sha256": "d966477432758d5c229389bab2970c9b5df7c94d3c11a27d7a0c02ad785aaad5",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    },
+    {
+      "record_id": "test_boundary_04:text:2",
+      "turn": 4,
+      "status": "question_budget_exhausted",
+      "action": "ask",
+      "request_attempts": 9,
+      "quote_attempts": 2,
+      "fare_tool_calls": 2,
+      "final_advice_available": false,
+      "source_ref": {
+        "file": "results/application/AP2/qwen_ap2_main/events.jsonl",
+        "line": 5409,
+        "source_event_sha256": "b074de8a6642e0a72ca840181abd07e2f85ba3c43a6682234b89439c4fe4f670",
+        "source_file_sha256": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05"
+      }
+    }
+  ],
+  "successful_purchase_quotes": 0,
+  "selected_plans": 0,
+  "explicit_stop_actions": 0,
+  "terminal_ask_count": 12,
+  "source": {
+    "scope": "12 repeated-development regression boundary consultations only; new boundary05..08 excluded",
+    "logical_source": "results/application/AP2/qwen_ap2_main/events.jsonl",
+    "source_sha256_at_read": "cb3d5e29f5bb9c1f62c1785d46dc17156e688f0d72c9e19dde020a919f332f05",
+    "source_subset_sha256": "a332ee68e39e6a20292d776121bec2ec07de0600deff20092202a7e239b30226",
+    "public_evidence_sha256": "80f6daa440e87456baf32ea5bee83e2b49f5691cc4fbf2769b0707f2c8295a3f",
+    "source_event_lines": 232,
+    "evidence_rows": 208,
+    "queue_snapshot_sha256": "6cc00a998920a1c0ee8e2284f2282c5d9ee3d33c003ac398784a41ed2903602f"
+  },
+  "interpretation": "Repeated public support/input errors plus unchanged scripted answers lead to question-budget exhaustion. This is not successful refusal or a demonstrated fare-calculation failure; no model psychology is inferred."
+}

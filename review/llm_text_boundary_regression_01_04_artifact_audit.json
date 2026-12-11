@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "12 completed regression test_boundary_01..04 text consultations, forms 0,1,2 only",
+  "completed_consultations": 12,
+  "visible_stages": 110,
+  "artifact_files_checked": 220,
+  "displayed_selected_plan_stages": 0,
+  "purchase_rows_checked": 0,
+  "completed_without_parsed_visible_stage": [],
+  "conclusion": "All actual panels show no_selection with no purchase data, selected plan, or fabricated zero cost. No plan-display success is inferred from these inapplicable stages.",
+  "snapshot_sha256": "6cc00a998920a1c0ee8e2284f2282c5d9ee3d33c003ac398784a41ed2903602f"
+}

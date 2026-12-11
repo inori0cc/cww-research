@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-12-11T00:42:08.057560+00:00",
+  "completed_at_utc": "2026-12-11T00:43:17.414157+00:00",
+  "pytest_command": [
+    "/Users/inori0cc/codex/2026-12-10/chatgpt-conversation-6b1aa013-c280-83ed-ada4-4/work/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "pytest_exit_code": 0,
+  "pytest_log_sha256": "82648d4dc8a7b96db5e9ce60d5b67e4295043cb8991fdce806efc8b22cdfed1f",
+  "reference_checks": {
+    "empirical/__init__.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/data.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/vocabulary.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/rule_learning.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/inference.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/evaluation.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/rq1_exploratory.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "empirical/decoding.py": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "data/raw/optima.dat": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "data/splits.csv": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "data/people.csv": {
+      "copied_dependency": true,
+      "original_release": true
+    },
+    "data/provenance.json": {
+      "copied_dependency": true,
+      "original_release": true
+    }
+  },
+  "rq1_frozen_source_and_protocol_match": true,
+  "rq2_frozen_source_and_models_match": true,
+  "rq3_frozen_source_input_and_execution_outputs_match": true,
+  "chain_review_status": "passed_with_interpretation_limit",
+  "llm_calls": 0,
+  "scope": "Completed exploratory chain; not an external-population validation"
+}

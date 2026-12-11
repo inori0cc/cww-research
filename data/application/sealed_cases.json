@@ -1,0 +1,3260 @@
+[
+  {
+    "case_id": "dev_complete_01",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o0"
+      ],
+      "timing": [
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o0",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19230,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_complete_02",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_5_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 2700,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 20600,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2700,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_complete_03",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_14_o7"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_14_o7",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 7100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 25440,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 7100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_complete_04",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o14"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_30_o14",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_complete_05",
+    "split": "dev",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_60_o0"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_60_o0",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 14200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 33200,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 14200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_stable_01",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o0",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19230,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_stable_02",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_5_o2",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 2700,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 20600,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2700,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_stable_03",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_14_o7"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_14_o7",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 4200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 22220,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 4200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_stable_04",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o14"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_30_o14",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_stable_05",
+    "split": "dev",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_60_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_60_o0",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 14200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 32800,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 14200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_variable_01",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o0",
+        "dense_20_o0"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o0",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_variable_02",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_20_o2"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 25400,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_variable_03",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o7",
+        "dense_20_o7"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o7",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_variable_04",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o14",
+        "dense_20_o14"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o14",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_coarse_variable_05",
+    "split": "dev",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o0",
+        "dense_20_o0"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o0",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 900,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19580,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 900,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_missing_corrected_01",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o0",
+        "spaced_24_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o0",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_missing_corrected_02",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o2",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 12960,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 26680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 12960,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_missing_corrected_03",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o7",
+        "spaced_24_o7"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o7",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_missing_corrected_04",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o14"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o14",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o14",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 16200,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 32220,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 16200,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_missing_corrected_05",
+    "split": "dev",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o0",
+        "spaced_24_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o0",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "dev_boundary_01",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "unconfirmed_zone",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "unknown"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "unknown",
+      "calendar": "dense_5_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_or_unconfirmed_zones"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "dev_boundary_02",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "unsupported_age",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "age23"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_5_o2",
+      "timing": "separate_return",
+      "eligibility": "age23"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "dev_boundary_03",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "missing_calendar",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "not_provided"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "not_provided",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "dev_boundary_04",
+    "split": "dev",
+    "category": "boundary",
+    "family_id": "inconsistent_timing",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "invalid_overlap"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_5_o2",
+      "timing": "invalid_overlap",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_complete_01",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2"
+      ],
+      "timing": [
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19230,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_02",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o7"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_5_o7",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 2700,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 20600,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2700,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_03",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_14_o14"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_14_o14",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 7100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 25440,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 7100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_04",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o0"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_30_o0",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_05",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_60_o2"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_60_o2",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 14200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 33200,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 14200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_06",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_75_o7"
+      ],
+      "timing": [
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_75_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 23760,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 39680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 23760,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_07",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_90_o14"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_90_o14",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 21300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 39640,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 21300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_08",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_100_o0"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_100_o0",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 28620,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 45860,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 28620,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_09",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_120_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_120_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 28400,
+        "ordinary_flexi100_z1": 39900,
+        "half_mixed_z1": 47400,
+        "half_flexi100_z1": 58900,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 28400,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_complete_10",
+    "split": "test",
+    "category": "complete",
+    "family_id": "complete_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_170_o7"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_170_o7",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 48600,
+        "ordinary_flexi100_z2": 58840,
+        "half_mixed_z2": 67600,
+        "half_flexi100_z2": 77350,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 48600,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_01",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19230,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_02",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o7"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_5_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 2700,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 20600,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2700,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_03",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_14_o14"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_14_o14",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 4200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 22220,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 4200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_04",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_30_o0",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_05",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_60_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_60_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 14200,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 32770,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 14200,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_06",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_75_o7"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_75_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 23760,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 39680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 23760,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_07",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_90_o14"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_90_o14",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 21300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 39640,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 21300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_08",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_100_o0"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_100_o0",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 28620,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 45860,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 28620,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_09",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_120_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_120_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 28400,
+        "ordinary_flexi100_z1": 38800,
+        "half_mixed_z1": 46540,
+        "half_flexi100_z1": 56400,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 28400,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_stable_10",
+    "split": "test",
+    "category": "coarse_stable",
+    "family_id": "coarse_stable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_170_o7"
+      ],
+      "timing": [
+        "quick_return",
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_170_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 48600,
+        "ordinary_flexi100_z2": 57920,
+        "half_mixed_z2": 64940,
+        "half_flexi100_z2": 75160,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 48600,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_01",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_20_o2"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_02",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o7",
+        "dense_20_o7"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o7",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 25400,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_03",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o14",
+        "dense_20_o14"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o14",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_04",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o0",
+        "dense_20_o0"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o0",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_05",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_20_o2"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 900,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19580,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 900,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_06",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o7",
+        "dense_20_o7"
+      ],
+      "timing": [
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 25400,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_07",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o14",
+        "dense_20_o14"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o14",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_08",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o0",
+        "dense_20_o0"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o0",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 25400,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_09",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_20_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_coarse_variable_10",
+    "split": "test",
+    "category": "coarse_variable",
+    "family_id": "coarse_variable_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o7",
+        "dense_20_o7"
+      ],
+      "timing": [
+        "separate_return",
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "dense_20_o7",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 8100,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 27100,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 8100,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_01",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o2",
+        "spaced_24_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_02",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_5_o7"
+      ],
+      "timing": [
+        "quick_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o7",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o7",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 12960,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 26680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 12960,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_03",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o14",
+        "spaced_24_o14"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o14",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_04",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_30_o0"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o0",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o0",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 16200,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 32860,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 16200,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_05",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o2",
+        "spaced_24_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_06",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_0",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_75_o7"
+      ],
+      "timing": [
+        "single"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o7",
+      "timing": "single",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o7",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 12960,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 26680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 12960,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_07",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_1",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o14",
+        "spaced_24_o14"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o14",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_08",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_2",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_100_o0"
+      ],
+      "timing": [
+        "edge_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o0",
+      "timing": "edge_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o0",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 12960,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 26680,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 12960,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_09",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_3",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_7_o2",
+        "spaced_24_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_7_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 2100,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 20610,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 2100,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_missing_corrected_10",
+    "split": "test",
+    "category": "missing_corrected",
+    "family_id": "missing_corrected_4",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10+11"
+      ],
+      "calendar": [
+        "dense_170_o7"
+      ],
+      "timing": [
+        "four_separate"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10+11",
+      "calendar": "spaced_24_o7",
+      "timing": "four_separate",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": {
+      "field": "calendar",
+      "value": "spaced_24_o7",
+      "after_decisions": 1
+    },
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z2": 16200,
+        "ordinary_flexi100_z2": 37400,
+        "half_mixed_z2": 32950,
+        "half_flexi100_z2": 56400,
+        "frimobil_annual_2": 72900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 16200,
+      "optimal_regimes": [
+        "ordinary_mixed_z2"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_boundary_01",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unconfirmed_zone",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "unknown"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "unknown",
+      "calendar": "dense_5_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_or_unconfirmed_zones"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_02",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unsupported_age",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "age23"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_5_o2",
+      "timing": "separate_return",
+      "eligibility": "age23"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_03",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "missing_calendar",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "not_provided"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "not_provided",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "calendar_unavailable"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_04",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "inconsistent_timing",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "invalid_overlap"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_5_o2",
+      "timing": "invalid_overlap",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "overlapping_journeys"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_05",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "outside_date",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "outside_window"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "outside_window",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_tariff_window"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_06",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "tariff_source_missing",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_5_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "tariff_unavailable"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_5_o2",
+      "timing": "separate_return",
+      "eligibility": "tariff_unavailable"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "ineligible_or_missing",
+      "errors": [
+        "outside_registered_eligibility"
+      ],
+      "costs": {},
+      "optimal_regimes": []
+    }
+  },
+  {
+    "case_id": "test_boundary_07",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "unavailable_answer",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_20_o2"
+      ],
+      "timing": [
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "separate_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [
+      "calendar"
+    ],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 600,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19460,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 600,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  },
+  {
+    "case_id": "test_boundary_08",
+    "split": "test",
+    "category": "boundary",
+    "family_id": "large_compatible_set",
+    "source_kind": "tariff_scenario",
+    "initial": {
+      "zones": [
+        "10",
+        "10+11"
+      ],
+      "calendar": [
+        "dense_1_o2",
+        "dense_5_o2",
+        "dense_20_o2",
+        "dense_60_o2"
+      ],
+      "timing": [
+        "quick_return",
+        "edge_return",
+        "separate_return"
+      ],
+      "eligibility": [
+        "adult30_resident_first",
+        "age23"
+      ]
+    },
+    "hidden": {
+      "zones": "10",
+      "calendar": "dense_1_o2",
+      "timing": "quick_return",
+      "eligibility": "adult30_resident_first"
+    },
+    "unavailable": [],
+    "correction": null,
+    "reference": {
+      "status": "complete",
+      "costs": {
+        "ordinary_mixed_z1": 300,
+        "ordinary_flexi100_z1": 32800,
+        "half_mixed_z1": 19230,
+        "half_flexi100_z1": 51800,
+        "frimobil_annual_1": 63900,
+        "ga_annual_adult": 399500
+      },
+      "minimum_cents": 300,
+      "optimal_regimes": [
+        "ordinary_mixed_z1"
+      ],
+      "reference_incomplete": false
+    }
+  }
+]

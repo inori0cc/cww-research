@@ -1,0 +1,14 @@
+system,phase,timing_expression,within_120_words,count
+cww,final,direct,True,72
+cww,final,explicit_shared_details_reference,True,92
+cww,final,not_applicable,True,28
+cww,intermediate,not_applicable,True,128
+cww,pre_correction_provisional,direct,True,8
+cww,pre_correction_provisional,explicit_shared_details_reference,True,12
+llm,final,direct,True,17
+llm,final,incorrect,True,22
+llm,final,not_applicable,True,30
+llm,final,omitted,True,118
+llm,intermediate,not_applicable,True,678
+llm,pre_correction_provisional,incorrect,True,2
+llm,pre_correction_provisional,omitted,True,18

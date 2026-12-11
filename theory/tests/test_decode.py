@@ -175,7 +175,7 @@ class DecodeTests(unittest.TestCase):
     def test_zero_actual_asks_are_valid_and_reported_as_not_applicable(self):
         # Synthetic fixture lives only in a temporary test directory, never in
         # the registered experimental outputs or formal RQ2 source path.
-        with tempfile.TemporaryDirectory(dir=self.d.ROOT/"results/rq3",prefix="test-zero-asks-") as folder:
+        with tempfile.TemporaryDirectory(prefix="test-zero-asks-") as folder:
             folder=Path(folder);source=folder/"fixture.jsonl.gz";out=folder/"outputs"
             with gzip.open(source,"wt",encoding="utf-8") as stream:
                 for rep in ("B","C","E"):

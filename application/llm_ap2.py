@@ -24,7 +24,7 @@ from .ap2 import (VERSION, answer_reply, compact, correction_reply, file_sha,
                   load_inputs, resolve, verify_preparation, write_json)
 from .catalogue import DATA, ROOT, digest
 from .fare import QuoteTool
-from .llm import validate_action
+from .validation import validate_action
 from .replay import AnswerReplay
 from .presentation import build_shared_details, write_visible_advice
 from .state import FIELDS, JourneyState

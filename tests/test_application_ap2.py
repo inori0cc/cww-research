@@ -40,11 +40,12 @@ def test_common_public_packet_supplies_timing_semantics_and_no_answer_store():
     assert not (set(packet)&{"hidden","reference","selected_question","optimal_regimes"})
 
 
-def test_prepare_preserves_ap1_and_excludes_deferred_language_material(tmp_path):
-    ap=module();before=(DATA/"freeze.json").read_bytes();old_prompt=(DATA/"llm_public_inputs.jsonl").read_bytes()
+def test_prepare_preserves_final_inputs_and_registered_modes(tmp_path):
+    ap=module();before=(DATA/"freeze.json").read_bytes();old_prompt=(DATA/"ap2_v2/public_inputs.jsonl").read_bytes()
     manifest=ap.prepare(tmp_path)
     records=ap.load_inputs(tmp_path)
     assert len(records)==288
+    assert (tmp_path/"public_inputs.jsonl").read_bytes()==old_prompt
     assert manifest["mode_counts"]=={"semantic":72,"text":216}
     assert not any("natural_forms" in p for p in manifest["source_hashes"])
     r=next(x for x in records if x["mode"]=="text")
@@ -53,7 +54,7 @@ def test_prepare_preserves_ap1_and_excludes_deferred_language_material(tmp_path)
     assert "source_visible_state_sha256" not in supplied
     assert "authorship" not in supplied
     assert (DATA/"freeze.json").read_bytes()==before
-    assert (DATA/"llm_public_inputs.jsonl").read_bytes()==old_prompt
+    assert (DATA/"ap2_v2/public_inputs.jsonl").read_bytes()==old_prompt
     assert ap.verify_preparation(tmp_path)["inputs_sha256"]==manifest["inputs_sha256"]
 
 

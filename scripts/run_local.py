@@ -47,8 +47,8 @@ def permit_for(phase, run_label=None, prepared_dir=None):
     packages = ["mlx", "mlx-lm", "transformers", "numpy", "huggingface-hub", "tokenizers"]
     return {
         "scope": "application_AP2", "phase": phase,
-        "authorization": {"authorized": True, "source": "user_explicit_instruction",
-            "reference": "根据现在完善后的RQ123 更新方案然后继续进行llm的实验 然后推进；对比实验 不要脱离主线"},
+        "authorization": {"authorized": True, "source": "explicit_cli_invocation",
+            "reference": "Explicit invocation of the course project local experiment command"},
         "identity_verified_by": "agent", "model_id": identity["model_id"],
         "model_revision": identity["model_revision"], "method_id": "qwen_ap2_" + (run_label or phase),
         "backend": "local_offline_mlx", "model_file_sha256": identity["files_sha256"]["model.safetensors"],

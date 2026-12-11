@@ -22,14 +22,11 @@
     "data/application/sealed_cases.json": "861c2921351564e885a51815d58a480d586329717a3cedd2b2116444464456cb",
     "theory/results/rq1/rules.csv": "6205d1d98c27f638df397807742f891d6ae03c9fdaed7e463e595df84945ddfa"
   },
-  "ap1_reference_hashes": {
-    "data/application/freeze.json": "2dad3ac5a2cdf40945615ce52e789669b267bae3327e0738eb24b3ec30dd1a4b",
-    "data/application/llm_public_inputs.jsonl": "34a84d7441560af54799730bb6dfb5a0e5cfe77d133bba055a053023e87d706e",
-    "data/application/llm_preparation.json": "8a144efa7ace88f20a854859235215ba4e5050cd80fd56361bd0b92d433e80f8",
-    "data/application/transfer_manifest.json": "c3a0d64afa0db99e79bde35d9dd690e3f116fea07f61cb1e4f1e255259f35145"
-  },
-  "background_selection": "C, outer fold0, training ranks1–3 per target; no held-out filtering",
-  "scope": "Root freezes actual model/runtime permit separately; user has authorized proceeding with local LLM experiments",
+  "background_selection": "C, outer fold0, training ranks1\u20133 per target; no held-out filtering",
+  "scope": "Final course-project inputs; model/runtime identity is recorded per execution.",
   "llm_calls": 0,
-  "model_downloads": 0
+  "model_downloads": 0,
+  "input_reference_hashes": {
+    "data/application/freeze.json": "ac598784bc62d1ad8bdcda87f001212dc978cc5105a9055fd345aeb4aa4900f0"
+  }
 }

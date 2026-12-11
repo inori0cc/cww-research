@@ -1,7 +1,0 @@
-a,b,task,n_people,all_state_agreement,joint_decided_n,agreement_when_both_decided,scope
-C,B,half,1522,0.8206307490144547,1419,0.8520084566596194,post_run_descriptive;different_frozen_models;not_prediction_accuracy
-C,B,ga,1522,0.9060446780551905,1521,0.905982905982906,post_run_descriptive;different_frozen_models;not_prediction_accuracy
-E,C,half,1522,0.966491458607096,1418,0.9908321579689704,post_run_descriptive;different_frozen_models;not_prediction_accuracy
-E,C,ga,1522,0.9165571616294349,1521,0.9165023011176857,post_run_descriptive;different_frozen_models;not_prediction_accuracy
-E,B,half,1522,0.7989487516425755,1381,0.8515568428674873,post_run_descriptive;different_frozen_models;not_prediction_accuracy
-E,B,ga,1522,0.8475689881734559,1521,0.8474687705456936,post_run_descriptive;different_frozen_models;not_prediction_accuracy

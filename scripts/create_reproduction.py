@@ -34,10 +34,10 @@ def main() -> None:
         parser.error('--model-path must point to a checkpoint directory.')
     if args.part == 'theory':
         paths = ['connected', 'empirical', 'tests', 'data', 'PROTOCOL.md',
-                 'PROTOCOL_AMENDMENTS.md', 'REFERENCE_MANIFEST.json', 'requirements.txt']
+                 'requirements.txt']
         pairs = [(ROOT / 'theory' / p, target / p) for p in paths]
     else:
-        paths = ['application', 'data', 'models', 'scripts', 'docs', 'tests',
+        paths = ['application', 'data', 'scripts', 'docs', 'tests',
                  'theory/results/rq1/rules.csv', 'runtime/model_expected_files.json',
                  'runtime/model_identity.json', 'runtime/requirements-lock.txt']
         pairs = [(ROOT / p, target / p) for p in paths]
@@ -57,7 +57,7 @@ def main() -> None:
         campaign['reproduction_registration'] = {
             'registered_at_utc': datetime.now(timezone.utc).isoformat(),
             'source_repository': 'inori0cc/cww-research',
-            'scope': 'New collection on the published fixed AP2 inputs; original observations remain in the release.',
+            'scope': 'Independent collection using the final fixed AP2 inputs.',
             'local_compute_wall_seconds_max': campaign['campaign_allowance']['local_compute_wall_seconds_max'],
         }
         (target / 'campaign.json').write_text(json.dumps(campaign, ensure_ascii=False, indent=2) + '\n')

@@ -1,5 +1,7 @@
 # Computing with Words: Knowledge, Questions, and Explanations
 
+**Course project — Urban Computing Seminar.**
+
 A study of language precision in **Computing with Words (CWW)**, followed by a ticket-advisor comparison with a local **Qwen2.5-7B-Instruct** model.
 
 ## Background
@@ -26,7 +28,7 @@ The experiments form one computation: **RQ1's fixed vocabulary and rules feed RQ
 - **RQ2: coarse answers mainly reduce disclosed detail.** With three-group knowledge, adaptive coarse-to-fine questioning disclosed **1.478 fewer bits** than the fixed control, without a clear reduction in total questions. All terminal states matched their own full-information models. This measures preservation of a model's judgment, rather than correctness about a person's actual ticket ownership.
 - **RQ3: richer degree words help when space is sufficient.** For representation C, reconstruction error fell from **0.1099 to 0.0800** with combined terms at 140 characters. At 100 characters, omitted content raised the combined-term error to **0.4346**. The order of facts and the available space matter together.
 
-See the [theory results](theory/RESULTS.zh.md), [example rules with supporting data](theory/results/rq1/rule_cards.md), and [full research report](docs/REPORT.zh.md). Detailed reports are currently in Chinese; this README provides the English project overview and execution guide.
+Final tables: [RQ1](theory/results/rq1/selected_summary_ci.csv), [RQ2](theory/results/rq2/summary.csv), and [RQ3](theory/results/rq3/summary.csv). The repository contains the final experiment code, fixed data, protocols, and selected result tables.
 
 ## Ticket-advisor application
 
@@ -58,7 +60,11 @@ A **robustly correct recommendation** is the same concrete purchase plan that is
 
 These are exploratory results for two fixed implementations and previously inspected scenario templates. The current inputs explicitly list allowed alternatives. The study does not measure general natural-language understanding or human comprehension.
 
-More results: [application analysis](RESULTS.zh.md), [summary tables](results/application/AP2/paired/tables.md), and [per-base metrics](results/application/AP2/paired/base_metrics.csv).
+Final comparison data: [summary](results/application/AP2/paired/summary.csv), [per-base metrics](results/application/AP2/paired/base_metrics.csv), and [paired results](results/application/AP2/paired/paired_binary.csv).
+
+## Project origins
+
+The project builds on the team's original **CWW Travel-Pass Advisor**, which provided the ticket-advisor idea, fuzzy-rule prototype, multilingual interface, and an initial LLM comparison framework. This repository contains the subsequent three-RQ study, the revised ticket-advisor experiment, and the completed local-LLM comparison.
 
 ## Run the modules
 
@@ -117,7 +123,7 @@ python3.13 -m venv .venv
   results/application/AP2/reproduce_cww --prepared data/application/ap2_v2
 ```
 
-This replays the registered study scenarios. `application.cli --interactive --show-plan` is an older AP1 interactive demonstration; the evaluated AP2 system uses the commands above.
+This replays the final study scenarios with the evaluated AP2 system.
 
 ### 4. Run the local LLM comparison
 
@@ -144,32 +150,33 @@ python3.13 -m venv .venv-mlx
   results/application/AP2/qwen_ap2_reproduce_main --prepared data/application/ap2_v2
 ```
 
-To reuse local weights without copying them, add `--model-path /absolute/path/to/checkpoint` when creating the application workspace. The checkpoint is pinned to revision `c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed` and verified by file hashes. No model weights are stored in this repository or the release archive.
+To reuse local weights without copying them, add `--model-path /absolute/path/to/checkpoint` when creating the application workspace. The checkpoint is pinned to revision `c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed` and verified by file hashes. No model weights are stored in this repository.
 
-The workspace starts a new finite campaign ledger. Continue an interrupted campaign with the same label and identity; do not rerun checkpoint preparation or reset its ledger between batches. `--chunks` limits batches and does not guarantee completion. See the [reproduction notes](docs/GITHUB_REPRODUCTION.md).
+The workspace starts a new finite campaign ledger. Continue an interrupted campaign with the same label and identity; do not rerun checkpoint preparation or reset its ledger between batches. `--chunks` limits batches and does not guarantee completion. See the [reproduction notes](docs/REPRODUCTION.md).
 
-### 5. Inspect or reanalyze the published observations
+### 5. Analyze new comparison runs
 
-The Git checkout contains source code, fixed inputs, and summary results. The [full study archive](https://github.com/inori0cc/cww-research/releases/tag/study-2026-12-11) also contains trained theory models, raw model replies, consultation traces, visible outputs, and semantic review records.
+After both runs in the application workspace have been scored:
 
 ```bash
-gh release download study-2026-12-11 --repo inori0cc/cww-research \
-  --pattern CWW_Final_Project.zip --dir ../cww-artifacts
-python3 -m zipfile -e ../cww-artifacts/CWW_Final_Project.zip ../cww-artifacts
-cd ../cww-artifacts/cww_final
-python3.13 -m venv .venv-analysis
-.venv-analysis/bin/python -m pip install numpy==2.5.5
-
-# Recompute tables from the original saved observations; no model call.
-.venv-analysis/bin/python scripts/paired_analysis.py \
-  --cww results/application/AP2/cww_main/scored.json \
-  --llm results/application/AP2/qwen_ap2_main/scored.json \
+.venv/bin/python scripts/paired_analysis.py \
+  --cww results/application/AP2/reproduce_cww/scored.json \
+  --llm results/application/AP2/qwen_ap2_reproduce_main/scored.json \
   --inputs data/application/ap2_v2/public_inputs.jsonl \
-  --semantic-review review/semantic_audit_records.jsonl \
   --out results/application/AP2/reanalysis --report REANALYSIS.md
 ```
 
-New model runs require a new review of their actual visible text before reporting explanation fidelity. The original review records belong to the published observations.
+This computes task and interaction measures from saved observations. To include explanation fidelity, review the actual visible responses using the [semantic-review format](docs/SEMANTIC_REVIEW.md) and provide the resulting file with `--semantic-review`. Missing review records remain unevaluated.
+
+### 6. Run engineering checks
+
+In the corresponding reproduction workspace:
+
+```bash
+.venv/bin/python -m pytest -q tests
+```
+
+These checks use fixed or synthetic fixtures and require no model generation. Theory checks for completed artifacts run after their required RQ outputs exist.
 
 ## Project layout
 
@@ -180,8 +187,7 @@ New model runs require a new review of their actual visible text before reportin
 | `application/` | Ticket conditions, CWW advisor, LLM interface, fare tools and evaluation |
 | `data/application/` | Tariff materials, fixed scenarios, public inputs and replay answers |
 | `scripts/` | Workspace creation, pinned model preparation, bounded local execution and analysis |
-| `results/` and `theory/results/` | Selected saved results; complete observations are in the release archive |
-| `docs/` | Study protocols, reproduction instructions and the full report |
-| `artifacts/` | Full-archive inventory, verification record and download information |
+| `results/` and `theory/results/` | Selected final result tables and the RQ1 rules used by the application |
+| `docs/` | Final protocols, tariff sources, reproduction and evaluation instructions |
 
-The original Optima data and tariff documents retain their source attribution. Data provenance is recorded in [`theory/data/provenance.json`](theory/data/provenance.json); tariff sources are listed in [`docs/reference/TARIFF_SOURCES.md`](docs/reference/TARIFF_SOURCES.md).
+The original Optima data and tariff documents retain their source attribution. Data provenance is recorded in [`theory/data/provenance.json`](theory/data/provenance.json); tariff sources are listed in [`docs/TARIFF_SOURCES.md`](docs/TARIFF_SOURCES.md).

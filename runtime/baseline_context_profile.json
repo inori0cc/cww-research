@@ -1,9 +1,0 @@
-{
-  "tokenizer_loaded": true,
-  "old_AP1_prompt_records": 288,
-  "min_tokens": 16386,
-  "max_tokens": 18492,
-  "model_config_context": 32768,
-  "counting": "render chat template then encode exact content tokens; do not use len(BatchEncoding)",
-  "note": "Old preparation only; AP2 prompts frozen separately."
-}

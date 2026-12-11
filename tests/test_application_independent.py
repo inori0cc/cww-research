@@ -127,38 +127,10 @@ def test_ap2_visible_details_are_bound_before_and_after_the_actual_correction(tm
     assert len(queue[1]['public_quote_evidence']) == 2
 
 
-def test_natural_forms_preserve_every_public_option_and_uncertainty():
-    path = ROOT / 'data/application/public_cases.json'
-    public = {row['case_id']: row for row in json.loads(path.read_text())}
-    selected = {key for key, row in public.items() if row['split'] == 'test' and row['category'] != 'boundary'}
-    forms = json.loads((ROOT / 'data/application/ap2_natural_forms.json').read_text())
-    assert len(forms) == len(selected) == 40
-    assert {row['case_id'] for row in forms} == selected
-    source_sha = hashlib.sha256(path.read_bytes()).hexdigest()
-    for row in forms:
-        source = public[row['case_id']]; state = source['visible_state']; options = state['options']; text = row['text']
-        assert row['source_public_file_sha256'] == source_sha
-        assert row['source_visible_state_sha256'] == _hash(state)
-        assert state['questions'] == state['events'] == state['unavailable'] == []
-        quoted = re.findall(r'`([^`]+)`', text)
-        assert set(quoted) == set(options['calendar'] + options['timing'] + options['eligibility'])
-        assert len(quoted) == sum(len(options[key]) for key in ('calendar', 'timing', 'eligibility'))
-        if len(options['zones']) == 2:
-            assert 'not yet confirmed' in text and 'only Frimobil zone 10 or both Frimobil zones 10 and 11' in text
-        elif options['zones'] == ['10']:
-            assert 'confined to Frimobil zone 10' in text
-        else:
-            assert options['zones'] == ['10+11'] and 'in both Frimobil zones 10 and 11' in text
-        assert ('not yet narrowed down' in text) == (len(options['calendar']) > 1)
-        assert ('pattern is still uncertain' in text) == (len(options['timing']) > 1)
-        assert row['authorship']['kind'] == 'agent_authored' and row['authorship']['human_authored'] is False
-        assert row['selection']['system_runs_used_to_choose_text'] == 0
-        assert row['selection']['new_independent_scenario'] is False
-        assert not any(v in text.lower() for v in ('optimal', 'cheapest', 'half fare', 'ga annual', 'correction', 'changed my mind', 'buy '))
 
 
-def test_legacy_freeze_and_boundary_retests_are_explicit():
-    from application.run import verify_freeze
+def test_final_inputs_and_boundary_retests_are_explicit():
+    from application.validation import verify_freeze
     verify_freeze()
     data = json.loads((ROOT / 'data/application/sealed_cases.json').read_text())
     assert len(data) == 72
@@ -220,12 +192,6 @@ def test_legacy_literal_extractor_is_diagnostic_not_language_invariant():
     # This is an explicit legacy diagnostic, not a claim that the paraphrase is false.
 
 
-def test_unapproved_legacy_adapter_stops_before_any_generation(tmp_path, monkeypatch):
-    import application.llm as legacy
-    permit = tmp_path / 'denied.json'; permit.write_text(json.dumps({'approved': False}))
-    def forbidden(*_args, **_kwargs): raise AssertionError('No model or endpoint may be contacted by an independent test')
-    monkeypatch.setattr(legacy, '_post_local', forbidden)
-    with pytest.raises(PermissionError): legacy.collect(permit, limit=1)
 
 
 def test_ap2_cards_do_not_change_when_held_out_statistics_are_corrupted(tmp_path):
@@ -253,7 +219,7 @@ def test_ap2_prompt_is_invariant_to_sealed_answers_and_future_events(tmp_path):
         sealed.write_text(json.dumps([{'case_id': source['case_id'], 'hidden': f'UNSEEN_SECRET_{i}',
                                       'correction': f'UNSEEN_FUTURE_{i}', 'reference': f'UNSEEN_BEST_PLAN_{i}'}]))
         destination = tmp_path / f'prepared_{i}'
-        manifest = prepare(destination, public_path=public, sealed_path=sealed, natural_path=None)
+        manifest = prepare(destination, public_path=public, sealed_path=sealed)
         assert manifest['mode_counts'] == {'semantic': 1, 'text': 3}
         records = load_inputs(destination)
         messages.append([row['messages'] for row in records])

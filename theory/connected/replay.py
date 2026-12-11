@@ -476,7 +476,7 @@ def main(argv=None):
     out = root / 'results/rq2'; out.mkdir(parents=True, exist_ok=True)
     if (out / 'completion.json').exists(): raise RuntimeError('Recorded complete run cannot be overwritten')
     paths = ['connected/replay.py', 'connected/budget.py', 'tests/test_replay.py', 'PROTOCOL.md', 'data/raw/optima.dat', 'data/splits.csv',
-             'empirical/inference.py', 'empirical/rule_learning.py', 'empirical/vocabulary.py', 'empirical/rq1_exploratory.py']
+             'empirical/inference.py', 'empirical/rule_learning.py', 'empirical/vocabulary.py', 'empirical/representations.py']
     identity = {'version': VERSION, 'source_kind': 'observed_view', 'initial_distance': 'exact_original_value',
                 'source_sha256': {path: _sha(root / path) for path in paths}, 'sign_tolerance': SIGN_TOL,
                 'adaptive_tie': 'expected_disclosure_bits_then_coarse_then_field', 'fixed_development_n': 64,

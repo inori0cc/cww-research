@@ -69,6 +69,8 @@ def boot_expanded(w,y,delta,indices):
 
 class IndependentReview(unittest.TestCase):
     def test_rq1_frozen_artifacts(self):
+        if not (ROOT/"results/rq1/completion.json").exists():
+            self.skipTest("Run RQ1 before checking its generated artifacts")
         out=ROOT/'results/rq1';data=load_dataset(ROOT/'data/raw/optima.dat');splits=pd.read_csv(ROOT/'data/splits.csv')
         freeze=json.loads((out/'freeze.json').read_text());completion=json.loads((out/'completion.json').read_text())
         paths={**freeze['source_sha256'],freeze['protocol']:freeze['protocol_sha256'],'data/splits.csv':freeze['splits_sha256']}
@@ -196,6 +198,8 @@ class IndependentReview(unittest.TestCase):
         (ROOT/'results/independent_review.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 
     def test_neutral_counterfactual_and_empty_support(self):
+        if not (ROOT/"results/rq1/models/E/outer_0.pkl").exists():
+            self.skipTest("Run RQ1 before checking its fitted models")
         from connected.budget import predict_with_reference,prefix_model
         path=ROOT/'results/rq1/models/E/outer_0.pkl';model=pickle.loads(path.read_bytes())
         rules=tuple(tuple(replace(r,beta=hats([model.prior[p]],[0.,.5,1.])[0]) for r in rr) for p,rr in enumerate(model.rules))

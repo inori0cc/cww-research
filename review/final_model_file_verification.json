@@ -1,8 +1,0 @@
-{
-  "checked_at_utc": "2026-12-11T05:24:25.236142+00:00",
-  "files_verified": 9,
-  "all_registered_hashes_match": true,
-  "weights_sha256": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071",
-  "weights_bytes": 4284346255,
-  "model_loading_or_downloading": false
-}

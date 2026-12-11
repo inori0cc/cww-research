@@ -22,7 +22,7 @@ from sklearn.metrics import average_precision_score
 
 from empirical.data import hash_ids, load_dataset
 from empirical.inference import mapped_prior_scores, output_from_heights, output_memberships, predict_exact
-from empirical.rq1_exploratory import attitude_embedding, fit_exploratory
+from empirical.representations import attitude_embedding, fit_exploratory
 from empirical.rule_learning import save_model
 from empirical.vocabulary import FEATURES, TASKS
 

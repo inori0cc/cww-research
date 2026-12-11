@@ -8,7 +8,7 @@ from application.fare import QuoteTool, quote_journey, ticket_sessions, month_la
 from application.reference import reference_costs, audit_plan
 from application.cww import CWWAdvisor
 from application.replay import run_episode
-from application.run import verify_freeze
+from application.validation import verify_freeze
 
 
 def declared(zones="10",calendar="dense_20_o2",timing="separate_return"):

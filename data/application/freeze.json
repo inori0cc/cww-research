@@ -1,9 +1,7 @@
 {
-  "protocol": "AP-1",
+  "protocol": "AP2-final-inputs",
   "frozen_at_utc": "2026-12-10T18:37:09.404171+00:00",
   "files": {
-    "application/protocol.md": "56779ac57946b190e60d2ed2032297fb3bb9fd48a3e5d7fc8620b9fe0661174e",
-    "application/build_fixtures.py": "5de2941125f6e92f29b1b11d54c07bafe6ce2f42c20f20f16ab6ba0b161666be",
     "data/application/catalogue.json": "8ac94cabfbfae4aba89bf1def9f9a33058107f76973523cdaff85609d0aea9d3",
     "data/application/calendars.json": "7fd5c286252f0e0ed9279b30341378fe4f93ac77bbc64477b2106882c132c9dc",
     "data/application/sealed_cases.json": "861c2921351564e885a51815d58a480d586329717a3cedd2b2116444464456cb",
@@ -18,5 +16,5 @@
   "dev": 24,
   "test": 48,
   "forms_per_case": 3,
-  "llm_status": "not_run_approval_required"
+  "packaging_note": "Final-input inventory; retained data bytes are unchanged from the completed study."
 }

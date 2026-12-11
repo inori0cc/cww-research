@@ -9,3 +9,14 @@ runtime/model
 runtime/hf-cache/
 *.safetensors
 *.zip
+
+# Generated runs and local review artifacts
+/results/
+/theory/results/
+/theory/figures/
+/review/
+/runtime/permit_*.json
+/runtime/execution_ledger.jsonl
+/runtime/progress.json
+/REANALYSIS.md
+/RESULTS.zh.md

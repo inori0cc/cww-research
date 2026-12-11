@@ -1,8 +1,0 @@
-{
-  "checked_at_utc": "2026-12-11T03:23:23.743402+00:00",
-  "manifest_sha256": "431fb90795b796b60f9008d6dd9a8d4c7e212b7cbbd7015cde16550bec6b02b3",
-  "registered_files": 291,
-  "registered_bytes": 300436757,
-  "mismatches": [],
-  "verification": "Every file listed in the frozen theory release manifest matches its recorded size and SHA256. No model, replay or experiment was run."
-}

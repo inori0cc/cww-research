@@ -78,7 +78,7 @@ class BudgetTests(unittest.TestCase):
         self.assertEqual(curve[4]['effective_rules'], 2)
 
     def test_prefix_model_keeps_task_order_and_empty_fallback(self):
-        from empirical.rq1_exploratory import fit_exploratory
+        from empirical.representations import fit_exploratory
         from empirical.inference import mapped_prior_scores, predict_exact
         rng = np.random.default_rng(54)
         x = np.column_stack([rng.uniform(1, 90, 180), rng.integers(1, 4, 180), rng.integers(1, 6, (180, 3))])
@@ -97,7 +97,7 @@ class BudgetTests(unittest.TestCase):
 
     def test_neutral_rule_contrast_is_zero_at_every_activation_strength(self):
         from dataclasses import replace
-        from empirical.rq1_exploratory import fit_exploratory
+        from empirical.representations import fit_exploratory
         from empirical.inference import output_memberships
         rng = np.random.default_rng(72)
         x = np.column_stack([rng.uniform(1, 90, 180), rng.integers(1, 4, 180), rng.integers(1, 6, (180, 3))])

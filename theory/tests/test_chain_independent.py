@@ -276,6 +276,8 @@ class IndependentChainTests(unittest.TestCase):
         self.assertEqual([v['terminal_observations'] for v in got], [5, 1])
 
     def test_frozen_model_completions_against_direct_rule_arithmetic(self):
+        if not all((ROOT / f"results/rq1/models/{rep}/outer_0.pkl").exists() for rep in REPS):
+            self.skipTest("Run RQ1 before checking its fitted models")
         for rep in REPS:
             model = pickle.loads((ROOT / f'results/rq1/models/{rep}/outer_0.pkl').read_bytes())
             distance = float(np.median(model.train_x[:, 0]))

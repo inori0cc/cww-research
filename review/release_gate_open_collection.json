@@ -1,7 +1,0 @@
-{
-  "checked_at_utc": "2026-12-11T03:07:51.495138+00:00",
-  "registered_source_checks": "passed before the ledger gate",
-  "open_collection_export": "rejected",
-  "observed_error": "The formal collection has no closed, completed execution ledger",
-  "scope": "Current negative gate only; final successful export still pending. No model run or new experiment."
-}
